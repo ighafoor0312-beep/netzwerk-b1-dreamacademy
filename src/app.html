@@ -255,6 +255,11 @@ footer a{color:#fff}
 .gn{border:0;text-align:start;border-radius:12px;padding:8px 10px;background:var(--sand);border-inline-start:6px solid var(--line);font-size:14px;min-height:44px}
 .gn.g{border-color:var(--ok)}.gn.y{border-color:var(--sun)}.gn.r{border-color:var(--red)}.gn small{display:block;color:var(--mute);font-size:12px}
 .rub td{padding:6px 8px}.rub .bar{height:10px}
+.tchat{display:flex;flex-direction:column;gap:10px;min-height:260px;max-height:62vh;overflow:auto;padding:4px}
+.tm{max-width:88%;border-radius:16px;padding:10px 14px;line-height:1.6}.tm p{margin:.2em 0}.tm ul{margin:.2em 0;padding-inline-start:1.2em}
+.tm.u{background:var(--sea2);align-self:flex-end;white-space:pre-wrap}.tm.m{background:var(--sand);align-self:flex-start}.tm.e{background:var(--badbg);color:var(--bad);align-self:flex-start}
+.tm .tools{display:flex;gap:6px;margin-top:6px}
+.mic.on{background:var(--red)!important;color:#fff}
 .banner{background:var(--warnbg);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 #print{display:none}
 @media print{body>*:not(#print){display:none!important}#print{display:block;color:#000;font:13px/1.5 Inter,sans-serif}#print h1{font-size:24px}#print table{width:100%}#print td,#print th{border-bottom:1px solid #ccc;padding:4px}}
@@ -266,7 +271,7 @@ footer a{color:#fff}
  <div class="r1"><span class="brand">Netzwerk neu B1</span><select id="chsel" aria-label="Kapitel"></select>
   <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">دری</button><button data-l="both">EN+دری</button></div></div>
  <div class="r2">
-  <a href="#start" data-r="start">Start</a><a href="#woerter" data-r="woerter">Wörter</a><a href="#karten" data-r="karten">Karten</a><a href="#grammatik" data-r="grammatik">Grammatik</a><a href="#uebungen" data-r="uebungen">Übungen</a><a href="#hoeren" data-r="hoeren">Hören</a><a href="#lesen" data-r="lesen">Lesen</a><a href="#schreiben" data-r="schreiben">Schreiben & Sprechen</a><a href="#dialog" data-r="dialog">Dialog</a><a href="#satzlabor" data-r="satzlabor">Satzlabor</a><a href="#aussprache" data-r="aussprache">Aussprache</a><a href="#pruefung" data-r="pruefung">Prüfung</a><a href="#fehlerbuch" data-r="fehlerbuch">Fehlerbuch</a><a href="#fortschritt" data-r="fortschritt">Fortschritt</a><a href="#persisch" data-r="persisch">Dari-Hilfe</a>
+  <a href="#start" data-r="start">Start</a><a href="#woerter" data-r="woerter">Wörter</a><a href="#karten" data-r="karten">Karten</a><a href="#grammatik" data-r="grammatik">Grammatik</a><a href="#uebungen" data-r="uebungen">Übungen</a><a href="#hoeren" data-r="hoeren">Hören</a><a href="#lesen" data-r="lesen">Lesen</a><a href="#schreiben" data-r="schreiben">Schreiben & Sprechen</a><a href="#dialog" data-r="dialog">Dialog</a><a href="#tutor" data-r="tutor">KI-Tutor</a><a href="#satzlabor" data-r="satzlabor">Satzlabor</a><a href="#aussprache" data-r="aussprache">Aussprache</a><a href="#pruefung" data-r="pruefung">Prüfung</a><a href="#fehlerbuch" data-r="fehlerbuch">Fehlerbuch</a><a href="#fortschritt" data-r="fortschritt">Fortschritt</a><a href="#persisch" data-r="persisch">Dari-Hilfe</a>
  </div>
 </div></nav>
 <div id="loading"><h2>Gute Reise!</h2><p class="mute" id="ldmsg">Loading the book…</p><div class="bar" style="max-width:320px;margin:auto"><i id="ldbar" style="width:0"></i></div></div>
@@ -329,7 +334,7 @@ function recall(id){setSt(id,3);const d=dstr(),a=S.rc[id]||(S.rc[id]=[]);if(a[a.
 const mastered=l=>l.filter(v=>stage(v.id)>=4).length;
 
 /* ---------- router ---------- */
-const ROUTES=['start','woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog','satzlabor','aussprache','pruefung','fehlerbuch','fortschritt','persisch'];
+const ROUTES=['start','woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog','tutor','satzlabor','aussprache','pruefung','fehlerbuch','fortschritt','persisch'];
 const CHVIEWS=['woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog'];
 let R='start';
 function route(){let r=location.hash.slice(1);if(!ROUTES.includes(r))r='start';R=r;
@@ -337,7 +342,7 @@ function route(){let r=location.hash.slice(1);if(!ROUTES.includes(r))r='start';R
  const c=CH(S.ch);$('#chead').classList.toggle('hide',!CHVIEWS.includes(r));
  document.documentElement.style.setProperty('--ch',COL[(S.ch-1)%12]);
  if(c){$('#chT').textContent=`Kapitel ${c.n} · ${c.title}`;$('#chS').innerHTML=`Kursbuch S. ${c.kb[0]}–${c.kb[1]} · Übungsbuch S. ${c.ub[0]}–${c.ub[1]} · ${esc(c.titleEn)} · <span class="fa">${esc(c.titleFa)}</span>`}
- const V={start:vStart,woerter:vWords,karten:vCards,grammatik:vGram,uebungen:vEx,hoeren:vListen,lesen:vRead,dialog:vDialog,schreiben:vWrite,satzlabor:vLab,aussprache:vPron,pruefung:vExam,fehlerbuch:vMist,fortschritt:vProg,persisch:vFa}[r];
+ const V={start:vStart,woerter:vWords,karten:vCards,grammatik:vGram,uebungen:vEx,hoeren:vListen,lesen:vRead,dialog:vDialog,schreiben:vWrite,tutor:vTutor,satzlabor:vLab,aussprache:vPron,pruefung:vExam,fehlerbuch:vMist,fortschritt:vProg,persisch:vFa}[r];
  $('#app').innerHTML='';V($('#app'));window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 function setCh(n){S.ch=+n;save();$('#chsel').value=S.ch;fq=[];fcur=null;exCur=null}
@@ -617,6 +622,45 @@ function vDialog(el){const c=CH(S.ch),d=c.dialog;if(!d){el.innerHTML='<div class
   A(c.n,'q',DG.i*2+1,t.model);$('#dgnx').onclick=()=>{DG.log.push({p:t.p,me:txt||'…'});DG.i++;vDialog(el)}};
  $('#dgck').onclick=()=>{const v=$('#dgin').value.trim();if(!v)return toast('Write your answer first');finish(v,true)};$('#dgsk').onclick=()=>finish($('#dgin').value.trim(),false)}
 
+/* ---------- KI-TUTOR ---------- */
+const TK='nwb1-tutor';let TUT;try{TUT=JSON.parse(localStorage.getItem(TK)||'{}')}catch(e){TUT={}}
+['ask','chat','write'].forEach(m=>TUT[m]=TUT[m]||[]);let tMode=TUT.mode||'ask',tBusy=false,tDraft='';
+const tSave=()=>{try{['ask','chat','write'].forEach(m=>TUT[m]=TUT[m].slice(-30));TUT.mode=tMode;localStorage.setItem(TK,JSON.stringify(TUT))}catch(e){}};
+const tUrl=()=>{let u='';try{u=localStorage.getItem('nwb1-tutor-url')||''}catch(e){}return (u||(NW.cfg&&NW.cfg.tutorUrl)||'').replace(/\/+$/,'')};
+function md(t){const lines=esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').split('\n');let o='',ul=false;
+ for(const l of lines){const m=l.match(/^\s*[-*•]\s+(.*)/);if(m){if(!ul){o+='<ul dir="auto">';ul=true}o+=`<li>${m[1]}</li>`}else{if(ul){o+='</ul>';ul=false}if(l.trim())o+=`<p dir="auto">${l}</p>`}}return o+(ul?'</ul>':'')}
+const TMODES=[['ask','Ask a question','Fragen'],['chat','Conversation partner','Gespräch'],['write','Check my text','Text prüfen']];
+const TSUG={ask:['Wann benutze ich „als“ und wann „wenn“?','Was ist der Unterschied zwischen „seit“ und „vor“?','Erkläre mir den Konjunktiv II mit einfachen Beispielen.','Wie schreibe ich eine formelle E-Mail auf Deutsch?'],chat:['Hallo! Lass uns über das Thema dieses Kapitels sprechen.','Ich möchte das Sprechen für die B1-Prüfung üben.','Erzähl mir etwas über das Leben in Deutschland.'],write:[]};
+function vTutor(el){const url=tUrl();const c=CH(S.ch);const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ el.innerHTML=`<div class="band"><div class="wrap" style="max-width:900px"><div class="sechead"><div><h2>KI-Tutor</h2><p class="mute">An AI tutor (Google Gemini) for any question about German, a conversation partner, or feedback on your writing. Explanations follow your language setting (EN / دری). It knows which chapter you are on.</p></div></div>
+ ${url?'':`<div class="panel" style="margin-bottom:16px"><b>The tutor is not connected yet.</b><p class="small">The app owner sets up a small free Cloudflare Worker with a Gemini key (see <code>worker/README.md</code> in the repository), then enters its address here or in <code>src/config.json</code>.</p><div class="row"><input type="text" id="turl" placeholder="https://….workers.dev" style="flex:1 1 260px" aria-label="Tutor address"><button class="btn sea" id="tsave">Connect</button></div></div>`}
+ <div class="chips">${TMODES.map(m=>`<button class="chip ${tMode===m[0]?'on':''}" data-tm="${m[0]}">${m[1]} · ${m[2]}</button>`).join('')}<label class="chip" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="ttts" ${S.ttts?'checked':''}> Read answers aloud</label><button class="chip" id="tclr">New chat</button></div>
+ <div class="card"><div class="tchat" id="tlog" aria-live="polite"></div>
+  ${TSUG[tMode].length&&!TUT[tMode].length?`<div class="chips" style="margin-top:10px">${TSUG[tMode].map((x,i)=>`<button class="chip" data-sg="${i}">${esc(x)}</button>`).join('')}</div>`:''}
+  <div class="row" style="margin-top:10px;align-items:flex-end"><textarea id="tin" style="flex:1 1 260px;min-height:${tMode==='write'?180:70}px" aria-label="Your message" placeholder="${tMode==='write'?'Paste or write your German text here…':tMode==='chat'?'Schreib auf Deutsch…':'Ask anything about German…'}"></textarea>
+  <div style="display:flex;flex-direction:column;gap:6px">${SR?`<button class="btn mic" id="tmic" aria-label="Speak">🎤 Speak</button>`:''}<button class="btn pri" id="tsend">Send</button></div></div>
+  <p class="mute small" style="margin-bottom:0">Answers come from Google Gemini and can contain mistakes. Check important things with your book or teacher. Don't type personal information (name, address, phone). ${SR?'Voice input uses your browser’s speech recognition, which may send audio to Google.':'Voice input is not supported in this browser (it works in Chrome).'}<span id="trem"></span></p></div></div></div>`;
+ const log=$('#tlog');const draw=()=>{const h=TUT[tMode];log.innerHTML=(h.length?h.map((m,i)=>m.role==='user'?`<div class="tm u">${esc(m.text)}</div>`:m.err?`<div class="tm e">${esc(m.text)}</div>`:`<div class="tm m">${md(m.text)}<div class="tools">${spk('t|0|0',m.text.split('✏️')[0])}<button class="btn ghost" data-cp="${i}" style="min-height:36px;padding:4px 10px">Copy</button></div></div>`).join(''):`<div class="mute" style="margin:auto;text-align:center">${tMode==='chat'?'Start a conversation in German. The tutor answers and corrects your mistakes.':tMode==='write'?'Paste a text you wrote (e.g. from Schreiben) to get corrections and scores.':'Ask anything: grammar, words, the B1 exam, life in Germany.'}</div>`)+(tBusy?'<div class="tm m mute">…</div>':'');log.scrollTop=log.scrollHeight;
+  $$('[data-cp]',log).forEach(b=>b.onclick=()=>navigator.clipboard.writeText(TUT[tMode][+b.dataset.cp].text).then(()=>toast('Copied'),()=>toast('Copy not allowed here')))};draw();
+ const ts=$('#tsave');if(ts)ts.onclick=()=>{const v=$('#turl').value.trim();if(!/^https:\/\//.test(v))return toast('Enter the https:// address of the Worker');try{localStorage.setItem('nwb1-tutor-url',v)}catch(e){}vTutor(el)};
+ $$('[data-tm]').forEach(b=>b.onclick=()=>{tMode=b.dataset.tm;tSave();vTutor(el)});$('#ttts').onchange=e=>{S.ttts=e.target.checked;save()};
+ $('#tclr').onclick=()=>{TUT[tMode]=[];tSave();vTutor(el)};
+ $$('[data-sg]').forEach(b=>b.onclick=()=>{$('#tin').value=TSUG[tMode][+b.dataset.sg];send()});
+ const inp=$('#tin');if(tDraft){inp.value=tDraft;tDraft=''}
+ const send=async()=>{const text=inp.value.trim();if(!text||tBusy)return;if(!tUrl())return toast('The tutor is not connected yet');
+  TUT[tMode].push({role:'user',text});inp.value='';tBusy=true;draw();
+  try{const r=await fetch(tUrl()+'/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:tMode,lang:S.lang,chapter:{n:c.n,title:c.title,topics:c.topics.join('; ')},messages:TUT[tMode].filter(m=>!m.err).map(m=>({role:m.role,text:m.text}))})});
+   const d=await r.json().catch(()=>({}));
+   if(d.text){TUT[tMode].push({role:'model',text:d.text});act('tutor');if(S.ttts)tts(tMode==='chat'?d.text.split('✏️')[0]:d.text,.95);const rm=$('#trem');if(rm&&d.remaining!=null)rm.textContent=` · ${d.remaining} questions left today.`}
+   else TUT[tMode].push({role:'model',err:1,text:d.message||'The tutor could not answer. Please try again.'})}
+  catch(e){TUT[tMode].push({role:'model',err:1,text:'No connection to the tutor. Check your internet connection and the tutor address.'})}
+  tBusy=false;tSave();save();if(R==='tutor')draw()};
+ $('#tsend').onclick=send;inp.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&tMode!=='write'){e.preventDefault();send()}};
+ const mic=$('#tmic');if(mic&&SR){let rec=null;mic.onclick=()=>{if(rec){rec.stop();return}try{rec=new SR();rec.lang=tMode==='ask'&&S.lang==='fa'?'fa-AF':'de-DE';rec.interimResults=false;rec.maxAlternatives=1;
+   rec.onresult=ev=>{const t=ev.results[0][0].transcript;inp.value=(inp.value?inp.value+' ':'')+t};rec.onerror=ev=>toast(ev.error==='not-allowed'?'Microphone access was blocked':'Speech recognition error: '+ev.error);
+   rec.onend=()=>{rec=null;mic.classList.remove('on');mic.textContent='🎤 Speak';if(tMode==='chat'&&inp.value.trim())send()};rec.start();mic.classList.add('on');mic.textContent='■ Stop'}catch(e){toast('Speech recognition is not available here');rec=null}}}}
+function askTutor(mode,text){tMode=mode;tDraft=text;tSave();go('tutor')}
+
 /* ---------- writing rubric ---------- */
 const RCN=['weil','da','denn','obwohl','trotzdem','deshalb','deswegen','darum','dann','danach','zuerst','außerdem','aber','sondern','dass','wenn','als','damit','später','schließlich','am ende','zum schluss','zum beispiel','einerseits','andererseits'];
 function rubric(x,w,n){const words=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]);const wc=words.length;const low=' '+x.toLowerCase().replace(/[.,!?;:„“"()]/g,' ')+' ';
@@ -631,7 +675,7 @@ let tmr=null;
 function vWrite(el){const c=CH(S.ch),w=c.writing;
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Schreiben</h2><p class="mute">The checklist updates as you type. Your draft is saved in this browser.</p></div></div>
  <div class="card"><p style="font-size:18px"><b>${esc(w.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(w.en,w.fa)}</p>
- <div class="grid2"><div><textarea id="wtxt" aria-label="Your text" placeholder="…">${esc(S.draft[c.n]||'')}</textarea><div class="foot"><button class="btn" id="wcopy">Copy text</button><button class="btn ghost" id="wmod">Show model text</button><span class="mute" id="wcnt"></span></div><div class="trans hide" id="wmodel"><p>${esc(w.model)}</p>${spk(`${c.n}|s|${c.speaking.length}`,w.model)}</div></div>
+ <div class="grid2"><div><textarea id="wtxt" aria-label="Your text" placeholder="…">${esc(S.draft[c.n]||'')}</textarea><div class="foot"><button class="btn" id="wcopy">Copy text</button><button class="btn ghost" id="wmod">Show model text</button><button class="btn sea" id="wai">AI feedback</button><span class="mute" id="wcnt"></span></div><div class="trans hide" id="wmodel"><p>${esc(w.model)}</p>${spk(`${c.n}|s|${c.speaking.length}`,w.model)}</div></div>
  <div class="panel"><h3>Checklist</h3><ul class="checks" id="wchk"></ul></div></div>
  <h3 style="margin-top:20px">Rubric: how good is my text?</h3><p class="mute small">Four criteria are measured automatically. Grammar and coherence you check yourself after re-reading your text. This is a learning estimate, not an official exam mark.</p>
  <div class="grid2"><div class="scroll"><table class="rub" id="wrub"></table></div><div class="panel"><b>Grammar self-check</b>${RG.map((g,i)=>`<label class="row small" style="margin:6px 0"><input type="checkbox" data-rg="${i}"> ${g}</label>`).join('')}<b>Coherence self-check</b>${RC.map((g,i)=>`<label class="row small" style="margin:6px 0"><input type="checkbox" data-rcx="${i}"> ${g}</label>`).join('')}</div></div></div>
@@ -647,6 +691,7 @@ function vWrite(el){const c=CH(S.ch),w=c.writing;
  t.oninput=()=>{an();rub();clearTimeout(t._a);t._a=setTimeout(()=>{act('write');save()},3000)};an();rub();
  $('#wcopy').onclick=()=>navigator.clipboard.writeText(t.value).then(()=>toast('Copied'),()=>toast('Copying is not allowed here. Select the text instead.'));
  $('#wmod').onclick=()=>$('#wmodel').classList.toggle('hide');
+ $('#wai').onclick=()=>{if(!t.value.trim())return toast('Write your text first');askTutor('write',`Aufgabe: ${w.task}\n\nMein Text:\n${t.value}`)};
  const run=(i,sec)=>{clearInterval(tmr);let s=sec;const el2=$(`[data-tm="${i}"]`);const f=()=>{el2.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(s--<=0){clearInterval(tmr);toast(sec===60?'Time to speak!':'Time is up. Compare with the model.');act('speak')}};f();tmr=setInterval(f,1000)};
  $$('[data-ts]').forEach(b=>b.onclick=()=>run(+b.dataset.ts,60));$$('[data-tsp]').forEach(b=>b.onclick=()=>run(+b.dataset.tsp,120))}
 
@@ -777,12 +822,13 @@ function vMist(el){const open=S.mist.filter(m=>m.open);const tags={};open.forEac
   <div class="mist" id="ml">${list.length?list.slice(0,80).map((m,i)=>mistHTML(m,i)).join(''):`<div class="panel"><b>${mF==='open'?'No open mistakes.':'Nothing here yet.'}</b><p class="mute small">Do some exercises or flashcards. Mistakes are collected automatically.</p></div>`}</div></div>
  <div class="panel"><h3>Your weak spots</h3>${top.length?top.slice(0,6).map(([t,c])=>{const a=acc(t);return `<div class="hbar"><span>${esc(TAGN[t]||t)}</span><div class="bar"><i style="width:${a==null?0:Math.round(a*100)}%;background:${a<.6?'var(--red)':a<.8?'var(--sun)':'var(--ok)'}"></i></div><b>${a==null?'–':Math.round(a*100)+'%'}</b></div>`}).join('')+`<p class="mute small">The bar shows your accuracy over the last 20 tries of that skill. ${top[0]?`Focus on <b>${esc(TAGN[top[0][0]]||top[0][0])}</b>: the start page recommends exercises for it.`:''}</p>`:'<p class="mute small">No pattern yet.</p>'}</div></div></div></div>`;
  $$('[data-mf]').forEach(b=>b.onclick=()=>{mF=b.dataset.mf;vMist(el)});
+ $$('[data-ma]').forEach(b=>b.onclick=()=>{const m=S.mist.find(x=>x.key===b.dataset.ma&&x.t==+b.dataset.mt);if(m)askTutor('ask',`Ich habe einen Fehler gemacht.\nAufgabe: ${m.q||''}\nMeine Antwort: ${m.your}\nRichtig: ${(Array.isArray(m.right)?m.right:[m.right]).join(' / ')}\nBitte erkläre mir einfach, warum meine Antwort falsch ist und wie die Regel funktioniert.`)});
  $$('[data-mr]').forEach(b=>b.onclick=()=>retry(S.mist.find(m=>m.key===b.dataset.mr&&m.t==+b.dataset.mt),b.closest('.mi'),()=>vMist(el)));
  $('#mra').onclick=()=>retrySession(el);if(mistRetryAll){mistRetryAll=false;retrySession(el)}}
 function mistHTML(m){const rt=Array.isArray(m.right)?m.right.join(' / '):m.right;return `<div class="mi"><div class="row" style="justify-content:space-between"><span class="pill">${esc(TAGN[m.tag]||m.tag)} · Kapitel ${m.ch}</span><span class="mute small">${m.count>1?`${m.count}× · `:''}${new Date(m.t).toLocaleDateString()}</span></div>
  <div>${esc(m.q||'')}</div><div class="small">Your answer: <span class="yr">${esc(m.your)}</span></div><div class="small">Correct: <span class="rt">${esc(rt)}</span></div>
  ${m.rule?`<div class="small" style="background:var(--sand);border-radius:10px;padding:8px">${S.lang!=='fa'?esc(m.rule):''} ${S.lang!=='en'&&m.ruleFa?`<span class="fa">${esc(m.ruleFa)}</span>`:''}</div>`:''}
- ${m.open?`<div><button class="btn sea" data-mr="${esc(m.key)}" data-mt="${m.t}">Retry</button></div>`:'<b style="color:var(--ok)">Fixed</b>'}</div>`}
+ <div class="row">${m.open?`<button class="btn sea" data-mr="${esc(m.key)}" data-mt="${m.t}">Retry</button>`:'<b style="color:var(--ok)">Fixed</b>'}<button class="btn ghost" data-ma="${esc(m.key)}" data-mt="${m.t}">Ask the tutor why</button></div></div>`}
 function retry(m,box,after){if(!m)return;const hide=`<b>${esc(m.q||'')}</b>`;let html='',check;
  const done=ok=>{rec(m.tag,ok);act('mist');if(ok){solveMist(m.key);if(m.vid){S.box[m.vid]=Math.max(1,S.box[m.vid]||0);if(m.k==='card')recall(m.vid)}}save();toast(ok?'Richtig! Moved to fixed.':'Not yet. Look at the correct answer.');if(after)setTimeout(after,ok?600:1600)};
  if(m.k==='dlg'){box.innerHTML=`${hide}<textarea style="min-height:80px;margin-top:8px" aria-label="Your answer"></textarea><button class="btn pri" data-c="1">Check</button>`;$('[data-c]',box).onclick=()=>{const v=$('textarea',box).value;done(m.need.every(n=>{try{return new RegExp(n[1],'i').test(v)}catch(e){return false}}))};return}

@@ -21,7 +21,8 @@ for p in sorted(glob.glob(f"{SRC}/chapters/k*.json"), key=lambda p: int(re.finda
                      "words": len(d["vocab"]), "ex": len(d["exercises"]), "audio": all(v for k, v in d["audio"].items() if k in "vegpds")})
 g = json.load(open(f"{SRC}/global.json", encoding="utf-8"))
 g["audio"] = {k: idx.get(f"g-{k}") for k in ("pairs", "lab", "fa")}
-open(f"{DATA}/global.js", "w", encoding="utf-8").write(f"NW.global={dump(g)};\nNW.list={dump(manifest)};\n")
+cfg = json.load(open(f"{SRC}/config.json", encoding="utf-8")) if os.path.exists(f"{SRC}/config.json") else {}
+open(f"{DATA}/global.js", "w", encoding="utf-8").write(f"NW.global={dump(g)};\nNW.list={dump(manifest)};\nNW.cfg={dump(cfg)};\n")
 import hashlib
 ver = hashlib.sha1(b"".join(open(f, "rb").read() for f in sorted(glob.glob(f"{DATA}/*.js")) + [f"{SRC}/app.html"])).hexdigest()[:10]
 open(f"{DATA}/global.js", "a", encoding="utf-8").write(f"NW.ver={json.dumps(ver)};\n")
