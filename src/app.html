@@ -628,7 +628,7 @@ const TK='nwb1-tutor';let TUT;try{TUT=JSON.parse(localStorage.getItem(TK)||'{}')
 const tSave=()=>{try{['ask','chat','write'].forEach(m=>TUT[m]=TUT[m].slice(-30));TUT.mode=tMode;localStorage.setItem(TK,JSON.stringify(TUT))}catch(e){}};
 const tUrl=()=>{let u='';try{u=localStorage.getItem('nwb1-tutor-url')||''}catch(e){}return (u||(NW.cfg&&NW.cfg.tutorUrl)||'').replace(/\/+$/,'')};
 function md(t){const lines=esc(t).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').split('\n');let o='',ul=false;
- for(const l of lines){const m=l.match(/^\s*[-*•]\s+(.*)/);if(m){if(!ul){o+='<ul dir="auto">';ul=true}o+=`<li>${m[1]}</li>`}else{if(ul){o+='</ul>';ul=false}if(l.trim())o+=`<p dir="auto">${l}</p>`}}return o+(ul?'</ul>':'')}
+ for(let l of lines){if(/^\s*(-{3,}|\*{3,})\s*$/.test(l))continue;const hd=l.match(/^\s*#{1,6}\s+(.*)/);if(hd)l=`<b>${hd[1]}</b>`;const m=l.match(/^\s*[-*•]\s+(.*)/);if(m){if(!ul){o+='<ul dir="auto">';ul=true}o+=`<li>${m[1]}</li>`}else{if(ul){o+='</ul>';ul=false}if(l.trim())o+=`<p dir="auto">${l}</p>`}}return o+(ul?'</ul>':'')}
 const TMODES=[['ask','Ask a question','Fragen'],['chat','Conversation partner','Gespräch'],['write','Check my text','Text prüfen']];
 const TSUG={ask:['Wann benutze ich „als“ und wann „wenn“?','Was ist der Unterschied zwischen „seit“ und „vor“?','Erkläre mir den Konjunktiv II mit einfachen Beispielen.','Wie schreibe ich eine formelle E-Mail auf Deutsch?'],chat:['Hallo! Lass uns über das Thema dieses Kapitels sprechen.','Ich möchte das Sprechen für die B1-Prüfung üben.','Erzähl mir etwas über das Leben in Deutschland.'],write:[]};
 function vTutor(el){const url=tUrl();const c=CH(S.ch);const SR=window.SpeechRecognition||window.webkitSpeechRecognition;

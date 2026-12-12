@@ -25,7 +25,7 @@ const SYSTEM = ({ mode, lang, chapter }) => {
 Rules:
 - Keep German at B1 level: clear, natural, standard German (Germany).
 - Write explanations in ${explainLang}. Write German examples in German.
-- Be concise: short paragraphs or bullet points, no long essays. Use **bold** for key words.
+- Be concise: short paragraphs or bullet points, no long essays (normally under 180 words). Use **bold** for key words. Do not use headings (#) or horizontal lines.
 - When the learner makes a mistake in German, correct it gently: show the corrected sentence and name the rule in one line.
 - If you are not sure about something, say so. Never invent textbook page numbers or exercise answers.
 - Stay on language learning, Germany, the B1 exam and everyday life topics. Politely decline anything harmful or unrelated.
@@ -103,7 +103,7 @@ export default {
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: SYSTEM({ mode, lang, chapter }) }] },
         contents,
-        generationConfig: { maxOutputTokens: mode === "write" ? 1500 : 700, temperature: mode === "chat" ? 0.8 : 0.4 },
+        generationConfig: { maxOutputTokens: mode === "write" ? 8192 : 4096, temperature: mode === "chat" ? 0.8 : 0.4 },
       }),
     });
     const data = await r.json().catch(() => ({}));
@@ -116,6 +116,7 @@ export default {
     const cand = (data.candidates || [])[0];
     const text = cand && cand.content && (cand.content.parts || []).map(p => p.text || "").join("").trim();
     if (!text) return json({ error: "empty", message: "No answer this time. Please rephrase your question." }, 200, h);
-    return json({ text, remaining: Math.max(0, limit - used), model }, 200, h);
+    const cut = cand.finishReason === "MAX_TOKENS";
+    return json({ text: cut ? text + " …" : text, remaining: Math.max(0, limit - used), model, cut }, 200, h);
   },
 };
