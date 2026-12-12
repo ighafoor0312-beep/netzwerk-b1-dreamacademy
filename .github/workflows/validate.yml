@@ -27,3 +27,28 @@ jobs:
           missing = [k for k in idx if not os.path.exists(f"audio/{k}.mp3")]
           print("audio files checked:", len(idx)); sys.exit(1 if missing else 0)
           PY
+
+  ui-tests:
+    name: Browser tests (desktop + mobile)
+    runs-on: ubuntu-latest
+    needs: validate
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Playwright
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Run UI tests
+        run: npx playwright test
+      - name: Upload report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

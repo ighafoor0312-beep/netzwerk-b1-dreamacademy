@@ -252,9 +252,9 @@ main:focus{outline:none}
  .bnav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:30;background:var(--sea);padding:4px 4px max(4px,env(safe-area-inset-bottom));box-shadow:0 -4px 16px #0003}
  .bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#cfe6ee;text-decoration:none;font-size:12px;font-weight:600;padding:6px 0;min-height:52px;border-radius:12px}
  .bnav a svg{width:22px;height:22px;fill:currentColor}.bnav a.on{color:#10232b;background:var(--sun)}
- body{padding-bottom:72px}.toast{bottom:84px}.wpop{bottom:84px}}
-.cont{background:#fff;color:#11232c;border-radius:20px;padding:18px 20px;margin:14px 0 6px;display:grid;gap:8px;box-shadow:0 8px 24px #0002}
-.cont .big{font:800 clamp(20px,3vw,26px)/1.15 Outfit,sans-serif}.cont .bar{background:#e3ecef}.cont .btn.pri{font-size:17px;min-height:52px;justify-content:center}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}.toast{bottom:84px}.wpop{bottom:84px}}
+.cont{background:var(--card);color:var(--ink);border-radius:20px;padding:18px 20px;margin:14px 0 6px;display:grid;gap:8px;box-shadow:0 8px 24px #0002}
+.cont .big{font:800 clamp(20px,3vw,26px)/1.15 Outfit,sans-serif}.cont .bar{background:var(--line)}.cont .btn.pri{font-size:17px;min-height:52px;justify-content:center}
 .skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}@media(max-width:700px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sk{background:var(--sand);border-radius:16px;padding:12px 14px;display:grid;gap:6px}.sk b{font:800 26px/1 Outfit,sans-serif;color:var(--hi)}.sk .tr{font-size:13px;font-weight:700}.sk .up{color:var(--ok)}.sk .dn{color:var(--bad)}
 .path{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 0 12px}
@@ -306,7 +306,7 @@ label.row,label.chip{min-height:40px;cursor:pointer}
 <footer><div class="wrap" style="padding-block:22px">Study companion for <i>Netzwerk neu B1</i> (Kursbuch and Übungsbuch, Klett). Use it with your books. The vocabulary lists follow the Lernwortschatz pages. All exercises, texts, dialogues and exam tasks were written for this app and are not official exam material. Audio is neural text-to-speech. The books' own recordings are at <a href="https://www.klett-sprachen.de/netzwerkneu/medienB1">klett-sprachen.de/netzwerkneu/medienB1</a>.</div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="data/global.js?v=16efa3eb34"></script>
+<script src="data/global.js?v=581af3ce12"></script>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -386,23 +386,31 @@ function drawNav(r){const g=grpOf(r);S.gl=S.gl||{};S.gl[g[0]]=r;const href=x=>'#
 const go=(r,n)=>{if(n)setCh(n);if(location.hash==='#'+r)route();else location.hash=r};
 
 /* ---------- chapter learning path ---------- */
-function steps(n){const c=CH(n),V=voc(n);const fr=(a,b)=>b?Math.min(1,a/b):0;
- return[['woerter','Wörter lernen',fr(V.filter(v=>(S.st[v.id]||0)>=2).length,V.length*.6)],['grammatik','Grammatik',S.gv&&S.gv[n]?1:0],['uebungen','Übungen',fr(c.exercises.filter(e=>S.ex[n+'-'+e.id]!=null).length,c.exercises.length*.8)],
-  ['hoeren','Hören',fr(c.listen.filter(L=>S.lis[n+'-'+L.id]!=null).length,c.listen.length)],['lesen','Lesen',fr((c.reading||[]).filter(x=>S.rd[n+'-'+x.id]!=null).length,(c.reading||[]).length)],
-  ['schreiben','Schreiben',S.wr&&S.wr[n]!=null?1:0],['dialog','Dialog',S.dg&&S.dg[n]!=null?1:0]]}
+/* A step counts as done only when it is mastered, not just opened or attempted:
+   words: 60% recalled from memory · grammar: grammar exercises ≥70% · exercises: 80% of them ≥70%
+   listening: tracks ≥60% · reading: texts ≥60% · writing: rubric ≥60% · dialog: ≥60% of key points */
+const MASTER={woerter:'60% of the words recalled from memory (typed correctly)',grammatik:'every grammar exercise of this chapter scored 70% or more',uebungen:'80% of the exercises scored 70% or more',hoeren:'every listening task scored 60% or more',lesen:'every reading text scored 60% or more',schreiben:'writing rubric 60% or more',dialog:'60% or more of the key points in the dialogue'};
+function steps(n){const c=CH(n),V=voc(n);const fr=(a,b)=>b?Math.min(1,a/b):0;const sc=k=>S.ex[n+'-'+k]||0;
+ const gx=c.exercises.filter(e=>e.sec==='Grammatik'||e.sec==='Wortbildung');
+ return[['woerter','Wörter lernen',fr(V.filter(v=>stage(v.id)>=3).length,V.length*.6)],
+  ['grammatik','Grammatik',gx.length?fr(gx.filter(e=>sc(e.id)>=70).length,gx.length):(S.gv&&S.gv[n]?1:0)],
+  ['uebungen','Übungen',fr(c.exercises.filter(e=>sc(e.id)>=70).length,c.exercises.length*.8)],
+  ['hoeren','Hören',fr(c.listen.filter(L=>(S.lis[n+'-'+L.id]||0)>=60).length,c.listen.length)],
+  ['lesen','Lesen',fr((c.reading||[]).filter(x=>(S.rd[n+'-'+x.id]||0)>=60).length,(c.reading||[]).length)],
+  ['schreiben','Schreiben',S.wr&&S.wr[n]!=null?Math.min(1,S.wr[n]/.6):0],['dialog','Dialog',S.dg&&S.dg[n]!=null?Math.min(1,S.dg[n]/60):0]]}
 const nextStep=n=>steps(n).find(x=>x[2]<1);
-function pathHTML(n,r){const st=steps(n),nx=nextStep(n);return st.map((x,i)=>`<a href="#${x[0]}" class="${x[2]>=1?'ok':''} ${nx&&nx[0]===x[0]?'nx':''} ${x[0]===r?'cur':''}"><span class="d">${x[2]>=1?'✓':i+1}</span>${x[1]}${x[2]>0&&x[2]<1?` · ${Math.round(x[2]*100)}%`:''}</a>`).join('')}
+function pathHTML(n,r){const st=steps(n),nx=nextStep(n);return st.map((x,i)=>`<a href="#${x[0]}" title="Done when: ${MASTER[x[0]]}" class="${x[2]>=1?'ok':''} ${nx&&nx[0]===x[0]?'nx':''} ${x[0]===r?'cur':''}"><span class="d">${x[2]>=1?'✓':i+1}</span>${x[1]}${x[2]>0&&x[2]<1?` · ${Math.round(x[2]*100)}%`:''}</a>`).join('')}
 const chPct=n=>{const st=steps(n);return Math.round(st.reduce((a,x)=>a+x[2],0)/st.length*100)};
 /* ---------- CEFR skills with trend ---------- */
 function skillStats(){const hist=ts=>ts.flatMap(t=>(S.tags[t]&&S.tags[t].h)||[]);const st=(h)=>{if(!h.length)return[null,null];const a=h.slice(-10),avg=a.reduce((x,y)=>x+y,0)/a.length;const prev=h.slice(-20,-10);const tr=prev.length>=4?avg-prev.reduce((x,y)=>x+y,0)/prev.length:null;return[avg,tr]};
  const wr=Object.values(S.wr||{});const ex=S.exam.filter(e=>e.parts&&e.parts.Schreiben).map(e=>e.parts.Schreiben[0]/e.parts.Schreiben[1]);const wall=[...wr,...ex];
- return[['Lesen','lesen',...st(hist(['lesen']))],['Hören','hoeren',...st(hist(['hoeren','diktat']))],['Schreiben','schreiben',wall.length?wall.slice(-5).reduce((a,b)=>a+b,0)/Math.min(5,wall.length):null,wall.length>=4?wall.slice(-2).reduce((a,b)=>a+b,0)/2-wall.slice(-4,-2).reduce((a,b)=>a+b,0)/2:null],['Sprechen','dialog',...st(hist(['sprechen']))]]}
+ return[['Lesen','lesen',...st(hist(['lesen']))],['Hören','hoeren',...st(hist(['hoeren','diktat']))],['Schreiben','schreiben',wall.length?wall.slice(-5).reduce((a,b)=>a+b,0)/Math.min(5,wall.length):null,wall.length>=4?wall.slice(-2).reduce((a,b)=>a+b,0)/2-wall.slice(-4,-2).reduce((a,b)=>a+b,0)/2:null],['Dialog (written)','dialog',...st(hist(['sprechen']))]]}
 function skillsHTML(){return `<div class="skills">${skillStats().map(([n,r,a,t])=>`<a class="sk" href="#${r}" style="text-decoration:none;color:inherit"><span class="small mute">${n}</span><b>${a==null?'–':Math.round(a*100)+'%'}</b><div class="bar"><i style="width:${a==null?0:Math.round(a*100)}%;background:${a==null?'var(--line)':a<.6?'var(--red)':a<.8?'var(--sun)':'var(--ok)'}"></i></div><span class="tr ${t>0.04?'up':t<-0.04?'dn':'mute'}">${a==null?'Not practised yet':t==null?'Keep practising to see your trend':t>0.04?`↑ +${Math.round(t*100)} points recently`:t<-0.04?`↓ ${Math.round(t*100)} points recently`:'→ stable'}</span></a>`).join('')}</div>`}
 /* ---------- onboarding ---------- */
 function onboard(){if(S.onb)return;const P=[['Willkommen! · خوش آمدید','This app follows your book <i>Netzwerk neu B1</i>. Choose your chapter at the top. Everything (words, grammar, exercises) then shows that chapter.','کتاب خود را دنبال کنید: فصل را در بالا انتخاب کنید.'],['Your daily plan','The start page shows <b>Continue learning</b> and a 10–20 minute plan: due flashcards, new words, your weakest topic, mistakes to fix.','هر روز ۱۰ تا ۲۰ دقیقه: برنامهٔ روزانه را در صفحهٔ اول دنبال کنید.'],['Help when you need it','Switch explanations between <b>EN</b> and <b>دری</b> at the top right. Tap any speaker to hear German. Ask the <b>KI-Tutor</b> anything.','زبان توضیحات را در بالا انتخاب کنید و از «KI-Tutor» سوال بپرسید.']];let i=0;
- const o=document.createElement('div');o.className='ovl';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');document.body.append(o);
- const close=()=>{S.onb=1;save();o.remove()};const dr=()=>{o.innerHTML=`<div class="box"><div class="dots">${P.map((_,k)=>`<i class="${k===i?'on':''}"></i>`).join('')}</div><h2 style="font-size:28px">${P[i][0]}</h2><p>${P[i][1]}</p><p class="fa">${P[i][2]}</p><div class="foot" style="justify-content:space-between"><button class="btn ghost" id="obs">Skip</button><button class="btn pri" id="obn">${i<P.length-1?'Next':'Start learning'}</button></div></div>`;
-  $('#obs').onclick=close;$('#obn').onclick=()=>{if(i<P.length-1){i++;dr()}else close()};$('#obn').focus()};dr();o.onkeydown=e=>{if(e.key==='Escape')close()}}
+ const prevF=document.activeElement;const o=document.createElement('div');o.className='ovl';o.setAttribute('aria-label','Welcome guide');o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');document.body.append(o);
+ const close=()=>{S.onb=1;save();o.remove();if(prevF&&prevF.focus)prevF.focus();else $('#app').focus()};const dr=()=>{o.innerHTML=`<div class="box"><div class="dots">${P.map((_,k)=>`<i class="${k===i?'on':''}"></i>`).join('')}</div><h2 style="font-size:28px">${P[i][0]}</h2><p>${P[i][1]}</p><p class="fa">${P[i][2]}</p><div class="foot" style="justify-content:space-between"><button class="btn ghost" id="obs">Skip</button><button class="btn pri" id="obn">${i<P.length-1?'Next':'Start learning'}</button></div></div>`;
+  $('#obs').onclick=close;$('#obn').onclick=()=>{if(i<P.length-1){i++;dr()}else close()};$('#obn').focus()};dr();o.onkeydown=e=>{if(e.key==='Escape'){close();return}if(e.key==='Tab'){const f=$$('button',o);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}}}
 
 /* ---------- START ---------- */
 function streak(){let d=new Date(),n=0;if(!S.log[dstr(d)])d.setDate(d.getDate()-1);while(S.log[dstr(d)]){n++;d.setDate(d.getDate()-1)}return n}
@@ -424,16 +432,16 @@ function vStart(el){
  el.innerHTML=`<div class="hero"><div class="wrap"><div>
   <div class="kicker">Netzwerk neu B1 · Kursbuch + Übungsbuch · 12 Kapitel</div><h1>${S.last?'Willkommen zurück!':'Gute Reise!'}</h1>
   ${(()=>{const c=CH(S.ch),nx=nextStep(S.ch),pc=chPct(S.ch);const lastR=S.last&&S.last.r&&RN[S.last.r]&&S.last.ch===S.ch&&(!nx||S.last.r!==nx[0])?S.last.r:null;
-   return `<div class="cont"><span class="mute small">Continue learning · Kapitel ${c.n}</span><div class="big">${esc(c.title)}</div><div class="row small" style="justify-content:space-between"><span>Chapter progress</span><b>${pc}%</b></div><div class="bar"><i style="width:${pc}%"></i></div>
-   ${nx?`<span class="small"><b>Recommended next:</b> ${esc(nx[1])}${nx[2]>0?` (${Math.round(nx[2]*100)}% done)`:''}</span><a class="btn pri" href="#${nx[0]}">Continue: ${esc(nx[1])}</a>`:`<span class="small"><b>Chapter complete!</b> Review your mistakes or move on.</span><button class="btn pri" id="nxch">Go to Kapitel ${Math.min(12,c.n+1)}</button>`}
-   ${lastR?`<a href="#${lastR}" class="small" style="color:var(--sea)">Or resume where you stopped: ${RN[lastR]}</a>`:''}</div>`})()}
+   return `<div class="cont"><span class="mute small">Continue learning · Kapitel ${c.n}</span><div class="big">${esc(c.title)}</div><div class="row small" style="justify-content:space-between"><span>Chapter mastery</span><b>${pc}%</b></div><div class="bar"><i style="width:${pc}%"></i></div>
+   ${nx?`<span class="small"><b>Recommended next:</b> ${esc(nx[1])}${nx[2]>0?` (${Math.round(nx[2]*100)}% done)`:''}</span><a class="btn pri" href="#${nx[0]}">Continue: ${esc(nx[1])}</a>`:c.n<12?`<span class="small"><b>Chapter complete!</b> Review your mistakes or move on.</span><button class="btn pri" id="nxch">Go to Kapitel ${c.n+1}</button>`:`<span class="small"><b>You finished the last chapter!</b> Now review the whole book.</span><a class="btn pri" href="#pruefung">Take a full B1 mock exam</a><a class="small" href="#fehlerbuch" style="color:var(--hi)">Or review your open mistakes</a>`}
+   ${lastR?`<a href="#${lastR}" class="small" style="color:var(--hi)">Or resume where you stopped: ${RN[lastR]}</a>`:''}</div>`})()}
   <p class="fa small" style="color:#d6ecf3;margin:6px 0 0">ادامهٔ یادگیری: قدم بعدی پیشنهادشده را انتخاب کنید.</p>
   <div class="stats"><div class="stat"><b>${mastered(all)}</b><span>of ${all.length} words mastered</span></div><div class="stat"><b>${all.filter(isDue).length}</b><span>cards due today</span></div><div class="stat"><b>${done}/${totEx}</b><span>exercises done</span></div><div class="stat"><b>${streak()}</b><span>day streak</span></div></div>
  </div>${HERO}</div></div>
- <div class="band"><div class="wrap"><div class="sechead"><h2>Your skills</h2><p class="mute small">Your last answers in each skill. The arrow shows the recent trend.</p></div>${skillsHTML()}</div><div class="wrap grid2"><div><div class="sechead"><h2>Heute: 10–20 minutes</h2></div><div class="plan" id="plan"></div>
+ <div class="band"><div class="wrap"><div class="sechead"><h2>Your skills</h2><p class="mute small">Your last answers in each skill; the arrow shows the recent trend. “Dialog (written)” measures typed answers in role-plays. It is not a pronunciation or speaking score.</p></div>${skillsHTML()}</div><div class="wrap grid2"><div><div class="sechead"><h2>Heute: 10–20 minutes</h2></div><div class="plan" id="plan"></div>
   <div class="sechead" style="margin-top:30px"><h2>Book tools</h2></div><div class="plan">${[['satzlabor','Satzlabor','Build sentences and see where the verb goes'],['aussprache','Aussprache-Studio','Minimal pairs, sound guide, shadowing'],['pruefung','B1 Prüfungstraining','Timed mock exam: Lesen, Hören, Schreiben, Sprechen'],['fehlerbuch','Fehlerbuch',`${S.mist.filter(m=>m.open).length} open mistakes with rules`],['persisch','Dari-Hilfe','Grammar compared with Dari · رهنمای دری']].map(t=>`<a class="pl" href="#${t[0]}" style="text-decoration:none;color:inherit"><div class="num">›</div><div><b>${t[1]}</b><p>${esc(t[2])}</p></div><span></span></a>`).join('')}</div></div>
   <div><div class="sechead"><h2>Kapitel</h2><p class="mute small">Pick the chapter you are working on.</p></div><div class="chgrid" id="chg"></div></div></div></div>`;
- const nb=$('#nxch');if(nb)nb.onclick=()=>{setCh(Math.min(12,S.ch+1));route()};
+ const nb=$('#nxch');if(nb)nb.onclick=()=>{if(S.ch<12){setCh(S.ch+1);route()}};
  const pl=plan();$('#plan').innerHTML=pl.map((p,i)=>`<div class="pl ${p.done?'done':''}"><div class="num">${p.done?'✓':i+1}</div><div><b>${esc(p.t)}</b><p>${esc(p.p)}</p></div>${p.b?`<button class="btn ${i?'':'pri'}" data-pl="${i}">${p.b[0]}</button>`:''}</div>`).join('');
  $$('[data-pl]').forEach(b=>b.onclick=()=>pl[+b.dataset.pl].b[1]());
  $('#chg').innerHTML=NW.list.map(m=>{const v=voc(m.n),c=CH(m.n);const ex=c.exercises.filter(e=>S.ex[m.n+'-'+e.id]!=null).length;const p=Math.round((mastered(v)/v.length*.6+ex/c.exercises.length*.4)*100);
@@ -924,7 +932,7 @@ function gpathHTML(){return `<div class="gpath">${[1,2,3,4].map(l=>`<div class="
 /* ---------- FORTSCHRITT ---------- */
 function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.id]).length;const ret=S.rev.n?Math.round(S.rev.ok/S.rev.n*100):null;
  const exd=NW.list.flatMap(c=>CH(c.n).exercises.map(e=>S.ex[c.n+'-'+e.id]).filter(x=>x!=null));const days=Object.keys(S.log).length;
- const skills=[['Wortschatz',['wortschatz','artikel']],['Grammatik',Object.keys(TAGN).filter(t=>!['wortschatz','artikel','lesen','hoeren','schreiben','sprechen','diktat','aussprache','other'].includes(t))],['Lesen',['lesen']],['Hören',['hoeren','diktat']],['Schreiben',['schreiben']],['Sprechen',['sprechen']],['Aussprache',['aussprache']]];
+ const skills=[['Wortschatz',['wortschatz','artikel']],['Grammatik',Object.keys(TAGN).filter(t=>!['wortschatz','artikel','lesen','hoeren','schreiben','sprechen','diktat','aussprache','other'].includes(t))],['Lesen',['lesen']],['Hören',['hoeren','diktat']],['Schreiben',['schreiben']],['Dialog (written)',['sprechen']],['Aussprache (listening)',['aussprache']]];
  const sk=skills.map(([n,ts])=>{let a=0,b=0;ts.forEach(t=>{const x=S.tags[t];if(x){a+=x.ok;b+=x.n}});return[n,b?a/b:null,b]});
  const gt=Object.keys(S.tags).filter(t=>S.tags[t].n>=2).sort((a,b)=>acc(a)-acc(b));
  const heat=[];const d0=new Date();d0.setDate(d0.getDate()-83-d0.getDay());for(let i=0;i<84+new Date().getDay()+1;i++){const d=new Date(d0);d.setDate(d0.getDate()+i);const l=S.log[dstr(d)];const n=l?Object.values(l).reduce((a,b)=>a+b,0):0;heat.push([dstr(d),n])}
@@ -989,8 +997,9 @@ function vFa(el){const G=NW.global;let ri=0;
  <div class="tgrid">${NW.list.map(c=>`<div class="tip"><h3>Kapitel ${c.n} · ${esc(c.title)}</h3>${CH(c.n).contrast.map(cmpHTML).join('')}</div>`).join('')}</div></div></div>`}
 
 /* ---------- boot ---------- */
+function fitBnav(){const b=$('#bnav');if(!b)return;const h=getComputedStyle(b).display==='none'?0:b.offsetHeight;document.body.style.paddingBottom=h?(h+8)+'px':''}
 function boot(){$('#loading').remove();const wp=document.createElement('div');wp.id='wpop';wp.className='wpop hide';wp.setAttribute('role','dialog');document.body.append(wp);snapshot();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">Kapitel ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;drawLang();route();
- window.claude?.hot?.snapshot?.(()=>S);onboard()}
+ window.claude?.hot?.snapshot?.(()=>S);onboard();fitBnav();const bro=new ResizeObserver(fitBnav);bro.observe($('#bnav'));addEventListener('resize',fitBnav)}
 let ld=0;const L0=NW.list;if(!L0.length){$('#ldmsg').textContent='No chapters found.'}
 L0.forEach(m=>{const s=document.createElement('script');s.src=`data/k${m.n}.js?v=${NW.ver||''}`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading chapter ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});
 try{speechSynthesis.getVoices()}catch(e){}

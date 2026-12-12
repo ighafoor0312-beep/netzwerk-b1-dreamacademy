@@ -34,4 +34,8 @@ python3 build.py                        # writes data/*.js and index.html
 ```
 
 ## Automatic checks
-Every push runs `.github/workflows/validate.yml`: all chapter files are validated and the generated `data/` and `index.html` must match `src/` (run `python3 build.py` before committing).
+Every push runs `.github/workflows/validate.yml`:
+- **validate** – all chapter files, generated `data/` + `index.html` match `src/` (run `python3 build.py` before committing), audio files exist
+- **Browser tests** – Playwright (`tests/ui.spec.js`) on desktop and a phone profile: every section renders without errors, navigation, mobile bottom bar, dark mode, mastery-based progress, chapter 12 completion, answer hints, onboarding focus, KI-Tutor answers/quota/network errors (simulated Worker)
+
+Run locally: `npm install && npx playwright install chromium && npx playwright test`

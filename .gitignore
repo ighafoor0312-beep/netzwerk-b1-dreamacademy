@@ -3,3 +3,6 @@ src/cache/
 src/k1-old/
 test.html
 __pycache__/
+node_modules/
+test-results/
+playwright-report/
