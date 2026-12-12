@@ -2023,5 +2023,322 @@
    "note": "German puts the participle in front of the noun with an adjective ending (die steigenden Preise). Dari puts the description after the noun, either with a relative clause ('قیمت‌هایی که بالا می‌روند') or with an ezafe adjective ('قیمت‌های رو به افزایش').",
    "noteFa": "آلمانی اسم‌فاعل یا اسم‌مفعول را پیش از اسم با پایان صفت می‌آورد: die steigenden Preise. دری توصیف را بعد از اسم می‌گذارد، یا با جملهٔ موصولی: «قیمت‌هایی که بلند می‌روند»، یا با صفت اضافی: «قیمت‌های رو به افزایش»."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Infotext",
+   "title": "Online-Banking: So geht es Schritt für Schritt",
+   "text": "Immer mehr Kunden erledigen ihre Bankgeschäfte im Internet. Das spart Zeit, denn man muss nicht mehr zur Filiale fahren und vor dem Schalter warten. Die steigende Zahl der Nutzer zeigt, dass das Angebot beliebt ist.\n\nFür das Online-Banking braucht man ein eröffnetes Konto und einen Benutzernamen. Diese Daten bekommt man von der Bank per Post. Danach kann man sich einloggen. Im Menü findet man alle wichtigen Funktionen: den Kontoauszug ansehen, eine Überweisung machen oder einen Dauerauftrag einrichten. Für die Miete ist ein Dauerauftrag praktisch, weil der Betrag jeden Monat automatisch bezahlt wird. Bei einer normalen Überweisung muss man die IBAN des Empfängers eintragen. Neu ist die Fotoüberweisung: Man fotografiert die Rechnung, und die Daten werden automatisch eingetragen.\n\nWichtig ist die Sicherheit. Je vorsichtiger man mit seinen Daten umgeht, desto kleiner ist das Risiko. Man sollte das Passwort niemals weitergeben und keine Links aus verdächtigen E-Mails öffnen. Die Kontoführungsgebühr ist bei Online-Banken oft geringer als bei einer Filiale. Wer unsicher ist, kann bei der Bank anrufen. Die Mitarbeiter helfen gern.",
+   "gloss": [
+    [
+     "Filiale",
+     "branch (of a bank)",
+     "شعبه"
+    ],
+    [
+     "Schalter",
+     "counter",
+     "کاونتر، پیشخوان"
+    ],
+    [
+     "eröffnetes",
+     "opened",
+     "باز شده"
+    ],
+    [
+     "einloggen",
+     "to log in",
+     "وارد حساب شدن"
+    ],
+    [
+     "Kontoauszug",
+     "bank statement",
+     "صورت‌حساب بانکی"
+    ],
+    [
+     "Dauerauftrag",
+     "standing order",
+     "پرداخت منظم خودکار"
+    ],
+    [
+     "Überweisung",
+     "bank transfer",
+     "انتقال پول"
+    ],
+    [
+     "Kontoführungsgebühr",
+     "account maintenance fee",
+     "فیس نگهداری حساب"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Für das Online-Banking muss man zur Filiale gehen.",
+       false
+      ],
+      [
+       "Den Benutzernamen bekommt man per Post.",
+       true
+      ],
+      [
+       "Für die Miete ist ein Dauerauftrag praktisch.",
+       true
+      ],
+      [
+       "Bei der Fotoüberweisung muss man die Daten selbst eintippen.",
+       false
+      ],
+      [
+       "Man soll sein Passwort an Freunde weitergeben.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was macht man bei der Fotoüberweisung?",
+       [
+        "Man fotografiert die Rechnung.",
+        "Man schickt Bargeld.",
+        "Man ruft die Bank an."
+       ],
+       0
+      ],
+      [
+       "Wie sind die Gebühren bei Online-Banken oft?",
+       [
+        "höher als bei einer Filiale",
+        "geringer als bei einer Filiale",
+        "genauso hoch wie früher"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Was muss man bei einer normalen Überweisung eintragen?",
+       "IBAN/die IBAN"
+      ],
+      [
+       "Was fotografiert man bei der Fotoüberweisung?",
+       "Rechnung/die Rechnung"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Blog",
+   "title": "Mein Sparjahr",
+   "text": "Vor einem Jahr habe ich beschlossen, mein Geld besser zu planen. Ich verdiene als Verkäuferin 1900 Euro im Monat, und trotzdem war am Monatsende oft nichts mehr übrig. Also habe ich zuerst alle Ausgaben aufgeschrieben, auch die kleinen. Das Ergebnis war ein Schock: Allein für Kaffee zum Mitnehmen habe ich 60 Euro im Monat ausgegeben!\n\nJetzt gilt bei mir eine einfache Regel: Je mehr ich plane, desto weniger gebe ich aus. Ich überweise am ersten Tag des Monats 200 Euro auf mein Sparkonto, per Dauerauftrag. Das gesparte Geld rühre ich nicht an. Außerdem kaufe ich oft gebrauchte Sachen. Mein gebrauchtes Fahrrad war halb so teuer wie ein neues, und es fährt genauso gut.\n\nNatürlich war es am Anfang nicht leicht. Meine Freunde haben gelacht, wenn ich nicht mit ins teure Restaurant gekommen bin. Aber heute freue ich mich über die steigenden Zahlen auf meinem Konto. Im Sommer möchte ich von dem Ersparten eine Reise nach Spanien bezahlen. Ich werde nicht reich, aber ich schlafe viel ruhiger.",
+   "gloss": [
+    [
+     "beschlossen",
+     "decided",
+     "تصمیم گرفتم"
+    ],
+    [
+     "Ausgaben",
+     "expenses",
+     "مصارف"
+    ],
+    [
+     "übrig",
+     "left over",
+     "باقی‌مانده"
+    ],
+    [
+     "Ergebnis",
+     "result",
+     "نتیجه"
+    ],
+    [
+     "Sparkonto",
+     "savings account",
+     "حساب پس‌انداز"
+    ],
+    [
+     "gesparte",
+     "saved",
+     "پس‌انداز شده"
+    ],
+    [
+     "gebrauchte",
+     "used, second-hand",
+     "دست دوم"
+    ],
+    [
+     "Ersparten",
+     "savings",
+     "پس‌اندازها"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Bloggerin verdient 1900 Euro im Monat.",
+       true
+      ],
+      [
+       "Für Kaffee gibt sie 60 Euro im Monat aus.",
+       true
+      ],
+      [
+       "Sie spart jeden Monat 200 Euro per Dauerauftrag.",
+       true
+      ],
+      [
+       "Das gebrauchte Fahrrad war teurer als ein neues.",
+       false
+      ],
+      [
+       "Im Sommer will sie nach Italien fahren.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was hat sie zuerst gemacht?",
+       [
+        "Sie hat ein Sparkonto eröffnet.",
+        "Sie hat alle Ausgaben aufgeschrieben.",
+        "Sie hat ein Fahrrad gekauft."
+       ],
+       1
+      ],
+      [
+       "Wie haben die Freunde reagiert?",
+       [
+        "Sie haben gelacht.",
+        "Sie haben Geld geliehen.",
+        "Sie haben nichts gesagt."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel Geld spart sie jeden Monat?",
+       "200 Euro/200"
+      ],
+      [
+       "Als was arbeitet die Bloggerin?",
+       "Verkäuferin/als Verkäuferin"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Ein Konto eröffnen",
+  "scene": "Sie gehen in eine Bank und möchten ein Konto eröffnen. Eine Bankangestellte berät Sie.",
+  "sceneEn": "You go to a bank and want to open an account. A bank employee advises you.",
+  "sceneFa": "شما به یک بانک می‌روید و می‌خواهید حساب باز کنید. یک کارمند بانک شما را رهنمایی می‌کند.",
+  "turns": [
+   {
+    "p": "Guten Tag, was kann ich für Sie tun?",
+    "voice": "T",
+    "task": "Say hello and say that you would like to open an account.",
+    "taskFa": "سلام بدهید و بگویید که می‌خواهید یک حساب باز کنید.",
+    "model": "Guten Tag, ich möchte gern ein Konto eröffnen.",
+    "need": [
+     [
+      "account",
+      "konto"
+     ],
+     [
+      "open / want",
+      "eröffn|eroeffn|aufmachen|aufmach|möchte|moechte|brauche|will"
+     ]
+    ]
+   },
+   {
+    "p": "Gern. Brauchen Sie ein Girokonto mit Karte? Die Kontoführungsgebühr beträgt fünf Euro im Monat.",
+    "voice": "C",
+    "task": "Say yes, you need a card, and ask whether there is a cheaper account.",
+    "taskFa": "بگویید بلی، کارت ضرور دارید و بپرسید آیا حساب ارزان‌تر هم وجود دارد.",
+    "model": "Ja, ich brauche eine Karte. Gibt es auch ein günstigeres Konto?",
+    "need": [
+     [
+      "yes / card",
+      "\\bja\\b|karte|brauche"
+     ],
+     [
+      "cheaper",
+      "günstig|guenstig|billig|preiswert|kostenlos|gebühr|teuer"
+     ]
+    ]
+   },
+   {
+    "p": "Ja, das Online-Konto kostet nichts. Dafür gibt es keine Filiale in der Nähe. Welches möchten Sie?",
+    "voice": "I",
+    "task": "Choose the online account and give a reason with weil.",
+    "taskFa": "حساب آنلاین را انتخاب کنید و با weil دلیل بیاورید.",
+    "model": "Ich nehme das Online-Konto, weil es nichts kostet.",
+    "need": [
+     [
+      "online account",
+      "online"
+     ],
+     [
+      "a reason",
+      "weil|denn|\\bda\\b|kostenlos|nichts|günstig|billig"
+     ]
+    ]
+   },
+   {
+    "p": "Gut. Dann brauche ich Ihren Ausweis. Haben Sie auch schon ein Einkommen?",
+    "voice": "J",
+    "task": "Say that here is your passport and that you work and earn about 1800 euros a month.",
+    "taskFa": "بگویید که این پاسپورت شما است و کار می‌کنید و ماهانه حدود 1800 یورو درآمد دارید.",
+    "model": "Hier ist mein Pass. Ich arbeite als Fahrer und verdiene 1800 Euro im Monat.",
+    "need": [
+     [
+      "ID / passport",
+      "ausweis|\\bpass\\b|reisepass|aufenthalt"
+     ],
+     [
+      "work / income",
+      "arbeit|verdien|gehalt|einkommen|lohn|euro"
+     ]
+    ]
+   },
+   {
+    "p": "Danke. Sie bekommen Ihre Kontodaten und den Benutzernamen per Post. Haben Sie noch eine Frage?",
+    "voice": "T",
+    "task": "Ask how long it takes until you get the card.",
+    "taskFa": "بپرسید که چقدر طول می‌کشد تا کارت را بگیرید.",
+    "model": "Ja, wie lange dauert es, bis ich die Karte bekomme?",
+    "need": [
+     [
+      "how long / when",
+      "wie lange|wann|wie schnell|dauert"
+     ],
+     [
+      "card",
+      "karte|post|daten|konto"
+     ]
+    ]
+   }
+  ]
+ }
 }

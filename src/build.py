@@ -14,11 +14,11 @@ manifest = []
 for p in sorted(glob.glob(f"{SRC}/chapters/k*.json"), key=lambda p: int(re.findall(r"k(\d+)", p)[0])):
     d = json.load(open(p, encoding="utf-8"))
     n = d["n"]
-    d["audio"] = {k: idx.get(f"k{n}-{k}") for k in "vegpds"}
+    d["audio"] = {k: idx.get(f"k{n}-{k}") for k in "vegpdsrq"}
     d["tracks"] = [L["id"] for L in d["listen"] if idx.get(f"k{n}-{L['id']}")]
     open(f"{DATA}/k{n}.js", "w", encoding="utf-8").write(f"NW.add({dump(d)});\n")
     manifest.append({"n": n, "title": d["title"], "titleEn": d["titleEn"], "titleFa": d["titleFa"],
-                     "words": len(d["vocab"]), "ex": len(d["exercises"]), "audio": all(d["audio"].values())})
+                     "words": len(d["vocab"]), "ex": len(d["exercises"]), "audio": all(v for k, v in d["audio"].items() if k in "vegpds")})
 g = json.load(open(f"{SRC}/global.json", encoding="utf-8"))
 g["audio"] = {k: idx.get(f"g-{k}") for k in ("pairs", "lab", "fa")}
 open(f"{DATA}/global.js", "w", encoding="utf-8").write(f"NW.global={dump(g)};\nNW.list={dump(manifest)};\n")

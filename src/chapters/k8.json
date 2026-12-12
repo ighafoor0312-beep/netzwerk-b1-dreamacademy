@@ -2232,5 +2232,323 @@
    "note": "German marks the owner of the body part with a dative reflexive pronoun (mir) and uses the article (die Zähne). Persian uses a possessive suffix (دندان‌هایم) and has no reflexive pronoun here.",
    "noteFa": "در آلمانی صاحب عضو بدن با ضمیر بازتابی Dativ نشان داده می‌شود، مثل mir، و artikel می‌آید، مثل die Zähne. در دری از ضمیر ملکی پیوسته مثل «دندان‌هایم» استفاده می‌کنیم و ضمیر بازتابی لازم نیست."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Infotext",
+   "title": "Besuch im Stadtklinikum: Informationen und Regeln",
+   "text": "Besuchszeit ist täglich von 14 bis 19 Uhr. Besucher brauchen sich nicht anzumelden, sie müssen aber am Haupteingang ihren Namen in eine Liste eintragen. Kinder unter zwölf Jahren dürfen nur in Begleitung eines Erwachsenen kommen.\n\nSowohl auf den Stationen als auch in den Zimmern ist Rauchen untersagt. Handys dürfen Sie benutzen, aber bitte leise: Nehmen Sie Rücksicht auf andere Patienten. Weder Haustiere noch stark duftende Blumen sind erlaubt.\n\nPatienten brauchen keine eigene Bettwäsche mitzubringen. Bitte bringen Sie aber Bademantel, Hausschuhe, Schlafanzug und Zahnbürste mit. Wer etwas vergessen hat, kann sich in der Drogerie im Erdgeschoss etwas kaufen. Wertsachen sollten Sie entweder zu Hause lassen oder im Safe aufbewahren.\n\nWenn Sie sich nicht wohlfühlen, brauchen Sie nur auf den Alarmknopf neben dem Bett zu drücken. Eine Pflegerin oder ein Pfleger kommt dann sofort. Im Notfall ist die Notaufnahme rund um die Uhr geöffnet; der Notruf ist 112. Die Entlassung findet normalerweise bis zehn Uhr statt.",
+   "gloss": [
+    [
+     "Besuchszeit",
+     "visiting hours",
+     "وقت ملاقات"
+    ],
+    [
+     "Haupteingang",
+     "main entrance",
+     "دروازهٔ اصلی"
+    ],
+    [
+     "untersagt",
+     "forbidden",
+     "ممنوع"
+    ],
+    [
+     "Rücksicht",
+     "consideration",
+     "رعایت، ملاحظه"
+    ],
+    [
+     "Drogerie",
+     "drugstore",
+     "دکان لوازم صحی و آرایشی"
+    ],
+    [
+     "aufbewahren",
+     "to keep, to store",
+     "نگهداری کردن"
+    ],
+    [
+     "Alarmknopf",
+     "alarm button",
+     "دکمهٔ هشدار"
+    ],
+    [
+     "Pfleger",
+     "(male) nurse",
+     "پرستار مرد"
+    ],
+    [
+     "Entlassung",
+     "discharge",
+     "مرخص شدن از شفاخانه"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Besucher müssen sich vorher anmelden.",
+       false
+      ],
+      [
+       "Die Besuchszeit endet um 19 Uhr.",
+       true
+      ],
+      [
+       "Im Krankenhaus ist Rauchen untersagt.",
+       true
+      ],
+      [
+       "Patienten müssen ihre eigene Bettwäsche mitbringen.",
+       false
+      ],
+      [
+       "Am Haupteingang trägt man seinen Namen in eine Liste ein.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wo kann man vergessene Sachen kaufen?",
+       [
+        "in der Drogerie im Erdgeschoss",
+        "am Haupteingang",
+        "in der Notaufnahme"
+       ],
+       0
+      ],
+      [
+       "Was macht man, wenn man sich nicht wohlfühlt?",
+       [
+        "den Notruf 112 wählen",
+        "auf den Alarmknopf drücken",
+        "zum Haupteingang gehen"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Ab wann beginnt die Besuchszeit?",
+       "14 Uhr/14/vierzehn Uhr"
+      ],
+      [
+       "Wie lautet die Nummer des Notrufs?",
+       "112"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Artikel",
+   "title": "Wie Musik dem Gedächtnis hilft",
+   "text": "Viele Menschen kennen das: Man hört ein altes Lied und erinnert sich sofort an einen Sommer vor zwanzig Jahren. Forscherinnen und Forscher wollen wissen, warum das so ist. Sie vermuten, dass Musik nicht nur Gefühle weckt, sondern auch das Gehirn trainiert.\n\nIn einer Studie mussten ältere Menschen entweder ein Instrument lernen oder an einem Gymnastikkurs teilnehmen. Nach sechs Monaten konnten sich die Musiker sowohl Wörter als auch Gesichter besser merken. Das Ergebnis überrascht, denn die Teilnehmer brauchten zu Beginn weder Noten zu kennen noch musikalisch begabt zu sein. Sie brauchten nur regelmäßig zu üben.\n\nAuch beim Lernen kann Musik helfen, zwar nicht immer, aber oft. Klassische Musik wirkt beruhigend und hilft vielen, sich zu konzentrieren. Pop mit Text dagegen stört manche Lerner, weil sie auf die Worte achten. Ein Tipp einer Forscherin: Probieren Sie aus, was Ihnen guttut. Man braucht sich nicht zu zwingen, Mozart zu hören, wenn man Jazz lieber mag. Wichtig ist, dass man sich wohlfühlt und sich Pausen gönnt.",
+   "gloss": [
+    [
+     "Forscherinnen",
+     "(female) researchers",
+     "پژوهشگران زن"
+    ],
+    [
+     "vermuten",
+     "suspect, assume",
+     "گمان می‌کنند"
+    ],
+    [
+     "Gehirn",
+     "brain",
+     "مغز"
+    ],
+    [
+     "Gymnastikkurs",
+     "exercise class",
+     "صنف ورزش"
+    ],
+    [
+     "begabt",
+     "talented",
+     "با استعداد"
+    ],
+    [
+     "regelmäßig",
+     "regularly",
+     "منظم"
+    ],
+    [
+     "beruhigend",
+     "calming",
+     "آرام‌بخش"
+    ],
+    [
+     "gönnt",
+     "allows oneself",
+     "برای خود روا می‌دارد"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Studie dauerte sechs Monate.",
+       true
+      ],
+      [
+       "Die Teilnehmer mussten vorher Noten kennen.",
+       false
+      ],
+      [
+       "Die Musiker konnten sich Wörter und Gesichter besser merken.",
+       true
+      ],
+      [
+       "Pop mit Text hilft allen Menschen beim Lernen.",
+       false
+      ],
+      [
+       "Die Forscherin empfiehlt, selbst auszuprobieren, was einem guttut.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Welche zwei Gruppen gab es in der Studie?",
+       [
+        "Musik oder Gymnastik",
+        "Jazz oder Klassik",
+        "Wörter oder Gesichter"
+       ],
+       0
+      ],
+      [
+       "Warum stört Pop mit Text manche Lerner?",
+       [
+        "Er ist zu laut.",
+        "Sie achten auf die Worte.",
+        "Er ist zu langsam."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie lange dauerte die Studie?",
+       "sechs Monate/6 Monate"
+      ],
+      [
+       "Welche Musik wirkt beruhigend?",
+       "klassische Musik/Klassik/klassische"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Beim Arzt",
+  "scene": "Du hast Kopfschmerzen und fühlst dich nicht gut. Du bist in der Arztpraxis.",
+  "sceneEn": "You have a headache and do not feel well. You are at the doctor's office.",
+  "sceneFa": "تو سردرد داری و حالت خوب نیست. در مطب داکتر هستی.",
+  "turns": [
+   {
+    "p": "Guten Tag. Was fehlt Ihnen denn?",
+    "voice": "C",
+    "task": "Describe your symptoms (headache, dizzy).",
+    "taskFa": "علائمت را بگو، مثلاً سردرد و سرگیجه.",
+    "model": "Guten Tag. Ich habe seit gestern starke Kopfschmerzen, und mir ist schwindelig.",
+    "need": [
+     [
+      "symptom",
+      "(kopf|bauch|hals|rücken|schmerz|schwindel|fieber|übel|husten|weh)"
+     ]
+    ]
+   },
+   {
+    "p": "Haben Sie Fieber gemessen? Und haben Sie schon etwas eingenommen?",
+    "voice": "C",
+    "task": "Say you have no fever but took a painkiller.",
+    "taskFa": "بگو تب نداری، اما یک قرص دردکش خورده‌ای.",
+    "model": "Ich habe kein Fieber, aber ich habe eine Tablette gegen die Schmerzen eingenommen.",
+    "need": [
+     [
+      "fever",
+      "(fieber|kein|nicht)"
+     ],
+     [
+      "medicine",
+      "(schmerzmittel|tablette|medikament|eingenommen|genommen|nichts)"
+     ]
+    ]
+   },
+   {
+    "p": "Sie müssen sich ausruhen. Sie brauchen diese Woche nicht zu arbeiten, ich schreibe Sie krank. Ist das in Ordnung?",
+    "voice": "C",
+    "task": "Agree and ask how long you do not need to work.",
+    "taskFa": "موافقت کن و بپرس تا چه مدت لازم نیست کار کنی.",
+    "model": "Ja, danke. Wie lange brauche ich nicht zu arbeiten?",
+    "need": [
+     [
+      "ask how long",
+      "wie (lange|viele)"
+     ],
+     [
+      "work",
+      "(arbeit|krank|hause|bleiben)"
+     ]
+    ]
+   },
+   {
+    "p": "Drei Tage. Außerdem verschreibe ich Ihnen ein Medikament. Haben Sie noch eine Frage?",
+    "voice": "C",
+    "task": "Ask how often you must take the medicine.",
+    "taskFa": "بپرس دوا را چند بار باید بخوری.",
+    "model": "Ja, wie oft muss ich die Tabletten einnehmen?",
+    "need": [
+     [
+      "how often",
+      "(wie oft|wann|wie viele|wie lange)"
+     ],
+     [
+      "take medicine",
+      "(tablette|medikament|einnehmen|nehmen|medizin)"
+     ]
+    ]
+   },
+   {
+    "p": "Dreimal täglich nach dem Essen. Und trinken Sie viel Wasser.",
+    "voice": "C",
+    "task": "Thank the doctor and say you will rest and drink a lot.",
+    "taskFa": "از داکتر تشکر کن و بگو استراحت می‌کنی و زیاد آب می‌نوشی.",
+    "model": "Vielen Dank, ich werde mich ausruhen und viel Wasser trinken.",
+    "need": [
+     [
+      "thanks",
+      "dank"
+     ],
+     [
+      "rest / drink",
+      "(ausruh|erhol|wasser|trinken|tee|schlafen)"
+     ]
+    ]
+   }
+  ]
+ }
 }

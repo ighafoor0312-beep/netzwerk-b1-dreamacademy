@@ -2176,5 +2176,327 @@
     "Wir warteten, bis …"
    ]
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Nach zwanzig Jahren wieder zusammen",
+   "text": "Letzten Samstag habe ich meine alte Clique aus der Schulzeit getroffen. Wir hatten uns fast zwanzig Jahre aus den Augen verloren, nachdem jeder in eine andere Stadt gezogen war. Bevor ich zum Treffen fuhr, war ich ziemlich nervös. Ich hatte Angst, dass wir uns nichts mehr zu sagen hätten.\n\nAber schon nach fünf Minuten waren wir wieder mitten im Gespräch. Tom, der früher immer zu spät kam, hatte sich kaum verändert. Er verspätete sich auch diesmal, weil sein Zug ausgefallen war. Lena hatte inzwischen drei Kinder bekommen und arbeitet als Ärztin. Sie war so erschöpft, dass sie zuerst nur zuhören wollte, aber bald lachte sie lauter als alle anderen.\n\nWährend wir auf der Terrasse grillten, erzählte jeder von seinem Leben. Wir amüsierten uns über alte Geschichten, zum Beispiel über den Streit wegen der Klassenfahrt. Seitdem ich wieder Kontakt zu ihnen habe, fühle ich mich weniger allein. Wir haben beschlossen, uns ab jetzt jedes Jahr zu treffen. Echte Freundschaft hält eben lange, auch wenn man sich nicht jeden Tag sieht.",
+   "gloss": [
+    [
+     "Clique",
+     "group of friends",
+     "گروه دوستان"
+    ],
+    [
+     "aus den Augen verloren",
+     "lost sight of",
+     "از نظر گم کرده بودیم، تماس‌مان قطع شده بود"
+    ],
+    [
+     "erschöpft",
+     "exhausted",
+     "خسته و بی‌حال"
+    ],
+    [
+     "verspätete",
+     "was late",
+     "دیر کرد"
+    ],
+    [
+     "amüsierten",
+     "enjoyed ourselves, laughed",
+     "سرگرم شدیم، خندیدیم"
+    ],
+    [
+     "Streit",
+     "argument",
+     "دعوا، جنجال"
+    ],
+    [
+     "beschlossen",
+     "decided",
+     "تصمیم گرفته‌ایم"
+    ],
+    [
+     "Terrasse",
+     "terrace",
+     "تراس"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Freunde hatten sich fast zwanzig Jahre lang nicht gesehen.",
+       true
+      ],
+      [
+       "Der Autor war vor dem Treffen völlig ruhig.",
+       false
+      ],
+      [
+       "Tom kam diesmal pünktlich.",
+       false
+      ],
+      [
+       "Lena hat inzwischen drei Kinder.",
+       true
+      ],
+      [
+       "Die Freunde wollen sich jeden Monat treffen.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum verspätete sich Tom?",
+       [
+        "Sein Zug war ausgefallen.",
+        "Er hatte verschlafen.",
+        "Er hatte kein Geld."
+       ],
+       0
+      ],
+      [
+       "Worüber lachten die Freunde?",
+       [
+        "über den Streit wegen der Klassenfahrt",
+        "über Lenas Arbeit",
+        "über Toms Zug"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wo grillten die Freunde?",
+       "Terrasse/auf der Terrasse"
+      ],
+      [
+       "Wie viele Kinder hat Lena?",
+       "drei/3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Streit in der WG: Was soll ich tun?",
+   "text": "Hallo zusammen, ich brauche euren Rat. Ich wohne seit einem Jahr in einer WG mit Jonas. Bis vor Kurzem hatten wir uns super verstanden. Dann hatte ich ihm erlaubt, meine Kaffeemaschine zu benutzen, und seitdem macht er sie nie sauber. Als ich ihn darauf ansprach, behauptete er, ich übertreibe. Danach haben wir zwei Tage lang geschwiegen.\n\nGestern bin ich sehr spät nach Hause gekommen, nachdem ich bis acht Uhr gearbeitet hatte. Die Küche sah schrecklich aus. Ich habe mich so aufgeregt, dass ich eine harte Nachricht geschrieben habe. Bevor ich sie abgeschickt habe, hätte ich besser nachdenken sollen. Jetzt ist die Stimmung schlecht. Wie kann ich den Konflikt klären, ohne die Harmonie ganz zu zerstören?\n\nAntwort von Mira: Sprich mit ihm, während ihr zusammen esst, und nicht zwischen Tür und Angel. Und einigt euch auf einen Putzplan. Kritik hilft nur, wenn man auch zuhört.",
+   "gloss": [
+    [
+     "verstanden",
+     "understood (sich verstehen: got along)",
+     "فهمیده بودیم (با هم کنار آمده بودیم)"
+    ],
+    [
+     "behauptete",
+     "claimed",
+     "ادعا کرد"
+    ],
+    [
+     "übertreibe",
+     "exaggerate",
+     "مبالغه می‌کنم"
+    ],
+    [
+     "geschwiegen",
+     "stayed silent",
+     "خاموش ماندیم"
+    ],
+    [
+     "aufgeregt",
+     "got upset",
+     "عصبانی شدم، آشفته شدم"
+    ],
+    [
+     "Konflikt",
+     "conflict",
+     "اختلاف، درگیری"
+    ],
+    [
+     "klären",
+     "to clear up, to settle",
+     "روشن کردن، حل کردن"
+    ],
+    [
+     "Harmonie",
+     "harmony",
+     "هماهنگی، آرامش"
+    ],
+    [
+     "einigt",
+     "agree",
+     "توافق کنید"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Der Verfasser wohnt seit einem Jahr mit Jonas zusammen.",
+       true
+      ],
+      [
+       "Jonas macht die Kaffeemaschine immer sauber.",
+       false
+      ],
+      [
+       "Der Verfasser hat gestern bis acht Uhr gearbeitet.",
+       true
+      ],
+      [
+       "Der Verfasser hat die harte Nachricht nicht abgeschickt.",
+       false
+      ],
+      [
+       "Mira meint, man soll Jonas nur eine Nachricht schreiben.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wie lange haben die beiden nach dem Streit geschwiegen?",
+       [
+        "einen Tag",
+        "zwei Tage",
+        "eine Woche"
+       ],
+       1
+      ],
+      [
+       "Was rät Mira?",
+       [
+        "auszuziehen",
+        "beim Essen zu reden und einen Putzplan zu machen",
+        "die Kaffeemaschine zu verstecken"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt der Mitbewohner?",
+       "Jonas"
+      ],
+      [
+       "Bis wann hat der Verfasser gestern gearbeitet?",
+       "acht Uhr/8 Uhr/20 Uhr/acht"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Ein Streit mit einer Freundin",
+  "scene": "Du bist gestern nicht zur Party deiner Freundin Anna gekommen. Jetzt triffst du sie und willst die Sache klären.",
+  "sceneEn": "You did not come to your friend Anna's party yesterday. Now you meet her and want to sort things out.",
+  "sceneFa": "تو دیروز به مهمانی دوستت آنا نرفتی. حالا او را می‌بینی و می‌خواهی موضوع را حل کنی.",
+  "turns": [
+   {
+    "p": "Hallo. Ich bin ziemlich sauer. Du bist gestern nicht zu meiner Party gekommen. Was war los?",
+    "voice": "T",
+    "task": "Apologize and give a reason (e.g. you had worked until late).",
+    "taskFa": "معذرت بخواه و دلیل بیاور، مثلاً تا دیر وقت کار کرده بودی.",
+    "model": "Es tut mir wirklich leid. Ich bin nicht gekommen, weil ich bis spät gearbeitet hatte.",
+    "need": [
+     [
+      "apology",
+      "(tut mir (so |wirklich |echt )?leid|entschuldig|verzeih)"
+     ],
+     [
+      "reason",
+      "(weil|da |denn|nachdem|hatte|war|musste)"
+     ]
+    ]
+   },
+   {
+    "p": "Du hättest wenigstens anrufen können. Warum hast du nicht Bescheid gesagt?",
+    "voice": "T",
+    "task": "Say that your phone battery was empty before you could call.",
+    "taskFa": "بگو پیش از آنکه بتوانی زنگ بزنی، بیتری موبایلت خالی شده بود.",
+    "model": "Bevor ich dich anrufen konnte, war mein Akku leer.",
+    "need": [
+     [
+      "time clause (bevor/als/nachdem...)",
+      "\\b(bevor|nachdem|als|während|bis)\\b"
+     ],
+     [
+      "phone / battery",
+      "(akku|handy|telefon|anruf|nachricht)"
+     ]
+    ]
+   },
+   {
+    "p": "Na gut. Du arbeitest in letzter Zeit wirklich viel. Seit wann geht das so?",
+    "voice": "T",
+    "task": "Say since when you have had a lot of work and how you feel.",
+    "taskFa": "بگو از کی کارت زیاد شده و چه احساسی داری.",
+    "model": "Seit zwei Monaten habe ich ein neues Projekt, und ich bin oft erschöpft.",
+    "need": [
+     [
+      "since (seit/seitdem)",
+      "\\bseit(dem)?\\b"
+     ],
+     [
+      "work or feeling",
+      "(erschöpft|müde|stress|viel|projekt|arbeit)"
+     ]
+    ]
+   },
+   {
+    "p": "Das verstehe ich. Wie können wir das wieder gutmachen?",
+    "voice": "T",
+    "task": "Suggest meeting or going out together this weekend.",
+    "taskFa": "پیشنهاد کن آخر هفته با هم بیرون بروید یا همدیگر را ببینید.",
+    "model": "Ich lade dich am Wochenende zum Essen ein, einverstanden?",
+    "need": [
+     [
+      "suggestion",
+      "(einladen|lade|treffen|essen|kino|zusammen|vorschlag|schlage|gehen)"
+     ],
+     [
+      "time",
+      "(wochenende|samstag|sonntag|morgen|abend|nächste|heute|woche)"
+     ]
+    ]
+   },
+   {
+    "p": "Gern! Aber bevor wir gehen, versprich mir etwas.",
+    "voice": "T",
+    "task": "Promise that next time you will tell her in time.",
+    "taskFa": "قول بده که دفعهٔ بعد به موقع به او خبر بدهی.",
+    "model": "Ich verspreche dir, dass ich das nächste Mal rechtzeitig Bescheid sage.",
+    "need": [
+     [
+      "promise",
+      "versprech"
+     ],
+     [
+      "next time / in time",
+      "(nächste|künftig|immer|rechtzeitig|bescheid|anrufe)"
+     ]
+    ]
+   }
+  ]
+ }
 }

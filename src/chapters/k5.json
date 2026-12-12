@@ -2000,5 +2000,355 @@
    "note": "In German the comparative before a noun gets an adjective ending (ein bess-eres Gerät). In Persian the adjective follows the noun and does not change. Comparison is made with „als“, in Persian with „از“.",
    "noteFa": "در آلمانی صفت تفضیلی قبل از اسم پسوند می‌گیرد، مثل ein besseres Gerät. باید پسوند را با حرف تعریف و جنسیت تطبیق دهید. در دری صفت بعد از اسم می‌آید و تغییر نمی‌کند. مقایسه در آلمانی با als و در دری با «از» است."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Artikel",
+   "title": "Weniger Müll in unserer Stadt",
+   "text": "In vielen deutschen Städten landet noch immer zu viel Abfall im Mülleimer. Besonders der Kunststoff ist ein großes Problem: Plastiktüten, Flaschen und Verpackungen verschmutzen die Umwelt und schaden den Tieren. Deshalb hat die Stadt Freiburg im letzten Jahr eine neue Aktion gestartet.\n\nUm weniger Müll zu produzieren, bekommen die Bürger jetzt einen Mehrwegbecher für ihren Kaffee. Im Café kostet der Becher zwei Euro Pfand. Wer ihn zurückbringt, bekommt das Geld wieder. Damit die Aktion bekannter wird, verteilen Freiwillige in der Fußgängerzone Informationen und klären die Passanten auf.\n\nDas Resultat ist erstaunlich: Schon nach sechs Monaten liegt die Zahl der Einwegbecher um 40 Prozent niedriger. Die Stadt spart so jeden Monat mehrere Tonnen Abfall. „Die beste Maßnahme ist der Müll, der gar nicht entsteht“, sagt die Umweltbeauftragte Anna Berger.\n\nNatürlich gibt es auch Schwierigkeiten. Manche Geschäfte verlangen für den Becher mehr Pfand als andere, und nicht alle Bürger machen mit. Trotzdem will die Stadt die Aktion nächstes Jahr auf die ganze Region ausdehnen. Jeder kann sich beteiligen: Man muss nur seinen eigenen Becher mitbringen.",
+   "gloss": [
+    [
+     "Abfall",
+     "waste, rubbish",
+     "کثافات، زباله"
+    ],
+    [
+     "Kunststoff",
+     "plastic",
+     "پلاستیک"
+    ],
+    [
+     "verschmutzen",
+     "to pollute",
+     "آلوده کردن"
+    ],
+    [
+     "Mehrwegbecher",
+     "reusable cup",
+     "گیلاس چندبار مصرف"
+    ],
+    [
+     "Pfand",
+     "deposit",
+     "پول گرو، پول امانت بسته‌بندی"
+    ],
+    [
+     "verteilen",
+     "to hand out",
+     "توزیع کردن"
+    ],
+    [
+     "Passanten",
+     "passers-by",
+     "رهگذران"
+    ],
+    [
+     "Maßnahme",
+     "measure",
+     "اقدام، تدبیر"
+    ],
+    [
+     "Schwierigkeiten",
+     "difficulties",
+     "مشکلات"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Stadt Freiburg hat eine Aktion gegen Müll gestartet.",
+       true
+      ],
+      [
+       "Der Mehrwegbecher kostet im Café zwei Euro Pfand.",
+       true
+      ],
+      [
+       "Freiwillige verteilen die Informationen in der Fußgängerzone.",
+       true
+      ],
+      [
+       "Nach sechs Monaten gibt es mehr Einwegbecher als vorher.",
+       false
+      ],
+      [
+       "Alle Geschäfte verlangen genau gleich viel Pfand.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wozu verteilen Freiwillige Informationen?",
+       [
+        "Damit die Aktion bekannter wird.",
+        "Damit die Becher billiger werden.",
+        "Damit die Cafés schließen."
+       ],
+       0
+      ],
+      [
+       "Was plant die Stadt für nächstes Jahr?",
+       [
+        "Die Aktion endet.",
+        "Die Aktion soll für die ganze Region gelten.",
+        "Der Pfand wird abgeschafft."
+       ],
+       1
+      ],
+      [
+       "Was sagt Anna Berger?",
+       [
+        "Plastik ist schön.",
+        "Man braucht mehr Mülleimer.",
+        "Am besten entsteht der Müll gar nicht."
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel Pfand kostet der Becher im Café (in Euro)?",
+       "2/zwei"
+      ],
+      [
+       "Um wie viel Prozent liegt die Zahl der Einwegbecher niedriger?",
+       "40/vierzig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Wetter und Klima: Eure Meinung?",
+   "text": "Lena: Gestern hat es in unserer Gegend den ganzen Tag gehagelt, und am Abend gab es einen starken Sturm mit Blitz und Donner. Früher war das Wetter im Sommer milder. Ist das der Klimawandel?\n\nTim: Ich glaube schon. Die Wettervorhersage meldet immer öfter extreme Hitze oder schwere Gewitter. Die Ursache ist vor allem der hohe Ausstoß von Abgasen. Wir sollten mehr Bus und Bahn fahren, um die Luft zu schützen.\n\nMarie: Ich sehe das etwas anders. Natürlich ist das Klima wichtig, aber das Wetter ist nicht jedes Jahr gleich. Im Durchschnitt war der Winter bei uns in den letzten Jahren trotzdem wärmer als früher, das stimmt allerdings.\n\nJonas: Mein Standpunkt ist: Jeder kann etwas tun. Ich verbrauche weniger Strom, weil ich alte Geräte durch bessere ersetzt habe. Das Neue ist sparsamer als das Alte, und mein Stromverbrauch liegt jetzt bei nur 2.000 Kilowattstunden im Jahr.\n\nLena: Danke für eure Antworten! Ich werde nächste Woche an einer Aktion für mehr Bäume in der Stadt teilnehmen. Vielleicht kommt ja jemand mit?",
+   "gloss": [
+    [
+     "gehagelt",
+     "hailed",
+     "تگرگ باریدن"
+    ],
+    [
+     "Sturm",
+     "storm",
+     "طوفان"
+    ],
+    [
+     "Blitz",
+     "lightning",
+     "برق آسمانی، رعد"
+    ],
+    [
+     "Donner",
+     "thunder",
+     "غرش آسمان"
+    ],
+    [
+     "milder",
+     "milder",
+     "ملایم‌تر"
+    ],
+    [
+     "Wettervorhersage",
+     "weather forecast",
+     "پیش‌بینی هوا"
+    ],
+    [
+     "Abgasen",
+     "exhaust gases",
+     "گاز‌های دودکش"
+    ],
+    [
+     "Durchschnitt",
+     "average",
+     "اوسط"
+    ],
+    [
+     "Standpunkt",
+     "point of view",
+     "دیدگاه"
+    ],
+    [
+     "Stromverbrauch",
+     "electricity consumption",
+     "مصرف برق"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Lena erzählt von einem Sturm mit Blitz und Donner.",
+       true
+      ],
+      [
+       "Tim ist der Meinung, dass es keinen Klimawandel gibt.",
+       false
+      ],
+      [
+       "Marie sagt, dass die Winter im Durchschnitt wärmer geworden sind.",
+       true
+      ],
+      [
+       "Jonas hat alte Geräte durch sparsamere ersetzt.",
+       true
+      ],
+      [
+       "Lena will nächste Woche einen Ausflug ans Meer machen.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was ist laut Tim die Ursache für das Wetterproblem?",
+       [
+        "Zu viele Bäume",
+        "Der hohe Ausstoß von Abgasen",
+        "Die Wettervorhersage"
+       ],
+       1
+      ],
+      [
+       "Warum verbraucht Jonas weniger Strom?",
+       [
+        "Er wohnt allein.",
+        "Er benutzt neue, sparsamere Geräte.",
+        "Er schaltet nie das Licht an."
+       ],
+       1
+      ],
+      [
+       "Was will Lena machen?",
+       [
+        "An einer Baum-Aktion teilnehmen",
+        "Ein neues Auto kaufen",
+        "Die Stadt verlassen"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viele Kilowattstunden verbraucht Jonas pro Jahr?",
+       "2000/2.000/zweitausend"
+      ],
+      [
+       "Wer sieht das Thema etwas anders (Name)?",
+       "Marie"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Bei der Umweltgruppe",
+  "scene": "Du bist bei einem Treffen der Umweltgruppe im Stadtteil. Du möchtest dich engagieren und fragst nach einer Aktion.",
+  "sceneEn": "You are at a meeting of the local environmental group. You want to get involved and ask about an action.",
+  "sceneFa": "تو در جلسهٔ گروه محیط‌زیست ناحیه هستی. می‌خواهی فعالانه کمک کنی و دربارهٔ یک برنامه می‌پرسی.",
+  "turns": [
+   {
+    "p": "Hallo und willkommen! Schön, dass Sie da sind. Wie kann ich Ihnen helfen?",
+    "voice": "T",
+    "task": "Say that you want to get involved for the environment.",
+    "taskFa": "بگو که می‌خواهی برای محیط‌زیست فعالیت کنی.",
+    "model": "Guten Tag! Ich möchte mich gern für den Umweltschutz engagieren.",
+    "need": [
+     [
+      "want / would like",
+      "möcht|will|würde|möchte|interessier"
+     ],
+     [
+      "environment / engage",
+      "umwelt|engagier|mitmachen|helfen|beteilig"
+     ]
+    ]
+   },
+   {
+    "p": "Das freut uns sehr. Am Samstag sammeln wir Müll im Park. Haben Sie Zeit?",
+    "voice": "C",
+    "task": "Say yes and ask what time the action starts.",
+    "taskFa": "بگو بلی و بپرس برنامه چه ساعتی شروع می‌شود.",
+    "model": "Ja, ich habe am Samstag Zeit. Wann fängt die Aktion an?",
+    "need": [
+     [
+      "yes / have time",
+      "\\bja\\b|gern|zeit|klar|gut"
+     ],
+     [
+      "ask when",
+      "wann|um wie viel uhr|wie spät|uhrzeit"
+     ]
+    ]
+   },
+   {
+    "p": "Wir treffen uns um zehn Uhr am Eingang. Bringen Sie bitte Handschuhe mit.",
+    "voice": "T",
+    "task": "Say you will bring gloves and ask if you need anything else.",
+    "taskFa": "بگو دستکش می‌آوری و بپرس آیا چیز دیگری لازم است.",
+    "model": "Gut, ich bringe Handschuhe mit. Brauche ich noch etwas anderes?",
+    "need": [
+     [
+      "gloves",
+      "handschuh"
+     ],
+     [
+      "ask what else",
+      "noch|sonst|weitere|anderes|brauche|muss"
+     ]
+    ]
+   },
+   {
+    "p": "Nein, Müllsäcke haben wir. Warum ist Ihnen der Umweltschutz eigentlich wichtig?",
+    "voice": "C",
+    "task": "Explain why: so that the planet stays clean for the children (use damit or um ... zu).",
+    "taskFa": "توضیح بده چرا: تا زمین برای کودکان پاک بماند (با damit یا um ... zu).",
+    "model": "Ich möchte etwas tun, damit die Erde für meine Kinder sauber bleibt.",
+    "need": [
+     [
+      "damit / um ... zu",
+      "damit|\\bum\\b.*\\bzu\\b"
+     ],
+     [
+      "environment / earth / children",
+      "erde|umwelt|natur|kinder|sauber|zukunft|müll|klima"
+     ]
+    ]
+   },
+   {
+    "p": "Das ist eine schöne Idee. Möchten Sie auch bei unserer nächsten Aktion helfen?",
+    "voice": "T",
+    "task": "Say yes, gladly, and thank them.",
+    "taskFa": "بگو بلی با خوشی و تشکر کن.",
+    "model": "Ja, sehr gern. Vielen Dank für die Einladung!",
+    "need": [
+     [
+      "yes / gladly",
+      "\\bja\\b|gern|natürlich|klar|gerne"
+     ],
+     [
+      "thanks",
+      "dank|super|toll"
+     ]
+    ]
+   }
+  ]
+ }
 }

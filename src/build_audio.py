@@ -70,6 +70,14 @@ def chapter_jobs(d):
         f"k{n}-d": [(clean(x), V["T"], "-15%") for x in d["dict"]],
         f"k{n}-s": [(clean(x["model"]), V["C"], "-5%") for x in d["speaking"]] + [(clean(d["writing"]["model"]), V["T"], "-5%")],
     }
+    if d.get("reading"):
+        s[f"k{n}-r"] = [(clean(r["text"]).replace("\n\n", "\n"), vo(i), "-5%") for i, r in enumerate(d["reading"])]
+    if d.get("dialog"):
+        q = []
+        for t in d["dialog"]["turns"]:
+            q.append((clean(t["p"]), V[t["voice"]], "-5%"))
+            q.append((clean(t["model"]), V["C"] if t["voice"] in "TI" else V["T"], "-8%"))
+        s[f"k{n}-q"] = q
     tracks = {f"k{n}-{L['id']}": [(clean(t), V[w], "-5%") for w, t in L["lines"]] for L in d["listen"]}
     return s, tracks
 

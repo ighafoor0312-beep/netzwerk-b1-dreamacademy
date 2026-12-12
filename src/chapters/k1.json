@@ -2428,5 +2428,342 @@
    "note": "German uses zu + infinitive at the end of the clause (aufzustehen); Persian uses a subjunctive verb (پا شوم) with a personal ending.",
    "noteFa": "آلمانی از zu + مصدر در آخر جمله استفاده می‌کند: aufzustehen. دری فعل التزامی با شناسه می‌آورد: پا شوم."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Blog",
+   "title": "Mein erster Winterurlaub in den Bergen",
+   "text": "Ich hatte nie Lust, im Winter in die Berge zu fahren. Skifahren war mir zu teuer, und ich finde es anstrengend, schwere Skischuhe zu tragen. Trotzdem habe ich mich im Januar entschieden, mit meiner Schwester eine Woche in ein kleines Skigebiet in Tirol zu fahren, weil sie dort ihren Geburtstag feiern wollte.\n\nObwohl wir Anfängerinnen waren, hat uns der Skikurs sofort Spaß gemacht. Unser Lehrer, Herr Moser, hat uns geduldig erklärt, wie man bremst. Am zweiten Tag haben wir es sogar geschafft, den Skilift allein zu benutzen. Am Abend waren wir immer sehr müde, da wir den ganzen Tag draußen gewesen waren.\n\nBesonders schön fand ich die Ruhe am Morgen. Ich habe versucht, jeden Tag ein Foto vom Sonnenaufgang zu machen. Das Hotel war einfach, aber gemütlich, und das Frühstück war ausgezeichnet. Leider hat es am letzten Tag so stark geschneit, dass die Busse nicht mehr fahren konnten. Wir mussten einen Tag länger bleiben. Das war kein Problem, denn wir hatten ohnehin nicht vor, schon früh abzureisen. Nächstes Jahr möchte ich wieder hinfahren.",
+   "gloss": [
+    [
+     "Skigebiet",
+     "ski area",
+     "منطقهٔ اسکی"
+    ],
+    [
+     "Anfängerinnen",
+     "beginners (female)",
+     "مبتدی‌ها (خانم‌ها)"
+    ],
+    [
+     "geduldig",
+     "patiently",
+     "با حوصله"
+    ],
+    [
+     "bremst",
+     "brakes, slows down",
+     "ترمز می‌کند"
+    ],
+    [
+     "Skilift",
+     "ski lift",
+     "تله‌اسکی"
+    ],
+    [
+     "Sonnenaufgang",
+     "sunrise",
+     "طلوع آفتاب"
+    ],
+    [
+     "gemütlich",
+     "cosy",
+     "راحت و دل‌چسپ"
+    ],
+    [
+     "abzureisen",
+     "to leave, to depart",
+     "حرکت کردن، رفتن از جایی"
+    ],
+    [
+     "anstrengend",
+     "tiring",
+     "خسته‌کننده"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Autorin hatte vor der Reise große Lust auf einen Winterurlaub.",
+       false
+      ],
+      [
+       "Die Autorin fährt mit ihrer Schwester nach Tirol.",
+       true
+      ],
+      [
+       "Die beiden Frauen konnten vor der Reise schon gut Ski fahren.",
+       false
+      ],
+      [
+       "Der Skikurs hat den Frauen Spaß gemacht.",
+       true
+      ],
+      [
+       "Sie sind einen Tag früher als geplant abgereist.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum fahren sie nach Tirol?",
+       [
+        "Die Schwester wollte dort ihren Geburtstag feiern.",
+        "Die Autorin wollte Skilehrerin werden.",
+        "Das Hotel war sehr billig."
+       ],
+       0
+      ],
+      [
+       "Warum mussten sie einen Tag länger bleiben?",
+       [
+        "Das Hotel war voll.",
+        "Es hat so stark geschneit, dass die Busse nicht fuhren.",
+        "Die Autorin war krank."
+       ],
+       1
+      ],
+      [
+       "Wie war das Hotel?",
+       [
+        "Luxuriös und teuer",
+        "Einfach, aber gemütlich",
+        "Laut und schmutzig"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie heißt der Skilehrer?",
+       "Moser/Herr Moser"
+      ],
+      [
+       "Wie lange dauert die Reise?",
+       "eine Woche/1 Woche/sieben Tage/7 Tage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Anzeige",
+   "title": "Reiseangebote für den Frühling",
+   "text": "Sonne, Strand und Meer! Acht Tage an der türkischen Küste ab 499 Euro pro Person. Das Hotel liegt direkt am Strand, die Strandpromenade ist nur fünf Minuten entfernt. Obwohl der Preis niedrig ist, sind Halbpension und Flughafentransfer inklusive. Buchen Sie bis zum 31. März, um zehn Prozent zu sparen!\n\nAktiv in den Alpen: Wandern, Klettern, Entspannen. Wir bieten Ihnen sechs Tage in einer gemütlichen Berghütte in Südtirol für 380 Euro. Vergessen Sie nicht, feste Schuhe mitzubringen! Weil die Gruppe klein ist (höchstens zwölf Personen), ist es nötig, früh zu reservieren. Die Anreise mit dem Zug ist möglich.\n\nStädtereise nach Wien: Drei Tage Kultur, Kaffeehäuser und Musik für nur 245 Euro. Da das Hotel im Zentrum liegt, brauchen Sie kein Auto. Es lohnt sich, die Stadtführung am Samstag zu machen, sie ist im Preis enthalten. Anmeldung unter 0800 555 12 34.",
+   "gloss": [
+    [
+     "Küste",
+     "coast",
+     "ساحل"
+    ],
+    [
+     "Strandpromenade",
+     "beach promenade",
+     "پیاده‌روی کنار ساحل"
+    ],
+    [
+     "Halbpension",
+     "half board",
+     "صبحانه و شام"
+    ],
+    [
+     "inklusive",
+     "included",
+     "شامل"
+    ],
+    [
+     "Berghütte",
+     "mountain hut",
+     "کلبهٔ کوهستانی"
+    ],
+    [
+     "reservieren",
+     "to reserve",
+     "رزرو کردن"
+    ],
+    [
+     "Anreise",
+     "journey there, arrival",
+     "رسیدن به مقصد"
+    ],
+    [
+     "Stadtführung",
+     "guided city tour",
+     "گشت با رهنما در شهر"
+    ],
+    [
+     "Anmeldung",
+     "registration",
+     "ثبت‌نام"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Angebot an der Küste dauert acht Tage.",
+       true
+      ],
+      [
+       "Das Hotel an der Küste ist weit vom Strand entfernt.",
+       false
+      ],
+      [
+       "Die Reise nach Südtirol kostet 380 Euro.",
+       true
+      ],
+      [
+       "In Wien braucht man unbedingt ein Auto.",
+       false
+      ],
+      [
+       "Die Stadtführung in Wien kostet extra.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was ist beim Angebot an der Küste inklusive?",
+       [
+        "Halbpension und Flughafentransfer",
+        "Nur das Hotelzimmer",
+        "Eine Stadtführung"
+       ],
+       0
+      ],
+      [
+       "Warum muss man in Südtirol früh reservieren?",
+       [
+        "Die Gruppe ist klein.",
+        "Die Reise ist sehr billig.",
+        "Es gibt keinen Zug."
+       ],
+       0
+      ],
+      [
+       "Bis wann kann man für die Reise an die Küste Rabatt bekommen?",
+       [
+        "bis zum 31. März",
+        "bis zum 1. Mai",
+        "bis zum Samstag"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel kostet die Städtereise nach Wien?",
+       "245/245 Euro"
+      ],
+      [
+       "Wie viele Personen können höchstens nach Südtirol mitfahren?",
+       "zwölf/12"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Im Reisebüro",
+  "scene": "Sie sind im Reisebüro und möchten einen Urlaub buchen. Die Mitarbeiterin berät Sie.",
+  "sceneEn": "You are in a travel agency and want to book a holiday. The employee advises you.",
+  "sceneFa": "شما در دفتر سیاحتی هستید و می‌خواهید یک سفر رخصتی رزرو کنید. کارمند شما را رهنمایی می‌کند.",
+  "turns": [
+   {
+    "p": "Guten Tag! Wie kann ich Ihnen helfen?",
+    "voice": "T",
+    "task": "Say that you would like to book a holiday and where (e.g. by the sea).",
+    "taskFa": "بگویید که می‌خواهید یک سفر رخصتی رزرو کنید و کجا (مثلاً کنار دریا).",
+    "model": "Guten Tag! Ich möchte einen Urlaub am Meer buchen.",
+    "need": [
+     [
+      "a wish (möchte/will ...)",
+      "\\b(möchte|möchten|will|würde gern|würde gerne|hätte gern|hätte gerne|suche|brauche)\\b"
+     ],
+     [
+      "holiday / place",
+      "(urlaub|reise|meer|strand|küste|berge|stadt|ferien)"
+     ]
+    ]
+   },
+   {
+    "p": "Gern. Wann möchten Sie fahren, und wie lange?",
+    "voice": "T",
+    "task": "Say when you plan to travel and for how long.",
+    "taskFa": "بگویید چه وقت قصد سفر دارید و برای چه مدت.",
+    "model": "Ich habe vor, im August zwei Wochen zu fahren.",
+    "need": [
+     [
+      "time or duration",
+      "(woche|wochen|tage|tag|monat|januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember|sommer|herbst|winter|frühling|ferien)"
+     ]
+    ]
+   },
+   {
+    "p": "Möchten Sie lieber ein Hotel am Strand oder eine Ferienwohnung in der Stadt?",
+    "voice": "C",
+    "task": "Choose one and give a reason with weil or da.",
+    "taskFa": "یکی را انتخاب کنید و دلیلش را با weil یا da بگویید.",
+    "model": "Ich möchte ein Hotel am Strand, weil ich gern schwimme.",
+    "need": [
+     [
+      "a choice",
+      "(hotel|strand|ferienwohnung|stadt)"
+     ],
+     [
+      "reason with weil/da",
+      "\\b(weil|da)\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Das Angebot kostet 890 Euro pro Person. Ist das in Ordnung?",
+    "voice": "T",
+    "task": "Say that it is expensive, but you will book it anyway (use obwohl).",
+    "taskFa": "بگویید گران است، اما با وجود آن رزرو می‌کنید (با obwohl).",
+    "model": "Obwohl es ziemlich teuer ist, buche ich das Angebot.",
+    "need": [
+     [
+      "obwohl clause",
+      "\\bobwohl\\b"
+     ],
+     [
+      "decision (book / take)",
+      "(buche|nehme|nehm|bleibe|fahre|möchte|will)"
+     ]
+    ]
+   },
+   {
+    "p": "Sehr gut. Haben Sie noch eine Frage?",
+    "voice": "C",
+    "task": "Ask whether you need to bring a document (e.g. passport), using Ist es nötig/wichtig, ... zu ...",
+    "taskFa": "بپرسید آیا لازم است سندی (مثلاً پاسپورت) همراه ببرید. از ساختار zu + مصدر استفاده کنید.",
+    "model": "Ja, ist es nötig, einen Reisepass mitzunehmen?",
+    "need": [
+     [
+      "document",
+      "(reisepass|pass|ausweis|personalausweis|visum|dokument|versicherung|impf)"
+     ]
+    ]
+   }
+  ]
+ }
 }

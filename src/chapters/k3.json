@@ -2091,5 +2091,356 @@
    "note": "German uses the present tense with seit + dative for something that is still going on. Persian says „است که“. After the time expression the verb stays in second position, so the subject follows it.",
    "noteFa": "آلمانی برای چیزی که هنوز ادامه دارد از زمان حال با seit + Dativ استفاده می‌کند. دری می‌گوید «… است که». بعد از قید زمان فعل در جایگاه دوم می‌ماند و فاعل بعد از آن می‌آید."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Artikel",
+   "title": "Die Bäckerei am Marktplatz",
+   "text": "Jahrelang führte die Familie Berger eine kleine Bäckerei am Marktplatz von Weidenau. Der Großvater gründete sie im Jahr 1962. Damals arbeiteten dort vier Leute, und fast alles war Handarbeit. Während der Woche stand er schon um drei Uhr nachts in der Backstube. Die Kunden kannten ihn gut, denn er hatte für jeden ein freundliches Wort.\n\nIm Jahr 1998 übernahm sein Sohn Peter das Geschäft. Er hatte große Pläne, aber die Konkurrenz war stark: Am Stadtrand eröffnete ein Supermarkt mit einer eigenen Brotabteilung. Innerhalb von zwei Jahren verlor die Bäckerei fast die Hälfte der Kunden. Peter steckte in einer Krise und dachte sogar daran aufzugeben.\n\nDann hatte seine Tochter Lena eine Idee. Sie erstellte eine Internetseite und veröffentlichte jede Woche Fotos von neuen Broten. Außerdem backte die Familie jetzt auch biologische und vegetarische Spezialitäten. Seitdem kommen wieder viele junge Leute in den Laden. Mittlerweile arbeiten dort acht Mitarbeiter. Trotz aller Veränderungen ist eines gleich geblieben: Das Brot wird immer noch frisch am Morgen gebacken. Schließlich ist das die wichtigste Gewohnheit der Familie.",
+   "gloss": [
+    [
+     "Handarbeit",
+     "handwork, work done by hand",
+     "کار دستی"
+    ],
+    [
+     "Backstube",
+     "bakery workroom",
+     "کارگاه نانوایی"
+    ],
+    [
+     "übernahm",
+     "took over",
+     "تحویل گرفت، به عهده گرفت"
+    ],
+    [
+     "Konkurrenz",
+     "competition",
+     "رقابت، رقیب‌ها"
+    ],
+    [
+     "Innerhalb",
+     "within",
+     "در ظرف"
+    ],
+    [
+     "Krise",
+     "crisis",
+     "بحران"
+    ],
+    [
+     "aufzugeben",
+     "to give up",
+     "ترک کردن، دست کشیدن"
+    ],
+    [
+     "veröffentlichte",
+     "published",
+     "منتشر کرد"
+    ],
+    [
+     "Seitdem",
+     "since then",
+     "از آن وقت به این طرف"
+    ],
+    [
+     "Mittlerweile",
+     "by now, meanwhile",
+     "حالا، در این میان"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Der Großvater gründete die Bäckerei im Jahr 1962.",
+       true
+      ],
+      [
+       "Am Anfang arbeiteten acht Leute in der Bäckerei.",
+       false
+      ],
+      [
+       "Der Supermarkt eröffnete mitten im Stadtzentrum.",
+       false
+      ],
+      [
+       "Lena machte eine Internetseite für die Bäckerei.",
+       true
+      ],
+      [
+       "Heute arbeiten nur noch vier Leute in der Bäckerei.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wer übernahm die Bäckerei im Jahr 1998?",
+       [
+        "Der Großvater",
+        "Peter",
+        "Lena"
+       ],
+       1
+      ],
+      [
+       "Was war Lenas Idee?",
+       [
+        "Sie verkaufte die Bäckerei.",
+        "Sie eröffnete einen Supermarkt.",
+        "Sie zeigte neue Brote im Internet."
+       ],
+       2
+      ],
+      [
+       "Was ist gleich geblieben?",
+       [
+        "Die Zahl der Mitarbeiter",
+        "Das Brot wird frisch am Morgen gebacken.",
+        "Die Öffnungszeiten"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "In welchem Jahr gründete der Großvater die Bäckerei?",
+       "1962"
+      ],
+      [
+       "Wie viele Mitarbeiter arbeiten heute in der Bäckerei?",
+       "8/acht"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Siezen oder duzen?",
+   "text": "Frage von Tom: Ich arbeite seit einem Monat in einer Firma in Wien. Gestern lud mich mein Chef zum Mittagessen ein, und er sagte plötzlich: „Sag doch Du zu mir!“ Ich war überrascht, denn in meinem Heimatland spricht man mit dem Chef immer sehr förmlich. Wie verhalte ich mich richtig?\n\nAntwort von Marie: Das ist ganz normal. In vielen Firmen ist das Du üblich, besonders in kleinen Teams. Während der ersten Wochen siezte ich auch alle, aber mittlerweile duze ich fast jeden. Wenn der Chef dir das Du anbietet, darfst du es annehmen. Umgekehrt solltest du es dem Chef nie von dir aus anbieten.\n\nAntwort von Ahmad: Bei uns in der Schule war es ähnlich. Die Lehrer siezten die Schüler erst ab der zehnten Klasse. Bei Kunden oder älteren Personen bleibe ich lieber beim Sie, bis sie etwas anderes sagen. Ich finde, ein höfliches Benehmen ist wichtiger als die Anrede. Vergiss nicht: Beim Begrüßen gibt man in Deutschland meistens die Hand, und man schaut der Person in die Augen.",
+   "gloss": [
+    [
+     "überrascht",
+     "surprised",
+     "حیران، متعجب"
+    ],
+    [
+     "förmlich",
+     "formal",
+     "رسمی"
+    ],
+    [
+     "verhalte",
+     "behave",
+     "رفتار کنم"
+    ],
+    [
+     "üblich",
+     "usual, common",
+     "معمول، رایج"
+    ],
+    [
+     "siezte",
+     "addressed with Sie",
+     "با «Sie» خطاب کرد"
+    ],
+    [
+     "duze",
+     "address with du",
+     "با «du» خطاب می‌کنم"
+    ],
+    [
+     "anbietet",
+     "offers",
+     "پیشنهاد می‌کند"
+    ],
+    [
+     "Umgekehrt",
+     "the other way round",
+     "برعکس"
+    ],
+    [
+     "Benehmen",
+     "behaviour",
+     "رفتار، اخلاق"
+    ],
+    [
+     "Begrüßen",
+     "greeting",
+     "سلام و احوال‌پرسی"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Tom arbeitet seit einem Monat in einer Firma in Wien.",
+       true
+      ],
+      [
+       "Der Chef bietet Tom das Sie an.",
+       false
+      ],
+      [
+       "Marie meint, man soll dem Chef das Du nicht selbst anbieten.",
+       true
+      ],
+      [
+       "Ahmad duzt Kunden und ältere Personen immer.",
+       false
+      ],
+      [
+       "Ahmad sagt, dass man sich in Deutschland oft die Hand gibt.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum ist Tom überrascht?",
+       [
+        "Der Chef bot ihm das Du an.",
+        "Er verlor seine Stelle.",
+        "Die Firma zog um."
+       ],
+       0
+      ],
+      [
+       "Wann siezten die Lehrer in Ahmads Schule die Schüler?",
+       [
+        "Von Anfang an",
+        "Ab der zehnten Klasse",
+        "Nie"
+       ],
+       1
+      ],
+      [
+       "Was findet Ahmad am wichtigsten?",
+       [
+        "Die Anrede",
+        "Das Gehalt",
+        "Ein höfliches Benehmen"
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie lange arbeitet Tom schon in der Firma?",
+       "1 Monat/ein Monat/einem Monat"
+      ],
+      [
+       "Wer schreibt über seine Schulzeit?",
+       "Ahmad"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Gespräch mit einer Kollegin",
+  "scene": "Du sitzt in der Mittagspause mit einer neuen Kollegin zusammen. Sie fragt dich nach deinem Leben früher und heute.",
+  "sceneEn": "You sit with a new colleague during the lunch break. She asks you about your life in the past and now.",
+  "sceneFa": "تو در وقت رخصتی نیم‌روز با یک همکار تازه نشسته‌ای. او از زندگی گذشته و حالای تو می‌پرسد.",
+  "turns": [
+   {
+    "p": "Du kommst ursprünglich aus einem anderen Land, oder? Wann bist du nach Deutschland gekommen?",
+    "voice": "T",
+    "task": "Say when you came to Germany (use a past tense).",
+    "taskFa": "بگو چه وقت به آلمان آمدی (زمان گذشته).",
+    "model": "Ich kam vor drei Jahren nach Deutschland.",
+    "need": [
+     [
+      "a time expression",
+      "(vor|seit|im Jahr|im Jahre|19\\d\\d|20\\d\\d|Monat|Jahr|Woche)"
+     ],
+     [
+      "a past form of kommen/sein/ziehen",
+      "(kam|kamen|bin|war|zog|reiste|flog|gekommen)"
+     ]
+    ]
+   },
+   {
+    "p": "Und was hast du früher in deiner Heimat gemacht? Hast du gearbeitet?",
+    "voice": "T",
+    "task": "Say what you did in the past in your home country.",
+    "taskFa": "بگو در گذشته در وطنت چه کار می‌کردی.",
+    "model": "Früher arbeitete ich als Lehrer in einer Schule, aber mittlerweile suche ich eine neue Stelle.",
+    "need": [
+     [
+      "a past tense verb",
+      "(arbeitete|war|hatte|studierte|lernte|besuchte|machte|ging|wohnte|lebte|gearbeitet|gelernt|studiert|gewesen)"
+     ],
+     [
+      "what or where",
+      "(als|in|bei|an|Schule|Universität|Firma)"
+     ]
+    ]
+   },
+   {
+    "p": "Wie war der Umzug? Gab es Probleme?",
+    "voice": "T",
+    "task": "Say how the move was and give a reason.",
+    "taskFa": "بگو نقل مکان چطور بود و دلیلش را هم بگو.",
+    "model": "Der Umzug war schwierig, denn ich sprach damals noch kein Deutsch.",
+    "need": [
+     [
+      "a past form",
+      "(war|waren|hatte|hatten|gab|sprach|konnte|musste|verstand)"
+     ],
+     [
+      "a reason or contrast",
+      "(denn|weil|aber|doch|jedoch|deshalb|da )"
+     ]
+    ]
+   },
+   {
+    "p": "Und seit wann lernst du jetzt Deutsch?",
+    "voice": "T",
+    "task": "Say since when you have been learning German and when you study.",
+    "taskFa": "بگو از چه وقت آلمانی یاد می‌گیری و چه وقت درس می‌خوانی.",
+    "model": "Seit einem Jahr lerne ich Deutsch, und während der Woche besuche ich einen Kurs.",
+    "need": [
+     [
+      "a time preposition (seit, während, vor ...)",
+      "(seit|während|innerhalb|vor|nach|ab|bis)\\s"
+     ],
+     [
+      "learning German",
+      "(lerne|lernte|besuche|besuchte|Kurs|Deutsch)"
+     ]
+    ]
+   },
+   {
+    "p": "Das ist toll! Was war dein schönstes Erlebnis hier?",
+    "voice": "T",
+    "task": "Tell about your nicest experience here (past tense).",
+    "taskFa": "از زیباترین تجربهٔ خود در اینجا بگو (زمان گذشته).",
+    "model": "Mein schönstes Erlebnis war die Hochzeit meiner Freundin, wir feierten bis spät in die Nacht.",
+    "need": [
+     [
+      "a past form",
+      "(war|waren|hatte|hatten|feierten|erlebte|gab|lernte|sah|sahen|traf|habe|bin|besuchte|ging|gingen)"
+     ]
+    ]
+   }
+  ]
+ }
 }

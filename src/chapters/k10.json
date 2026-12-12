@@ -2096,5 +2096,355 @@
    "note": "With a modal verb, German puts the modal in position 2 and Partizip II + werden at the end. Persian places „باید“ before the passive verb phrase.",
    "noteFa": "در آلمانی فعل وجهی در جایگاه دوم و Partizip II + werden در آخر جمله است. در دری «باید» پیش از فعل مجهول می‌آید."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Infotext",
+   "title": "Die Europäische Union – kurz erklärt",
+   "text": "Die Europäische Union wurde nach dem Zweiten Weltkrieg gegründet, damit es in Europa nie wieder Krieg gibt. Heute gehören 27 Länder dazu. Das Europäische Parlament wird alle fünf Jahre gewählt. Alle Bürgerinnen und Bürger ab 18 Jahren dürfen wählen, in manchen Ländern schon ab 16.\n\nViele wichtige Entscheidungen werden in Brüssel vorbereitet. Neue Gesetze müssen vom Parlament und von den Mitgliedsländern beschlossen werden. Danach muss jedes Land sie umsetzen. Im Jahr 2002 wurde der Euro als Bargeld eingeführt. Heute wird in 20 Ländern damit bezahlt. Auch das Reisen ist einfacher geworden, denn an vielen Grenzen wird nicht mehr kontrolliert.\n\nNatürlich wird die EU auch kritisiert. Manche Menschen meinen, dass zu viel Geld ausgegeben wird, andere finden, dass die Verfahren zu lange dauern. Trotzdem wird die Zusammenarbeit von der Mehrheit der Bürger als wichtig angesehen. Junge Menschen können mit dem Programm Erasmus im Ausland studieren. Dabei wird ihnen ein Teil der Kosten bezahlt.",
+   "gloss": [
+    [
+     "gegründet",
+     "founded",
+     "تأسیس شد"
+    ],
+    [
+     "Parlament",
+     "parliament",
+     "پارلمان"
+    ],
+    [
+     "Bürgerinnen",
+     "(female) citizens",
+     "شهروندان (زن)"
+    ],
+    [
+     "beschlossen",
+     "decided, passed",
+     "تصویب شده"
+    ],
+    [
+     "umsetzen",
+     "to implement",
+     "عملی کردن"
+    ],
+    [
+     "eingeführt",
+     "introduced",
+     "معرفی شد"
+    ],
+    [
+     "Grenzen",
+     "borders",
+     "سرحدات"
+    ],
+    [
+     "kritisiert",
+     "criticised",
+     "انتقاد می‌شود"
+    ],
+    [
+     "Mehrheit",
+     "majority",
+     "اکثریت"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die EU wurde nach dem Zweiten Weltkrieg gegründet.",
+       true
+      ],
+      [
+       "Das Europäische Parlament wird alle vier Jahre gewählt.",
+       false
+      ],
+      [
+       "Neue Gesetze werden nur vom Parlament beschlossen.",
+       false
+      ],
+      [
+       "Der Euro wurde 2002 als Bargeld eingeführt.",
+       true
+      ],
+      [
+       "Mit dem Programm Erasmus wird jungen Menschen ein Teil der Kosten bezahlt.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum wurde die EU gegründet?",
+       [
+        "Für den Sport",
+        "Damit es nie wieder Krieg in Europa gibt",
+        "Für billigere Reisen"
+       ],
+       1
+      ],
+      [
+       "Was kritisieren manche Menschen?",
+       [
+        "Der Euro ist zu klein.",
+        "Die Verfahren dauern zu lange.",
+        "Es gibt zu wenige Länder."
+       ],
+       1
+      ],
+      [
+       "Ab wie viel Jahren darf man in den meisten Ländern wählen?",
+       [
+        "Ab 16",
+        "Ab 18",
+        "Ab 21"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viele Länder gehören heute zur EU?",
+       "27/siebenundzwanzig"
+      ],
+      [
+       "In welchem Jahr wurde der Euro als Bargeld eingeführt?",
+       "2002"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Blog",
+   "title": "Unser Nachbarschaftsfest",
+   "text": "Letzten Samstag wurde in unserem Viertel ein Nachbarschaftsfest gefeiert, und ich war als Helferin dabei. Schon eine Woche vorher musste viel vorbereitet werden: Einladungen wurden geschrieben, Tische wurden aufgestellt, und der Platz vor der Kirche musste gesäubert werden. Der Bäcker nebenan hat Kuchen gespendet, und von der Stadt wurde ein kleines Zelt geliehen.\n\nAm Festtag wurden die Gäste von den Kindern der Grundschule begrüßt. Es wurden Lieder aus vielen Ländern gesungen, und es wurde gemeinsam gegessen. Ich habe mit Herrn Yilmaz gesprochen, der seit 40 Jahren hier wohnt. Er sagte: „Früher wurde man hier kaum gegrüßt. Heute kennt man sich.“\n\nNatürlich gab es auch Probleme. Die Musikanlage konnte nicht benutzt werden, weil der Strom ausgefallen war. Das wurde aber schnell gelöst: Ein Nachbar hat ein langes Kabel gebracht. Am Abend mussten alle Tische wieder weggeräumt werden, und zum Glück haben viele geholfen. Nächstes Jahr soll das Fest wieder organisiert werden. Dann möchte ich ein Spiel für die Kinder vorbereiten.",
+   "gloss": [
+    [
+     "Viertel",
+     "neighbourhood",
+     "محله"
+    ],
+    [
+     "Helferin",
+     "(female) helper",
+     "کمک‌کننده (زن)"
+    ],
+    [
+     "gesäubert",
+     "cleaned",
+     "پاک‌کاری شده"
+    ],
+    [
+     "gespendet",
+     "donated",
+     "اهدا کرد"
+    ],
+    [
+     "geliehen",
+     "borrowed",
+     "قرض گرفته شد"
+    ],
+    [
+     "begrüßt",
+     "welcomed",
+     "استقبال شدند"
+    ],
+    [
+     "Musikanlage",
+     "sound system",
+     "سیستم صوتی"
+    ],
+    [
+     "ausgefallen",
+     "failed (power)",
+     "قطع شده بود"
+    ],
+    [
+     "gelöst",
+     "solved",
+     "حل شد"
+    ],
+    [
+     "weggeräumt",
+     "cleared away",
+     "جمع‌آوری شوند"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Fest wurde an einem Samstag gefeiert.",
+       true
+      ],
+      [
+       "Der Bäcker hat Kuchen gespendet.",
+       true
+      ],
+      [
+       "Das Zelt wurde von der Kirche geliehen.",
+       false
+      ],
+      [
+       "Die Musikanlage konnte nicht benutzt werden.",
+       true
+      ],
+      [
+       "Das Fest soll nächstes Jahr nicht mehr stattfinden.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Von wem wurden die Gäste begrüßt?",
+       [
+        "Vom Bürgermeister",
+        "Von den Kindern der Grundschule",
+        "Vom Bäcker"
+       ],
+       1
+      ],
+      [
+       "Warum konnte die Musikanlage nicht benutzt werden?",
+       [
+        "Der Strom war ausgefallen.",
+        "Sie war zu laut.",
+        "Sie war zu teuer."
+       ],
+       0
+      ],
+      [
+       "Was möchte die Autorin nächstes Jahr machen?",
+       [
+        "Kuchen backen",
+        "Ein Spiel für die Kinder vorbereiten",
+        "Ein Zelt leihen"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Seit wie vielen Jahren wohnt Herr Yilmaz im Viertel?",
+       "40/vierzig"
+      ],
+      [
+       "Von wem wurde das Zelt geliehen?",
+       "Stadt/von der Stadt"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Helfer für das Stadtteilfest",
+  "scene": "Du rufst im Stadtteilbüro an, weil du beim Stadtteilfest helfen möchtest.",
+  "sceneEn": "You call the district office because you want to help at the neighbourhood festival.",
+  "sceneFa": "تو به دفتر ناحیه تیلفون می‌کنی، چون می‌خواهی در جشن ناحیه کمک کنی.",
+  "turns": [
+   {
+    "p": "Guten Tag, Stadtteilbüro. Wie kann ich Ihnen helfen?",
+    "voice": "T",
+    "task": "Say that you want to help at the neighbourhood festival.",
+    "taskFa": "بگو که می‌خواهی در جشن ناحیه کمک کنی.",
+    "model": "Guten Tag, ich möchte beim Stadtteilfest helfen.",
+    "need": [
+     [
+      "festival",
+      "Fest"
+     ],
+     [
+      "help",
+      "helf|mitmach|mithelf|unterstütz|Helfer"
+     ]
+    ]
+   },
+   {
+    "p": "Das freut uns! Es werden Helfer für das Buffet, für die Kinderspiele und für den Aufbau gesucht. Was würden Sie gern machen?",
+    "voice": "C",
+    "task": "Say what you would like to do and give a reason.",
+    "taskFa": "بگو کدام کار را دوست داری انجام بدهی و دلیلش را بگو.",
+    "model": "Ich würde gern am Buffet arbeiten, denn ich koche sehr gern.",
+    "need": [
+     [
+      "a task",
+      "Buffet|Kinder|Aufbau|Spiel|koch|aufbau"
+     ],
+     [
+      "wish/ability",
+      "gern|möcht|würd|kann|mach|lieber"
+     ]
+    ]
+   },
+   {
+    "p": "Sehr gut. Das Fest wird am 14. Juni gefeiert, aber der Aufbau muss schon am Freitag gemacht werden. Haben Sie da Zeit?",
+    "voice": "T",
+    "task": "Say that you have time on Friday, but only until a certain hour.",
+    "taskFa": "بگو که روز جمعه وقت داری، ولی فقط تا یک ساعت مشخص.",
+    "model": "Ja, am Freitag habe ich Zeit, aber nur bis 18 Uhr.",
+    "need": [
+     [
+      "Friday",
+      "Freitag"
+     ],
+     [
+      "time",
+      "Zeit|Uhr|kann|bis|ab"
+     ]
+    ]
+   },
+   {
+    "p": "Kein Problem. Die Helfer werden von uns mit Essen und Getränken versorgt. Haben Sie noch eine Frage?",
+    "voice": "C",
+    "task": "Ask who your contact person is on the day of the festival.",
+    "taskFa": "بپرس که در روز جشن شخص مسئول و رابط تو کیست.",
+    "model": "Ja, wer ist am Festtag mein Ansprechpartner?",
+    "need": [
+     [
+      "who",
+      "wer|wen|wem"
+     ],
+     [
+      "contact",
+      "Ansprech|Kontakt|Leit|Koordin|Chef|zuständig|melden"
+     ]
+    ]
+   },
+   {
+    "p": "Das ist Frau Keller. Sie bekommen noch eine E-Mail mit allen Informationen. Wie lautet Ihre E-Mail-Adresse?",
+    "voice": "T",
+    "task": "Say that she can write to your e-mail address, and thank her.",
+    "taskFa": "بگو که می‌تواند به ایمیل آدرس تو بنویسد و تشکر کن.",
+    "model": "Sie können mir an meine E-Mail-Adresse schreiben. Vielen Dank und auf Wiedersehen!",
+    "need": [
+     [
+      "e-mail",
+      "mail|adresse|@|schreib"
+     ],
+     [
+      "thanks",
+      "dank|tschüss|wiedersehen"
+     ]
+    ]
+   }
+  ]
+ }
 }

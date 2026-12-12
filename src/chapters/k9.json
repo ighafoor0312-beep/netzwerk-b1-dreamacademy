@@ -2011,5 +2011,354 @@
    "note": "The German adjective changes its ending (-em) according to case and gender even without article. In Persian the adjective follows the noun with ezafe and never changes.",
    "noteFa": "صفت آلمانی حتی بدون حرف تعریف بر اساس حالت و جنس پایانه می‌گیرد، مثلاً ‎-em. در دری صفت با کسرهٔ اضافه بعد از اسم می‌آید و تغییر نمی‌کند."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Artikel",
+   "title": "Ein Museum für alle",
+   "text": "Das Stadtmuseum in Innsbruck hat im Herbst ein neues Konzept ausprobiert. Bisher kamen vor allem ältere Besucher, junge Leute interessierten sich nicht für die Ausstellungen. Das sollte sich ändern. Deshalb dürfen Schulklassen jetzt kostenlos kommen, und am ersten Freitag im Monat ist der Eintritt für alle frei.\n\nDie Leiterin, Frau Brandstätter, erklärt: „Moderne Kunst ist nicht kompliziert, man muss nur neugierig sein.“ In der Halle steht eine große Installation aus alten Stühlen. Die Besucher dürfen sie berühren und sogar neu anordnen. Das ist ungewöhnlich, denn in den meisten Museen darf man die Werke nicht anfassen.\n\nBesonders beliebt sind die Abende mit lebendiger Musik. Ein Chor singt dann alte Volkslieder, und ein junger Maler zeigt, wie ein Gemälde entsteht. Die Karten kosten nur fünf Euro. Viele Gäste bleiben bis spät in die Nacht, obwohl das Museum offiziell um 21 Uhr schließt.\n\nEin Problem gibt es noch: Die Garderobe ist nicht groß genug für so viele Menschen. Im Frühjahr soll deshalb ein Anbau gebaut werden.",
+   "gloss": [
+    [
+     "Konzept",
+     "concept, plan",
+     "طرح، برنامه"
+    ],
+    [
+     "Ausstellungen",
+     "exhibitions",
+     "نمایشگاه‌ها"
+    ],
+    [
+     "Eintritt",
+     "entrance fee",
+     "بهای ورودی"
+    ],
+    [
+     "Leiterin",
+     "(female) director",
+     "مدیر (زن)"
+    ],
+    [
+     "Installation",
+     "art installation",
+     "چیدمان هنری"
+    ],
+    [
+     "anfassen",
+     "to touch",
+     "دست زدن"
+    ],
+    [
+     "Gemälde",
+     "painting",
+     "تابلوی نقاشی"
+    ],
+    [
+     "Garderobe",
+     "cloakroom",
+     "جای گذاشتن کالا"
+    ],
+    [
+     "Anbau",
+     "extension (building)",
+     "ساختمان الحاقی"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Früher kamen vor allem ältere Besucher ins Museum.",
+       true
+      ],
+      [
+       "Schulklassen müssen im Stadtmuseum Eintritt zahlen.",
+       false
+      ],
+      [
+       "Am ersten Freitag im Monat ist der Eintritt frei.",
+       true
+      ],
+      [
+       "Die Besucher dürfen die Installation nicht berühren.",
+       false
+      ],
+      [
+       "Das Museum schließt offiziell um 21 Uhr.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wer ist Frau Brandstätter?",
+       [
+        "Eine Malerin",
+        "Die Leiterin des Museums",
+        "Eine Chorsängerin"
+       ],
+       1
+      ],
+      [
+       "Woraus besteht die Installation in der Halle?",
+       [
+        "Aus alten Stühlen",
+        "Aus Holz und Glas",
+        "Aus Bronze"
+       ],
+       0
+      ],
+      [
+       "Was ist das Problem im Museum?",
+       [
+        "Der Eintritt ist zu teuer.",
+        "Die Garderobe ist zu klein.",
+        "Es kommen zu wenige Besucher."
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel kosten die Karten für die Musikabende?",
+       "5/fünf/5 Euro/fünf Euro"
+      ],
+      [
+       "Wann soll der Anbau gebaut werden?",
+       "Frühjahr/im Frühjahr"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Soll ich zur Theatergruppe gehen?",
+   "text": "Lena_88: Hallo zusammen, ich möchte in Innsbruck einer Theatergruppe beitreten, aber ich habe noch nie auf einer Bühne gestanden. Ich habe Angst, dass ich meinen Text vergesse. Hat jemand Tipps?\n\nMarko: Ich spiele seit drei Jahren in einer Laienbühne. Am Anfang war ich auch nicht mutig, aber jetzt macht es mir großen Spaß. Wichtig ist: Man muss nicht perfekt sein. Wenn du den Text vergisst, improvisiere einfach. Das Publikum merkt es meistens nicht.\n\nSevda: Bei uns proben wir jeden Dienstag um 19 Uhr im Kulturhaus. Neue Mitglieder sind herzlich willkommen, sie brauchen keine Erfahrung. Wir suchen auch Leute für das Bühnenbild und die Kostüme. Das ist nicht weniger wichtig als die Rollen auf der Bühne!\n\nLena_88: Danke euch! Dann komme ich nächsten Dienstag einfach zur Probe. Ich bin gespannt, aber ich habe keine Angst mehr. Frischen Kuchen und gute Laune bringe ich mit.\n\nMarko: Kleiner Tipp: Bring bequeme Kleidung mit. Man bewegt sich viel, und in der Halle ist es nicht immer warm.",
+   "gloss": [
+    [
+     "beitreten",
+     "to join",
+     "عضو شدن"
+    ],
+    [
+     "Bühne",
+     "stage",
+     "صحنه"
+    ],
+    [
+     "Laienbühne",
+     "amateur theatre",
+     "تیاتر آماتور"
+    ],
+    [
+     "mutig",
+     "brave",
+     "شجاع"
+    ],
+    [
+     "improvisiere",
+     "improvise",
+     "بداهه‌گویی کن"
+    ],
+    [
+     "Publikum",
+     "audience",
+     "تماشاچیان"
+    ],
+    [
+     "proben",
+     "to rehearse",
+     "تمرین کردن"
+    ],
+    [
+     "Bühnenbild",
+     "stage set",
+     "دیکور صحنه"
+    ],
+    [
+     "Kostüme",
+     "costumes",
+     "لباس‌های نمایش"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Lena hat schon oft auf einer Bühne gestanden.",
+       false
+      ],
+      [
+       "Marko spielt seit drei Jahren Theater.",
+       true
+      ],
+      [
+       "Sevdas Gruppe probt montags.",
+       false
+      ],
+      [
+       "Die Gruppe sucht auch Leute für Kostüme und Bühnenbild.",
+       true
+      ],
+      [
+       "Lena kommt nächsten Dienstag zur Probe.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wovor hat Lena Angst?",
+       [
+        "Vor dem Publikum",
+        "Davor, den Text zu vergessen",
+        "Vor dem langen Weg"
+       ],
+       1
+      ],
+      [
+       "Was rät Marko, wenn man den Text vergisst?",
+       [
+        "Aufhören",
+        "Improvisieren",
+        "Den Zettel lesen"
+       ],
+       1
+      ],
+      [
+       "Was empfiehlt Marko zum Schluss?",
+       [
+        "Bequeme Kleidung",
+        "Ein Kostüm",
+        "Kuchen"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Um wie viel Uhr proben Sevda und ihre Gruppe?",
+       "19/19 Uhr/neunzehn Uhr"
+      ],
+      [
+       "Wo proben sie?",
+       "Kulturhaus/im Kulturhaus"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "An der Theaterkasse",
+  "scene": "Du möchtest Karten für eine Theatervorstellung kaufen. Du sprichst mit dem Mitarbeiter an der Kasse.",
+  "sceneEn": "You want to buy tickets for a theatre performance and talk to the box-office clerk.",
+  "sceneFa": "تو می‌خواهی برای یک نمایش تیاتر تکت بخری. با کارمند باجهٔ فروش صحبت می‌کنی.",
+  "turns": [
+   {
+    "p": "Guten Abend, Theaterkasse. Was kann ich für Sie tun?",
+    "voice": "T",
+    "task": "Say that you would like two tickets for tonight's performance.",
+    "taskFa": "بگو که برای نمایش امشب دو تکت می‌خواهی.",
+    "model": "Guten Abend, ich möchte zwei Karten für die Vorstellung heute Abend.",
+    "need": [
+     [
+      "tickets",
+      "Karte|Ticket|Platz|Plätze"
+     ],
+     [
+      "two",
+      "zwei|2"
+     ]
+    ]
+   },
+   {
+    "p": "Heute ist es fast ausverkauft. Es sind nur noch Plätze in der ersten Reihe und ganz hinten frei. Welche möchten Sie?",
+    "voice": "C",
+    "task": "Say that you prefer the back and do not want to sit in the front row (use nicht).",
+    "taskFa": "بگو که ترجیح می‌دهی عقب بنشینی و در ردیف اول نمی‌خواهی بنشینی.",
+    "model": "Ich möchte lieber hinten sitzen, ich sitze nicht gern in der ersten Reihe.",
+    "need": [
+     [
+      "back",
+      "hinten|letzte|Rang"
+     ],
+     [
+      "negation",
+      "nicht|kein"
+     ]
+    ]
+   },
+   {
+    "p": "Gut, zwei Plätze hinten. Haben Sie eine Ermäßigung, zum Beispiel einen Studentenausweis?",
+    "voice": "T",
+    "task": "Say that you are not a student, but your friend is.",
+    "taskFa": "بگو که خودت محصل نیستی، ولی دوستت محصل است.",
+    "model": "Ich bin nicht Student, aber meine Freundin ist Studentin und hat einen Ausweis.",
+    "need": [
+     [
+      "negation",
+      "nicht|kein"
+     ],
+     [
+      "friend",
+      "Freund|Kolleg|Bekannt"
+     ],
+     [
+      "student",
+      "Student|Ausweis|ermäß"
+     ]
+    ]
+   },
+   {
+    "p": "Das macht dann 48 Euro. Zahlen Sie bar oder mit Karte?",
+    "voice": "C",
+    "task": "Say that you will pay by card.",
+    "taskFa": "بگو که با کارت پول می‌پردازی.",
+    "model": "Ich zahle mit Karte, bitte.",
+    "need": [
+     [
+      "card",
+      "Karte|EC|Kreditkarte|kontaktlos|Handy"
+     ],
+     [
+      "pay",
+      "zahl|bezahl|bitte|nehm"
+     ]
+    ]
+   },
+   {
+    "p": "Hier sind Ihre Karten. Haben Sie noch eine Frage?",
+    "voice": "T",
+    "task": "Ask whether there is an intermission.",
+    "taskFa": "بپرس که آیا تنفس (وقفه) وجود دارد.",
+    "model": "Ja, gibt es eine Pause?",
+    "need": [
+     [
+      "intermission",
+      "Pause"
+     ],
+     [
+      "question",
+      "gibt|ob|wann|wie|\\?"
+     ]
+    ]
+   }
+  ]
+ }
 }

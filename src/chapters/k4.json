@@ -2165,5 +2165,352 @@
    "note": "German joins the verb preposition and the clause with a pronominal adverb (darauf) and dass + verb at the end. Persian uses „منتظر … که“ with the subjunctive and no extra pronoun.",
    "noteFa": "آلمانی حرف اضافهٔ فعل و جمله را با یک قید ضمیری مثل darauf و dass + فعل در آخر وصل می‌کند. دری «منتظر … که» را با وجه التزامی می‌آورد و ضمیر اضافی ندارد."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Anzeige",
+   "title": "Stellenangebote der Woche",
+   "text": "Café Sonnenschein sucht ab sofort eine Servicekraft für den Teilzeitjob am Wochenende (Samstag und Sonntag, jeweils von 9 bis 15 Uhr). Wir zahlen einen Stundenlohn von 13 Euro. Voraussetzung: Sie sind freundlich, belastbar und sprechen gut Deutsch. Erfahrung ist nicht nötig, denn wir zeigen Ihnen alles. Bitte rufen Sie uns an: 040 555 0198.\n\nDie Schreinerei Holz & Form in Kassel sucht zum 1. April einen Schreiner oder eine Schreinerin mit mindestens drei Jahren Berufserfahrung. Sie arbeiten selbstständig und bauen Möbel nach Maß. Wir bieten eine unbefristete Stelle, 30 Tage Urlaub und regelmäßige Fortbildungen. Schicken Sie uns Ihren Lebenslauf und Ihre Zeugnisse als Anhang per E-Mail. Wir freuen uns auf Sie!\n\nDie Firma TechnoPlan sucht eine Mechatronikerin oder einen Mechatroniker für die Wartung unserer Roboter. Sie sollten Teamarbeit mögen und gelegentlich Überstunden machen können. Wir bieten ein Einkommen über dem Tarif und einen Parkplatz direkt am Werk. Bewerbungsunterlagen bitte nur online einreichen. Auskunft gibt Herr Winter, Telefon 0561 555 0144.",
+   "gloss": [
+    [
+     "Servicekraft",
+     "service staff member",
+     "کارمند خدمات"
+    ],
+    [
+     "Teilzeitjob",
+     "part-time job",
+     "کار نیم‌وقت"
+    ],
+    [
+     "Stundenlohn",
+     "hourly wage",
+     "مزد ساعتی"
+    ],
+    [
+     "Voraussetzung",
+     "requirement",
+     "شرط، پیش‌شرط"
+    ],
+    [
+     "belastbar",
+     "resilient, able to cope with stress",
+     "پرتحمل، توانا در کار سنگین"
+    ],
+    [
+     "selbstständig",
+     "independently",
+     "مستقل"
+    ],
+    [
+     "unbefristete",
+     "permanent, open-ended",
+     "دایمی، بدون مدت معین"
+    ],
+    [
+     "Fortbildungen",
+     "further training courses",
+     "کورس‌های آموزشی بیشتر"
+    ],
+    [
+     "Anhang",
+     "attachment",
+     "ضمیمه"
+    ],
+    [
+     "Bewerbungsunterlagen",
+     "application documents",
+     "اسناد درخواست کار"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Café sucht jemanden für das Wochenende.",
+       true
+      ],
+      [
+       "Für die Stelle im Café braucht man eine Ausbildung.",
+       false
+      ],
+      [
+       "Die Schreinerei bietet eine unbefristete Stelle an.",
+       true
+      ],
+      [
+       "Bei TechnoPlan schickt man die Unterlagen mit der Post.",
+       false
+      ],
+      [
+       "Die Schreinerei sucht jemanden ohne Berufserfahrung.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Wie hoch ist der Stundenlohn im Café?",
+       [
+        "9 Euro",
+        "13 Euro",
+        "15 Euro"
+       ],
+       1
+      ],
+      [
+       "Was macht die Mechatronikerin bei TechnoPlan?",
+       [
+        "Sie baut Möbel.",
+        "Sie wartet Roboter.",
+        "Sie serviert Kaffee."
+       ],
+       1
+      ],
+      [
+       "Wie bewirbt man sich bei der Schreinerei?",
+       [
+        "Mit einem Anruf",
+        "Persönlich im Werk",
+        "Mit Lebenslauf und Zeugnissen per E-Mail"
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "In welcher Stadt ist die Schreinerei?",
+       "Kassel"
+      ],
+      [
+       "Wie viele Urlaubstage bietet die Schreinerei?",
+       "30/dreißig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "E-Mail",
+   "title": "Bewerbung als Büroassistentin",
+   "text": "Betreff: Bewerbung als Büroassistentin\n\nSehr geehrter Herr Kramer,\n\nmit großem Interesse habe ich Ihr Inserat gelesen, und ich möchte mich gern bei Ihnen bewerben. Zurzeit arbeite ich in einem kleinen Reisebüro, aber ich würde gern in einem größeren Unternehmen mehr Verantwortung übernehmen. Ich beschäftige mich seit vier Jahren mit Terminplanung und Kundenbetreuung. Außerdem spreche ich fließend Englisch und Spanisch.\n\nWenn ich die Stelle bekäme, würde ich sofort anfangen, denn meine Kündigungsfrist beträgt nur vier Wochen. Ich würde mich freuen, wenn Sie mir ein persönliches Gespräch ermöglichen könnten. Am liebsten hätte ich einen Termin am Nachmittag, weil ich vormittags arbeite. Ich erkundige mich auch gern nach den Arbeitszeiten und den Fortbildungen in Ihrer Firma.\n\nMeinen Lebenslauf und meine Zeugnisse finden Sie im Anhang.\n\nMit freundlichen Grüßen\nSabine Roth",
+   "gloss": [
+    [
+     "Inserat",
+     "advertisement",
+     "آگهی"
+    ],
+    [
+     "bewerben",
+     "to apply",
+     "درخواست کار دادن"
+    ],
+    [
+     "Verantwortung",
+     "responsibility",
+     "مسئولیت"
+    ],
+    [
+     "Terminplanung",
+     "scheduling appointments",
+     "برنامه‌ریزی قرار ملاقات‌ها"
+    ],
+    [
+     "Kundenbetreuung",
+     "customer service",
+     "خدمت به مشتریان"
+    ],
+    [
+     "fließend",
+     "fluently",
+     "روان"
+    ],
+    [
+     "Kündigungsfrist",
+     "notice period",
+     "مهلت استعفا"
+    ],
+    [
+     "ermöglichen",
+     "to make possible",
+     "ممکن ساختن"
+    ],
+    [
+     "erkundige",
+     "enquire",
+     "می‌پرسم، معلومات می‌گیرم"
+    ],
+    [
+     "Anhang",
+     "attachment",
+     "ضمیمه"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Sabine Roth arbeitet zurzeit in einem Reisebüro.",
+       true
+      ],
+      [
+       "Sie beschäftigt sich seit vier Jahren mit Terminplanung.",
+       true
+      ],
+      [
+       "Ihre Kündigungsfrist beträgt ein Jahr.",
+       false
+      ],
+      [
+       "Sie möchte lieber einen Termin am Vormittag.",
+       false
+      ],
+      [
+       "Ihre Zeugnisse findet man im Anhang der E-Mail.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum möchte Sabine die Stelle wechseln?",
+       [
+        "Sie verdient zu wenig.",
+        "Sie möchte mehr Verantwortung.",
+        "Sie zieht um."
+       ],
+       1
+      ],
+      [
+       "Welche Sprachen spricht sie fließend?",
+       [
+        "Englisch und Spanisch",
+        "Englisch und Französisch",
+        "Spanisch und Italienisch"
+       ],
+       0
+      ],
+      [
+       "Wann hätte sie am liebsten einen Termin?",
+       [
+        "Am Vormittag",
+        "Am Abend",
+        "Am Nachmittag"
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie lange beträgt ihre Kündigungsfrist?",
+       "4 Wochen/vier Wochen"
+      ],
+      [
+       "An wen schreibt Sabine?",
+       "Herr Kramer/Kramer"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Das Vorstellungsgespräch",
+  "scene": "Du bist bei einem Vorstellungsgespräch für eine Stelle in einem Hotel. Die Personalchefin stellt dir Fragen.",
+  "sceneEn": "You are at a job interview for a position in a hotel. The head of personnel asks you questions.",
+  "sceneFa": "تو در یک مصاحبهٔ کاری برای کار در یک هوتل هستی. مدیر کارمندان از تو سوال می‌کند.",
+  "turns": [
+   {
+    "p": "Guten Tag, nehmen Sie bitte Platz. Warum interessieren Sie sich für diese Stelle?",
+    "voice": "T",
+    "task": "Say why you are interested in the job and give a reason.",
+    "taskFa": "بگو چرا به این کار علاقه داری و دلیلش را هم بگو.",
+    "model": "Ich interessiere mich für die Stelle, weil ich gern mit Menschen arbeite und mehr Verantwortung übernehmen möchte.",
+    "need": [
+     [
+      "a reason (weil/denn/da)",
+      "(weil|denn|da |deshalb|darum)"
+     ],
+     [
+      "interest or wish",
+      "(interessiere|gern|möchte|würde|Stelle|Arbeit|arbeite)"
+     ]
+    ]
+   },
+   {
+    "p": "Welche Erfahrungen haben Sie schon?",
+    "voice": "T",
+    "task": "Describe your work experience.",
+    "taskFa": "تجربهٔ کاری خود را شرح بده.",
+    "model": "Ich habe drei Jahre in einem Hotel gearbeitet und kann gut mit Kunden umgehen.",
+    "need": [
+     [
+      "experience",
+      "(gearbeitet|arbeitete|arbeite|Erfahrung|Jahre|Ausbildung|studiert|gelernt|gemacht)"
+     ]
+    ]
+   },
+   {
+    "p": "Was würden Sie als Erstes tun, wenn Sie die Stelle bekämen?",
+    "voice": "T",
+    "task": "Say what you would do first if you got the job (Konjunktiv II).",
+    "taskFa": "بگو اگر این کار را به دست می‌آوردی، اول چه کار می‌کردی.",
+    "model": "Wenn ich die Stelle bekäme, würde ich zuerst das Team kennenlernen.",
+    "need": [
+     [
+      "Konjunktiv II form",
+      "(würde|würden|wäre|hätte|könnte|möchte|müsste|bekäme|täte)"
+     ],
+     [
+      "an action",
+      "(Team|Kollegen|lernen|kennenlernen|anfangen|arbeiten|Aufgaben|zuerst|erst)"
+     ]
+    ]
+   },
+   {
+    "p": "Haben Sie noch Fragen an uns?",
+    "voice": "T",
+    "task": "Ask politely about working hours or further training.",
+    "taskFa": "با ادب درباره ساعات کاری یا آموزش بیشتر سوال کن.",
+    "model": "Ja, ich möchte mich nach den Arbeitszeiten erkundigen. Könnten Sie mir bitte auch etwas über die Fortbildung sagen?",
+    "need": [
+     [
+      "a polite form",
+      "(könnte|könnten|würde|würden|hätte|möchte|dürfte|bitte)"
+     ],
+     [
+      "a topic",
+      "(Arbeitszeit|Fortbildung|Gehalt|Lohn|Urlaub|Team|Stunden|erkundige|Vertrag|Frage)"
+     ]
+    ]
+   },
+   {
+    "p": "Gut. Wann könnten Sie bei uns anfangen?",
+    "voice": "T",
+    "task": "Say when you could start and why.",
+    "taskFa": "بگو چه وقت می‌توانی شروع کنی و چرا.",
+    "model": "Ich könnte schon in vier Wochen anfangen, weil meine Kündigungsfrist so lang ist.",
+    "need": [
+     [
+      "a time or Konjunktiv",
+      "(könnte|würde|wäre|hätte|ab |in \\w+ (Wochen|Monat|Tagen)|sofort|Anfang|nächste)"
+     ]
+    ]
+   }
+  ]
+ }
 }

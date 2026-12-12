@@ -2141,5 +2141,352 @@
    "note": "German genitive: the article of the possessor changes (das Haus → des Hauses). Persian uses the ezafe (-e) after the first noun and the second noun stays unchanged.",
    "noteFa": "در آلمانی حرف تعریف مضاف‌الیه تغییر می‌کند: das Haus و des Hauses. در دری کسرهٔ اضافه بعد از اسم اول می‌آید و اسم دوم تغییر نمی‌کند."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Forum",
+   "title": "Staubsauger nach drei Monaten kaputt, was tun?",
+   "text": "Hallo zusammen, ich brauche euren Rat. Vor drei Monaten habe ich einen Staubsauger für 189 Euro gekauft. Jetzt ist der Motor so laut, dass sich die Nachbarn beschweren, und manchmal geht das Gerät einfach aus. Trotz der Garantie von zwei Jahren hat der Verkäufer im Laden gesagt, ich müsse die Reparatur selbst bezahlen. Was soll ich tun?\n\nAntwort von Jana: Das stimmt nicht! Wegen eines Defekts in den ersten zwei Jahren muss der Verkäufer das Gerät reparieren oder austauschen. Schreib ihm eine E-Mail und beschreibe das Problem genau. Vergiss nicht, die Rechnung als Foto anzuhängen.\n\nAntwort von Murat: Ich habe meinen Mixer auch schon einmal reparieren lassen. Der Hersteller hat ihn kostenlos abgeholt, deshalb musste ich nichts bezahlen. Schau mal auf der Internetseite des Herstellers nach, ob es ein Formular für Reklamationen gibt.\n\nAntwort von Tom: Ich würde den Staubsauger nicht selbst öffnen. Sonst erlischt die Garantie, und du musst am Ende alles allein bezahlen.",
+   "gloss": [
+    [
+     "Motor",
+     "motor, engine",
+     "موتور"
+    ],
+    [
+     "beschweren",
+     "to complain",
+     "شکایت کردن"
+    ],
+    [
+     "Garantie",
+     "warranty",
+     "ضمانت"
+    ],
+    [
+     "Reparatur",
+     "repair",
+     "تعمیر"
+    ],
+    [
+     "Defekts",
+     "defect (genitive)",
+     "نقص، خرابی"
+    ],
+    [
+     "austauschen",
+     "to exchange, replace",
+     "عوض کردن"
+    ],
+    [
+     "Rechnung",
+     "invoice, receipt",
+     "رسید، بل"
+    ],
+    [
+     "Hersteller",
+     "manufacturer",
+     "شرکت تولیدکننده"
+    ],
+    [
+     "Reklamationen",
+     "complaints (about goods)",
+     "شکایت‌ها دربارهٔ جنس"
+    ],
+    [
+     "erlischt",
+     "expires, ends",
+     "از بین می‌رود، باطل می‌شود"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Der Staubsauger hat 189 Euro gekostet.",
+       true
+      ],
+      [
+       "Der Staubsauger ist schon seit einem Jahr kaputt.",
+       false
+      ],
+      [
+       "Jana sagt, der Verkäufer muss das Gerät reparieren oder austauschen.",
+       true
+      ],
+      [
+       "Murat hat seinen Mixer kostenlos reparieren lassen.",
+       true
+      ],
+      [
+       "Tom empfiehlt, den Staubsauger selbst zu öffnen.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was soll der Autor nach Janas Rat anhängen?",
+       [
+        "ein Foto der Rechnung",
+        "ein Foto der Nachbarn",
+        "die Garantiekarte vom Mixer"
+       ],
+       0
+      ],
+      [
+       "Was findet man vielleicht auf der Internetseite des Herstellers?",
+       [
+        "ein Formular für Reklamationen",
+        "einen neuen Staubsauger",
+        "die Telefonnummer des Verkäufers"
+       ],
+       0
+      ],
+      [
+       "Warum ist der Motor ein Problem?",
+       [
+        "Er ist so laut, dass sich die Nachbarn beschweren.",
+        "Er ist zu schwer.",
+        "Er ist zu teuer."
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel hat der Staubsauger gekostet?",
+       "189/189 Euro"
+      ],
+      [
+       "Wie lange ist die Garantie?",
+       "zwei Jahre/2 Jahre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Artikel",
+   "title": "Reparieren statt wegwerfen",
+   "text": "Jeden ersten Samstag im Monat öffnet im Stadtteil Neustadt das Repair Café. Die Besucher bringen ihre kaputten Toaster, Lampen oder Kopfhörer mit und lassen sie gemeinsam mit den Helfern reparieren. Die Helfer arbeiten ehrenamtlich, deshalb kostet die Hilfe nichts. Nur über eine kleine Spende freut sich das Team.\n\nDie Gründerin des Cafés, Petra Weiß, ist Ingenieurin. Sie erzählt: „Wegen des vielen Mülls wollte ich etwas ändern. Viele Menschen werfen ein Gerät weg, obwohl nur ein kleines Teil kaputt ist.“ Oft reicht eine neue Sicherung oder ein neues Kabel, sodass die Reparatur nur zehn Minuten dauert.\n\nTrotz des großen Erfolgs ist der Platz klein. Deshalb muss man sich vorher anmelden. Am letzten Samstag kamen 35 Besucher, und 28 Geräte funktionieren wieder. Zwischendurch gibt es Kaffee und Kuchen, sodass die Wartezeit nicht lang wird. Wer nicht nur zusehen möchte, kann selbst helfen: Das Café sucht immer neue Freiwillige mit Zeit und Geduld.",
+   "gloss": [
+    [
+     "Kopfhörer",
+     "headphones",
+     "هدفون"
+    ],
+    [
+     "ehrenamtlich",
+     "voluntary, unpaid",
+     "داوطلبانه"
+    ],
+    [
+     "Spende",
+     "donation",
+     "کمک مالی"
+    ],
+    [
+     "Gründerin",
+     "founder (female)",
+     "بنیان‌گذار (خانم)"
+    ],
+    [
+     "Ingenieurin",
+     "engineer (female)",
+     "انجنیر (خانم)"
+    ],
+    [
+     "Mülls",
+     "waste, rubbish (genitive)",
+     "کثافات"
+    ],
+    [
+     "Sicherung",
+     "fuse",
+     "فیوز"
+    ],
+    [
+     "Kabel",
+     "cable",
+     "کیبل"
+    ],
+    [
+     "anmelden",
+     "to register",
+     "ثبت‌نام کردن"
+    ],
+    [
+     "Freiwillige",
+     "volunteers",
+     "داوطلبان"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Das Repair Café öffnet jeden ersten Samstag im Monat.",
+       true
+      ],
+      [
+       "Die Hilfe im Café kostet 20 Euro.",
+       false
+      ],
+      [
+       "Petra Weiß ist Ingenieurin.",
+       true
+      ],
+      [
+       "Man muss sich vorher nicht anmelden.",
+       false
+      ],
+      [
+       "Am letzten Samstag funktionieren 28 Geräte wieder.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum wollte Petra Weiß etwas ändern?",
+       [
+        "Wegen des vielen Mülls",
+        "Wegen ihres Berufs",
+        "Wegen der hohen Preise"
+       ],
+       0
+      ],
+      [
+       "Was reicht bei vielen Geräten schon?",
+       [
+        "Eine neue Sicherung oder ein neues Kabel",
+        "Ein neuer Motor",
+        "Ein neuer Bildschirm"
+       ],
+       0
+      ],
+      [
+       "Was gibt es zwischendurch?",
+       [
+        "Kaffee und Kuchen",
+        "Mittagessen",
+        "Nichts"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "In welchem Stadtteil ist das Repair Café?",
+       "Neustadt"
+      ],
+      [
+       "Wie heißt die Gründerin?",
+       "Petra Weiß/Weiß/Petra"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Reklamation im Elektrogeschäft",
+  "scene": "Sie haben letzte Woche einen Staubsauger gekauft. Jetzt gehen Sie ins Geschäft und reklamieren das Gerät.",
+  "sceneEn": "You bought a vacuum cleaner last week. Now you go to the shop to complain about it.",
+  "sceneFa": "شما هفتهٔ گذشته یک جاروبرقی خریده‌اید. حالا به دکان می‌روید و از آن شکایت می‌کنید.",
+  "turns": [
+   {
+    "p": "Guten Tag, was kann ich für Sie tun?",
+    "voice": "C",
+    "task": "Say that you bought a vacuum cleaner last week and that it does not work.",
+    "taskFa": "بگویید هفتهٔ گذشته یک جاروبرقی خریده‌اید و کار نمی‌کند.",
+    "model": "Guten Tag! Ich habe letzte Woche diesen Staubsauger gekauft, aber er funktioniert nicht mehr.",
+    "need": [
+     [
+      "bought (Perfekt)",
+      "\\bgekauft\\b|\\bbestellt\\b"
+     ],
+     [
+      "problem",
+      "(funktioniert nicht|funktioniert nicht mehr|kaputt|defekt|geht nicht|geht aus|nicht mehr|problem)"
+     ]
+    ]
+   },
+   {
+    "p": "Das tut mir leid. Was genau ist das Problem?",
+    "voice": "T",
+    "task": "Describe the problem using sodass or so ... dass (e.g. the motor is so loud that ...).",
+    "taskFa": "مشکل را با sodass یا so ... dass توضیح دهید (مثلاً موتور آنقدر پرسروصدا است که ...).",
+    "model": "Der Motor ist so laut, dass ich nicht telefonieren kann.",
+    "need": [
+     [
+      "sodass / so ... dass",
+      "(sodass|so dass|\\bso\\b.*\\bdass\\b)"
+     ]
+    ]
+   },
+   {
+    "p": "Wir können das Gerät zur Reparatur schicken oder Ihnen das Geld zurückgeben. Was möchten Sie?",
+    "voice": "C",
+    "task": "Say that you want to have the device repaired (use lassen).",
+    "taskFa": "بگویید می‌خواهید دستگاه تعمیر شود (با فعل lassen).",
+    "model": "Ich lasse das Gerät lieber reparieren.",
+    "need": [
+     [
+      "lassen",
+      "\\b(lasse|lassen|lässt|ließ|würde.*lassen|möchte.*lassen)\\b"
+     ],
+     [
+      "repair / money",
+      "(repar|geld|umtausch|tausch|zurück)"
+     ]
+    ]
+   },
+   {
+    "p": "In Ordnung. Wann können wir Sie anrufen?",
+    "voice": "T",
+    "task": "Give a reason with wegen or trotz + genitive why you can only be reached at certain times, and say when.",
+    "taskFa": "با wegen یا trotz و حالت اضافی دلیل بیاورید که چرا فقط در وقت معین در دسترس هستید و بگویید چه وقت.",
+    "model": "Wegen meiner Arbeit bin ich nur nachmittags erreichbar, rufen Sie mich bitte nach 15 Uhr an.",
+    "need": [
+     [
+      "wegen / trotz",
+      "\\b(wegen|trotz)\\b"
+     ],
+     [
+      "time of day",
+      "(vormittag|nachmittag|abend|morgens|mittags|uhr|montag|dienstag|mittwoch|donnerstag|freitag|samstag|morgen|woche|tag)"
+     ]
+    ]
+   },
+   {
+    "p": "Gut, wir rufen Sie an. Brauchen Sie sonst noch etwas?",
+    "voice": "C",
+    "task": "Say no, thank the employee and say goodbye.",
+    "taskFa": "نه بگویید، از کارمند تشکر کنید و خداحافظی کنید.",
+    "model": "Nein, vielen Dank. Auf Wiedersehen!",
+    "need": [
+     [
+      "thanks / goodbye",
+      "(danke|dank|tschüss|wiedersehen|schönen tag)"
+     ]
+    ]
+   }
+  ]
+ }
 }

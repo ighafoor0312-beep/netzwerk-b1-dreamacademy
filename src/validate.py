@@ -103,10 +103,42 @@ def check(path):
     for c in d["contrast"]:
         for k in ["de", "en", "fa", "note", "noteFa"]:
             if k not in c: E(f"contrast missing {k}")
+    if "reading" in d or "dialog" in d or "--addon" in sys.argv:
+        R = d.get("reading", [])
+        if len(R) != 2: E(f"reading needs exactly 2 texts, has {len(R)}")
+        for r in R:
+            for k in ["id", "type", "title", "text", "gloss", "tasks"]:
+                if k not in r: E(f"reading {r.get('id')} missing {k}")
+            wc = len(re.findall(r"\w+", r.get("text", "")))
+            if wc < 110: E(f"reading {r.get('id')} text too short ({wc} words)")
+            for g in r.get("gloss", []):
+                if len(g) != 3: E(f"reading {r.get('id')} gloss needs 3 fields: {g}")
+                elif g[0] not in r.get("text", ""): E(f"reading {r.get('id')} gloss word not in text: {g[0]}")
+            kinds = {t.get("kind") for t in r.get("tasks", [])}
+            if not {"tf", "mc", "find"} <= kinds: E(f"reading {r.get('id')} needs tf, mc and find tasks")
+            for t in r.get("tasks", []):
+                for it in t.get("items", []):
+                    if t["kind"] == "tf" and (len(it) != 2 or not isinstance(it[1], bool)): E(f"reading tf item bad: {it}")
+                    if t["kind"] == "mc" and (len(it) != 3 or not (0 <= it[2] < len(it[1]))): E(f"reading mc item bad: {it}")
+                    if t["kind"] == "find" and (len(it) != 2 or not it[1].strip()): E(f"reading find item bad: {it}")
+        dg = d.get("dialog")
+        if not dg: E("missing dialog")
+        else:
+            for k in ["title", "scene", "sceneEn", "sceneFa", "turns"]:
+                if k not in dg: E(f"dialog missing {k}")
+            if not 4 <= len(dg.get("turns", [])) <= 6: E("dialog needs 4-6 turns")
+            for i, t in enumerate(dg.get("turns", [])):
+                for k in ["p", "voice", "task", "taskFa", "model", "need"]:
+                    if k not in t: E(f"dialog turn {i} missing {k}")
+                if t.get("voice") not in VOICES: E(f"dialog turn {i} bad voice")
+                for nd in t.get("need", []):
+                    try:
+                        if not re.search(nd[1], t.get("model", ""), re.I): E(f"dialog turn {i} model does not match need: {nd}")
+                    except Exception as ex: E(f"dialog turn {i} regex error {nd}: {ex}")
     return err
 
 ok = True
-for p in sys.argv[1:]:
+for p in [a for a in sys.argv[1:] if not a.startswith('--')]:
     errs = check(p)
     if errs:
         ok = False

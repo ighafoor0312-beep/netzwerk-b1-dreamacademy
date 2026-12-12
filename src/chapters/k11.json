@@ -2128,5 +2128,318 @@
    "note": "German chooses the relative pronoun by what it refers to: was (everything, nothing, a whole clause), wo (a place), der/die/das (a noun). The verb stands at the end. Dari uses one word, که, for all of them, and the verb is also last.",
    "noteFa": "آلمانی ضمیر موصولی را بر اساس مرجع انتخاب می‌کند: was برای همه‌چیز، هیچ و جملهٔ کامل؛ wo برای مکان؛ der/die/das برای اسم. فعل در آخر می‌آید. دری برای همه فقط «که» دارد و فعل هم در آخر است."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Artikel",
+   "title": "Stadt oder Land – wo lebt es sich besser?",
+   "text": "Immer mehr Menschen ziehen in die Großstadt. Dort gibt es ein großes Freizeitangebot, viele Jobs und gute Busse und Bahnen. Wer abends Lust auf Kino oder ein Konzert hat, findet immer irgendeins. Auf dem Land ist das anders: Kinos gibt es kaum, und der letzte Bus fährt oft schon um acht Uhr.\n\nDafür ist das Tempo auf dem Land viel ruhiger. Es gibt weniger Schmutz und weniger Lärm, und man kennt seine Nachbarn. Frau Weber lebt seit dreißig Jahren in einem Dorf am Rand von Passau. „Hier hat jeder einen Garten, und wer keinen hat, bekommt von den Nachbarn welche Tomaten“, sagt sie lachend. Ein Auto braucht man auf dem Land aber fast immer. Wer keins hat, hat oft ein Problem.\n\nViele junge Leute sind in der Stadt zufrieden, bis sie Kinder bekommen. Dann suchen sie eine größere Wohnung, die bezahlbar ist. Das ist in der Stadt schwer, denn die Mieten steigen jedes Jahr. Eine Familie aus Hamburg ist deshalb aufs Land gezogen. „Alles, was wir brauchen, ist hier“, erzählt der Vater. „Nur das Kino fehlt uns manchmal.“\n\nFachleute sagen: Die beste Lösung gibt es nicht. Jeder muss selbst entscheiden, was ihm wichtiger ist.",
+   "gloss": [
+    [
+     "Freizeitangebot",
+     "leisure activities on offer",
+     "امکانات و برنامه‌های وقت فراغت"
+    ],
+    [
+     "Tempo",
+     "pace, speed",
+     "سرعت، ریتم زندگی"
+    ],
+    [
+     "Schmutz",
+     "dirt",
+     "کثافت"
+    ],
+    [
+     "Rand",
+     "edge, outskirts",
+     "کنار، اطراف شهر"
+    ],
+    [
+     "bezahlbar",
+     "affordable",
+     "قابل پرداخت، ارزان"
+    ],
+    [
+     "Mieten",
+     "rents",
+     "کرایه‌ها"
+    ],
+    [
+     "Fachleute",
+     "experts",
+     "متخصصان"
+    ],
+    [
+     "fehlt",
+     "is missing",
+     "کم است، نیست"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Auf dem Land gibt es mehr Kinos als in der Stadt.",
+       false
+      ],
+      [
+       "Auf dem Land fährt der letzte Bus oft früh am Abend.",
+       true
+      ],
+      [
+       "Frau Weber wohnt seit dreißig Jahren in einem Dorf.",
+       true
+      ],
+      [
+       "Die Familie aus Hamburg ist in eine größere Stadt gezogen.",
+       false
+      ],
+      [
+       "Die Mieten in der Stadt werden jedes Jahr billiger.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was sagen die Fachleute?",
+       [
+        "Die Stadt ist immer besser.",
+        "Es gibt keine beste Lösung.",
+        "Das Land ist immer besser."
+       ],
+       1
+      ],
+      [
+       "Was fehlt dem Vater auf dem Land manchmal?",
+       [
+        "das Kino",
+        "die Arbeit",
+        "der Garten"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie lange lebt Frau Weber schon im Dorf?",
+       "30 Jahre/dreißig Jahre/seit dreißig Jahren"
+      ],
+      [
+       "Aus welcher Stadt kommt die Familie?",
+       "Hamburg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Forum",
+   "title": "Forum: Soll ich aufs Land ziehen?",
+   "text": "Lena schreibt: Hallo zusammen, ich bin 28 und arbeite als Krankenschwester in Köln. Im Nachtdienst habe ich tagsüber keine Ruhe, weil die Straße vor meinem Fenster so laut ist. Deshalb überlege ich, aufs Land zu ziehen. Hat irgendjemand Erfahrung damit?\n\nJonas schreibt: Ich bin vor zwei Jahren in ein Dorf bei Fulda gezogen. Meine Wohnung kostet nur 450 Euro, und im Garten höre ich nur die Vögel. Aber ich brauche jeden Tag 40 Minuten bis zur Arbeit, und im Winter ist die Straße manchmal glatt. Das ist das Einzige, was mich stört.\n\nAylin schreibt: Ich würde in der Stadt bleiben. Hier gibt es irgendwo immer einen Bäcker, der schon um fünf Uhr öffnet, und mit dem Velo komme ich überall hin. Such dir lieber eine Wohnung in einer ruhigen Gasse oder in einem Hinterhaus. Dort ist es meistens viel leiser.\n\nLena schreibt: Danke euch beiden! Die Idee mit dem Hinterhaus gefällt mir. Ich schaue mir am Wochenende ein paar Wohnungen an.",
+   "gloss": [
+    [
+     "Krankenschwester",
+     "nurse",
+     "نرس"
+    ],
+    [
+     "Nachtdienst",
+     "night shift",
+     "نوبت شب"
+    ],
+    [
+     "tagsüber",
+     "during the day",
+     "در روز"
+    ],
+    [
+     "überlege",
+     "am thinking about",
+     "فکر می‌کنم"
+    ],
+    [
+     "glatt",
+     "slippery",
+     "لغزنده"
+    ],
+    [
+     "stört",
+     "bothers",
+     "مزاحم است"
+    ],
+    [
+     "Gasse",
+     "alley, narrow street",
+     "کوچه"
+    ],
+    [
+     "Hinterhaus",
+     "building at the back of a courtyard",
+     "ساختمان عقب حویلی"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Lena arbeitet als Krankenschwester in Köln.",
+       true
+      ],
+      [
+       "Lena arbeitet nur tagsüber.",
+       false
+      ],
+      [
+       "Jonas wohnt in einem Dorf bei Fulda.",
+       true
+      ],
+      [
+       "Jonas braucht jeden Tag nur zehn Minuten zur Arbeit.",
+       false
+      ],
+      [
+       "Aylin will aufs Land ziehen.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Warum hat Lena tagsüber keine Ruhe?",
+       [
+        "Die Nachbarn feiern.",
+        "Die Straße ist laut.",
+        "Sie hat zu viel Arbeit."
+       ],
+       1
+      ],
+      [
+       "Was rät Aylin?",
+       [
+        "eine Wohnung in einer ruhigen Gasse",
+        "ein Auto kaufen",
+        "nach Fulda ziehen"
+       ],
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viel kostet die Wohnung von Jonas?",
+       "450 Euro/450"
+      ],
+      [
+       "Wie viele Minuten braucht Jonas zur Arbeit?",
+       "40/40 Minuten/vierzig"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "In der Touristeninformation",
+  "scene": "Sie besuchen Salzburg und gehen in die Touristeninformation. Sie möchten die Stadt kennenlernen.",
+  "sceneEn": "You are visiting Salzburg and go to the tourist information office. You want to get to know the city.",
+  "sceneFa": "شما به شهر سالزبورگ سفر کرده‌اید و به دفتر معلومات سیاحتی می‌روید. می‌خواهید شهر را بشناسید.",
+  "turns": [
+   {
+    "p": "Guten Tag, willkommen in Salzburg. Wie kann ich Ihnen helfen?",
+    "voice": "T",
+    "task": "Say hello and say that you would like to do a city tour.",
+    "taskFa": "سلام بدهید و بگویید که می‌خواهید یک گشت شهری داشته باشید.",
+    "model": "Guten Tag, ich möchte gern eine Stadtrundfahrt machen.",
+    "need": [
+     [
+      "a city tour",
+      "rundfahrt|stadtführung|stadtfuehrung|stadtbesichtigung|tour|stadt"
+     ]
+    ]
+   },
+   {
+    "p": "Sehr gern. Möchten Sie lieber mit dem Bus fahren oder zu Fuß gehen?",
+    "voice": "C",
+    "task": "Say you prefer to walk and that you want to see the old town or a landmark.",
+    "taskFa": "بگویید که پیاده رفتن را ترجیح می‌دهید و می‌خواهید شهر قدیمی یا یک نشانهٔ مشهور را ببینید.",
+    "model": "Ich gehe lieber zu Fuß, denn ich möchte die Altstadt und das Wahrzeichen sehen.",
+    "need": [
+     [
+      "on foot",
+      "fuß|fuss|laufen|gehen"
+     ],
+     [
+      "old town / landmark",
+      "altstadt|wahrzeichen|sehenswürdig|denkmal|gasse|festung|dom"
+     ]
+    ]
+   },
+   {
+    "p": "Dann sind Sie hier richtig. Brauchen Sie auch einen Stadtplan? Wir haben einen großen und einen kleinen.",
+    "voice": "I",
+    "task": "Say you would like the small one (use einen).",
+    "taskFa": "بگویید که نقشهٔ کوچک را می‌خواهید.",
+    "model": "Ja, ich hätte gern einen kleinen, bitte.",
+    "need": [
+     [
+      "small one",
+      "klein"
+     ],
+     [
+      "einen / ein",
+      "\\beinen\\b|\\bein\\b|\\beins\\b|\\bden\\b|\\bdas\\b"
+     ]
+    ]
+   },
+   {
+    "p": "Gern. Wo wohnen Sie denn? Dann erkläre ich Ihnen den Weg ins Zentrum.",
+    "voice": "J",
+    "task": "Say that you are staying in a hotel near the station and ask how to get to the center.",
+    "taskFa": "بگویید که در یک هوتل نزدیک ریل‌ستیشن اقامت دارید و بپرسید چطور به مرکز شهر می‌رسید.",
+    "model": "Ich wohne in einem Hotel am Bahnhof. Wie komme ich am besten ins Zentrum?",
+    "need": [
+     [
+      "hotel / station",
+      "hotel|bahnhof|wohn|übernachte"
+     ],
+     [
+      "asking the way",
+      "wie komme|wie kann ich|weg|wo ist|wie weit|wie finde"
+     ]
+    ]
+   },
+   {
+    "p": "Am besten nehmen Sie den Bus Linie 3 bis zum Marktplatz. Brauchen Sie sonst noch etwas?",
+    "voice": "T",
+    "task": "Thank the employee and ask where you can buy a ticket.",
+    "taskFa": "از کارمند تشکر کنید و بپرسید تکت را از کجا می‌توانید بخرید.",
+    "model": "Vielen Dank! Wo kann ich ein Ticket kaufen?",
+    "need": [
+     [
+      "thanks",
+      "dank"
+     ],
+     [
+      "ticket",
+      "ticket|fahrkarte|billett|fahrschein|karte"
+     ]
+    ]
+   }
+  ]
+ }
 }

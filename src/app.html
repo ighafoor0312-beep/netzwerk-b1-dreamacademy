@@ -241,6 +241,23 @@ footer a{color:#fff}
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:600;z-index:50;opacity:0;transition:opacity .3s;pointer-events:none}
 .toast.show{opacity:1}
 #loading{padding:60px 20px;text-align:center}
+.stg.s4{color:var(--ok);font-weight:700}.stg.s3{color:var(--hi);font-weight:600}
+.rtext{font-size:18px;line-height:1.85}.rtext p{margin:0 0 1em}
+.rtext .w{cursor:pointer;border-radius:4px}.rtext .w:hover,.rtext .w:focus{background:var(--sea2);outline:none}.rtext .w.gl{border-bottom:2px dotted var(--sun)}
+.wpop{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 24px));background:var(--card);border:2px solid var(--sea);border-radius:18px;padding:14px 16px;z-index:60;box-shadow:0 10px 30px #0004;display:grid;gap:4px}
+.wpop b{font:800 22px Outfit,sans-serif}
+.chat{display:flex;flex-direction:column;gap:10px;margin:14px 0}
+.bub{max-width:85%;border-radius:16px;padding:10px 14px;display:flex;gap:8px;align-items:flex-start}
+.bub.p{background:var(--sand);align-self:flex-start}.bub.me{background:var(--sea2);align-self:flex-end}.bub.md{background:var(--okbg);align-self:flex-end}
+.gpath{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:720px){.gpath{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.gpath .col{display:flex;flex-direction:column;gap:8px}.gpath h4{margin:0;font:700 14px Outfit,sans-serif;color:var(--mute)}
+.gn{border:0;text-align:start;border-radius:12px;padding:8px 10px;background:var(--sand);border-inline-start:6px solid var(--line);font-size:14px;min-height:44px}
+.gn.g{border-color:var(--ok)}.gn.y{border-color:var(--sun)}.gn.r{border-color:var(--red)}.gn small{display:block;color:var(--mute);font-size:12px}
+.rub td{padding:6px 8px}.rub .bar{height:10px}
+.banner{background:var(--warnbg);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+#print{display:none}
+@media print{body>*:not(#print){display:none!important}#print{display:block;color:#000;font:13px/1.5 Inter,sans-serif}#print h1{font-size:24px}#print table{width:100%}#print td,#print th{border-bottom:1px solid #ccc;padding:4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -249,7 +266,7 @@ footer a{color:#fff}
  <div class="r1"><span class="brand">Netzwerk neu B1</span><select id="chsel" aria-label="Kapitel"></select>
   <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">دری</button><button data-l="both">EN+دری</button></div></div>
  <div class="r2">
-  <a href="#start" data-r="start">Start</a><a href="#woerter" data-r="woerter">Wörter</a><a href="#karten" data-r="karten">Karten</a><a href="#grammatik" data-r="grammatik">Grammatik</a><a href="#uebungen" data-r="uebungen">Übungen</a><a href="#hoeren" data-r="hoeren">Hören</a><a href="#schreiben" data-r="schreiben">Schreiben & Sprechen</a><a href="#satzlabor" data-r="satzlabor">Satzlabor</a><a href="#aussprache" data-r="aussprache">Aussprache</a><a href="#pruefung" data-r="pruefung">Prüfung</a><a href="#fehlerbuch" data-r="fehlerbuch">Fehlerbuch</a><a href="#fortschritt" data-r="fortschritt">Fortschritt</a><a href="#persisch" data-r="persisch">Dari-Hilfe</a>
+  <a href="#start" data-r="start">Start</a><a href="#woerter" data-r="woerter">Wörter</a><a href="#karten" data-r="karten">Karten</a><a href="#grammatik" data-r="grammatik">Grammatik</a><a href="#uebungen" data-r="uebungen">Übungen</a><a href="#hoeren" data-r="hoeren">Hören</a><a href="#lesen" data-r="lesen">Lesen</a><a href="#schreiben" data-r="schreiben">Schreiben & Sprechen</a><a href="#dialog" data-r="dialog">Dialog</a><a href="#satzlabor" data-r="satzlabor">Satzlabor</a><a href="#aussprache" data-r="aussprache">Aussprache</a><a href="#pruefung" data-r="pruefung">Prüfung</a><a href="#fehlerbuch" data-r="fehlerbuch">Fehlerbuch</a><a href="#fortschritt" data-r="fortschritt">Fortschritt</a><a href="#persisch" data-r="persisch">Dari-Hilfe</a>
  </div>
 </div></nav>
 <div id="loading"><h2>Gute Reise!</h2><p class="mute" id="ldmsg">Loading the book…</p><div class="bar" style="max-width:320px;margin:auto"><i id="ldbar" style="width:0"></i></div></div>
@@ -271,7 +288,7 @@ const TAGN={wortschatz:'Vocabulary',artikel:'Articles der/die/das',lesen:'Readin
 
 /* ---------- state ---------- */
 const KEY='nwb1-v1';
-let S={v:1,lang:'both',ch:1,mode:'flip',deck:'due',auto:false,box:{},due:{},lapse:{},rev:{n:0,ok:0},star:{},ex:{},tags:{},log:{},mist:[],can:{},draft:{},exam:[],lastEx:{},lis:{}};
+let S={st:{},rc:{},rd:{},dg:{},rub:{},lastExport:0,v:1,lang:'both',ch:1,mode:'flip',deck:'due',auto:false,box:{},due:{},lapse:{},rev:{n:0,ok:0},star:{},ex:{},tags:{},log:{},mist:[],can:{},draft:{},exam:[],lastEx:{},lis:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const dstr=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -304,18 +321,22 @@ const wordHTML=v=>v.art?`<span><span class="art ${v.art}">${v.art}</span> ${esc(
 const formTxt=v=>!v.f?'':v.f==='Sg.'?'singular only':v.f==='Pl.'?'plural only':v.art?'Pl. '+(v.f==='-'?'– (no change)':v.f):v.f;
 const today0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
 const isDue=v=>(S.box[v.id]||0)>0&&(S.due[v.id]||0)<=Date.now();
-const mastered=l=>l.filter(v=>(S.box[v.id]||0)>=3).length;
+const STG=['new','seen','recognised','recalled','mastered'];
+function stage(id){const s=S.st[id]||0;if(s>=3){const d=S.rc[id]||[];if(d.length>=2&&(new Date(d[d.length-1])-new Date(d[0]))/864e5>=3)return 4;if((S.box[id]||0)>=5)return 4}return s}
+const setSt=(id,n)=>{if((S.st[id]||0)<n)S.st[id]=n};
+function recall(id){setSt(id,3);const d=dstr(),a=S.rc[id]||(S.rc[id]=[]);if(a[a.length-1]!==d)a.push(d);if(a.length>6)a.splice(1,a.length-6)}
+const mastered=l=>l.filter(v=>stage(v.id)>=4).length;
 
 /* ---------- router ---------- */
-const ROUTES=['start','woerter','karten','grammatik','uebungen','hoeren','schreiben','satzlabor','aussprache','pruefung','fehlerbuch','fortschritt','persisch'];
-const CHVIEWS=['woerter','karten','grammatik','uebungen','hoeren','schreiben'];
+const ROUTES=['start','woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog','satzlabor','aussprache','pruefung','fehlerbuch','fortschritt','persisch'];
+const CHVIEWS=['woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog'];
 let R='start';
 function route(){let r=location.hash.slice(1);if(!ROUTES.includes(r))r='start';R=r;
  $$('nav .r2 a').forEach(a=>a.classList.toggle('on',a.dataset.r===r));
  const c=CH(S.ch);$('#chead').classList.toggle('hide',!CHVIEWS.includes(r));
  document.documentElement.style.setProperty('--ch',COL[(S.ch-1)%12]);
  if(c){$('#chT').textContent=`Kapitel ${c.n} · ${c.title}`;$('#chS').innerHTML=`Kursbuch S. ${c.kb[0]}–${c.kb[1]} · Übungsbuch S. ${c.ub[0]}–${c.ub[1]} · ${esc(c.titleEn)} · <span class="fa">${esc(c.titleFa)}</span>`}
- const V={start:vStart,woerter:vWords,karten:vCards,grammatik:vGram,uebungen:vEx,hoeren:vListen,schreiben:vWrite,satzlabor:vLab,aussprache:vPron,pruefung:vExam,fehlerbuch:vMist,fortschritt:vProg,persisch:vFa}[r];
+ const V={start:vStart,woerter:vWords,karten:vCards,grammatik:vGram,uebungen:vEx,hoeren:vListen,lesen:vRead,dialog:vDialog,schreiben:vWrite,satzlabor:vLab,aussprache:vPron,pruefung:vExam,fehlerbuch:vMist,fortschritt:vProg,persisch:vFa}[r];
  $('#app').innerHTML='';V($('#app'));window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 function setCh(n){S.ch=+n;save();$('#chsel').value=S.ch;fq=[];fcur=null;exCur=null}
@@ -332,11 +353,12 @@ function plan(){const all=allV();const due=all.filter(isDue).length;const c=CH(S
  items.push({t:due?`Review ${due} due cards`:'No cards due',p:'Spaced repetition across the whole book',done:!due,b:due?['Start review',()=>{S.deck='bookdue';save();go('karten')}]:null});
  items.push({t:nw?`Learn 10 new words from Kapitel ${c.n}`:`All Kapitel ${c.n} words started`,p:`${nw} new words left in “${c.title}”`,done:!nw,b:nw?['Learn',()=>{S.deck='due';save();go('karten')}]:null});
  const wk=weakTags();let rx=null;
- if(wk.length){const t=wk[0];const cand=NW.list.flatMap(m=>CH(m.n).exercises.filter(e=>e.tag===t).map(e=>({e,n:m.n}))).sort((a,b)=>(S.ex[a.n+'-'+a.e.id]??-1)-(S.ex[b.n+'-'+b.e.id]??-1));rx=cand[0];
-  items.push({t:`Weak spot: ${TAGN[t]||t} (${Math.round(acc(t)*100)}%)`,p:rx?`Recommended: Kapitel ${rx.n} · ${rx.e.t}`:'Practise in the Satzlabor',done:false,b:['Practise',()=>{if(rx){S.lastEx[rx.n]=rx.e.id;save();go('uebungen',rx.n)}else go('satzlabor')}]})}
+ if(wk.length){const t0=wk[0],t=prereqFirst(t0);const cand=NW.list.flatMap(m=>CH(m.n).exercises.filter(e=>e.tag===t).map(e=>({e,n:m.n}))).sort((a,b)=>(S.ex[a.n+'-'+a.e.id]??-1)-(S.ex[b.n+'-'+b.e.id]??-1));rx=cand[0];
+  items.push({t:t!==t0?`Revise first: ${TAGN[t]||t} (needed for ${TAGN[t0]||t0})`:`Weak spot: ${TAGN[t]||t} (${Math.round(acc(t)*100)}%)`,p:rx?`Recommended: Kapitel ${rx.n} · ${rx.e.t}`:'Practise in the Satzlabor',done:false,b:['Practise',()=>{if(rx){S.lastEx[rx.n]=rx.e.id;save();go('uebungen',rx.n)}else go('satzlabor')}]})}
  else{const nx=c.exercises.find(e=>S.ex[c.n+'-'+e.id]==null);items.push({t:nx?`Next exercise: ${nx.t}`:`All Kapitel ${c.n} exercises done`,p:'Weak spots appear here once you have answered a few items',done:!nx,b:nx?['Open',()=>{S.lastEx[c.n]=nx.id;save();go('uebungen')}]:null})}
  const om=S.mist.filter(m=>m.open).length;items.push({t:om?`Retry ${Math.min(5,om)} mistakes`:'No open mistakes',p:'Fehlerbuch: fix what went wrong before',done:!om,b:om?['Retry',()=>{mistRetryAll=true;go('fehlerbuch')}]:null});
  const tr0=c.listen.find(L=>S.lis[c.n+'-'+L.id]==null);items.push({t:tr0?`Listen: ${tr0.title}`:'Listening done for this chapter',p:'Train your ear with a dialogue or announcement',done:!tr0,b:tr0?['Listen',()=>go('hoeren')]:null});
+ if(Object.keys(S.log).length>=3&&Date.now()-(S.lastExport||0)>7*864e5)items.push({t:'Back up your progress',p:S.lastExport?`Last backup: ${new Date(S.lastExport).toLocaleDateString()}`:'You have never made a backup',done:false,b:['Back up',()=>go('fortschritt')]});
  return items}
 function vStart(el){
  const all=allV(),done=NW.list.reduce((s,m)=>s+CH(m.n).exercises.filter(e=>S.ex[m.n+'-'+e.id]!=null).length,0),totEx=NW.list.reduce((s,m)=>s+CH(m.n).exercises.length,0);
@@ -376,7 +398,7 @@ function drawV(){const c=CH(S.ch);
  const list=src.filter(v=>(vScope==='book'||vCat==='all'||v.c===vCat)&&(vGen==='all'||(vGen==='verb'?!v.art:vGen==='star'?S.star[v.id]:vGen==='new'?(S.box[v.id]||0)<3:v.art===vGen))&&(!q||(v.w+' '+v.en+' '+v.fa+' '+v.ex).toLowerCase().includes(q)));
  $('#vcount').textContent=list.length+' words'+(list.length>300?' · showing the first 300, search to narrow down':'');
  $('#vgrid').innerHTML=list.slice(0,300).map(v=>`<div class="vc g-${v.art||'x'}"><div class="w">${wordHTML(v)}${spk(`${v.n}|v|${v.i}`,v.w)}</div>
-  <div class="f">${esc(formTxt(v))}${vScope==='book'?` · Kapitel ${v.n}`:''}${(S.box[v.id]||0)>=3?' · <b style="color:var(--ok)">mastered</b>':''}</div>
+  <div class="f">${esc(formTxt(v))}${vScope==='book'?` · Kapitel ${v.n}`:''}<span class="stg s${stage(v.id)}"> · ${STG[stage(v.id)]}</span></div>
   <div class="tr">${tr(v.en,v.fa)}</div>
   <div class="ex">${spk(`${v.n}|e|${v.i}`,v.ex)}<div>${esc(v.ex)}${S.lang!=='fa'?`<small>${esc(v.exen)}</small>`:''}${S.lang!=='en'?`<small class="fa">${esc(v.exfa)}</small>`:''}</div></div>
   <button class="star ${S.star[v.id]?'on':''}" data-st="${v.id}">${S.star[v.id]?'★ Marked for review':'☆ Mark'}</button></div>`).join('');
@@ -407,7 +429,7 @@ function vCards(el){const c=CH(S.ch);
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Karteikarten</h2><p class="mute">Spaced repetition with 5 boxes. A card you know comes back after 1, 2, 4, 8, then 16 days. A card you miss goes back to box 1 and into your Fehlerbuch.</p></div></div>
  <div class="chips" id="fmode">${[['flip','Deutsch → meaning'],['type','Meaning → type Deutsch'],['art','der / die / das']].map(m=>`<button class="chip ${S.mode===m[0]?'on':''}" data-m="${m[0]}">${m[1]}</button>`).join('')}</div>
  <div class="chips"><select id="fdeck" aria-label="Deck">${[['due',`Kapitel ${c.n}: due + 10 new`],['bookdue','Whole book: all due cards'],['weak','Whole book: words I keep forgetting'],['star','★ Marked words'],['all',`Kapitel ${c.n}: all words`],['nouns',`Kapitel ${c.n}: nouns`]].concat(c.cats.map(x=>[x[0],`Kapitel ${c.n}: ${x[1]}`])).map(o=>`<option value="${o[0]}" ${S.deck===o[0]?'selected':''}>${esc(o[1])}</option>`).join('')}</select><label class="chip" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="fauto" ${S.auto?'checked':''}> Auto-play audio</label></div>
- <div class="grid2"><div><div class="stage"><div class="fc" id="fc"><div class="face front" id="ffront"></div><div class="face back" id="fback"></div></div></div><div id="fctl"></div><p class="mute small">Keys: Space = flip · 1 / 2 / 3 = rate · A = audio</p></div>
+ <div class="grid2"><div><div class="stage"><div class="fc" id="fc" tabindex="0" role="button" aria-label="Flashcard: press Enter to flip"><div class="face front" id="ffront"></div><div class="face back" id="fback"></div></div></div><div id="fctl"></div><p class="mute small">Keys: Space = flip · 1 / 2 / 3 = rate · A = audio</p></div>
  <div class="panel"><h3>Boxes · Kapitel ${c.n}</h3><div id="fboxes"></div><p class="mute small" id="fsess"></p></div></div></div></div>`;
  $$('#fmode .chip').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;save();fq=[];fcur=null;vCards(el)});
  $('#fdeck').onchange=e=>{S.deck=e.target.value;save();newSession()};$('#fauto').onchange=e=>{S.auto=e.target.checked;save()};
@@ -420,7 +442,7 @@ function boxes(){const V=voc(S.ch);const n=[0,0,0,0,0,0];V.forEach(v=>n[S.box[v.
  $('#fsess').textContent=`This session: ${fstat.ok} right · ${fstat.no} to repeat · ${fq.length+(fcur?1:0)} left. Boxes 3–5 count as mastered.`}
 function showCard(){if(!$('#fc'))return;boxes();const fc=$('#fc');fc.classList.toggle('flip',fflip);
  if(!fcur){fc.classList.remove('flip');$('#ffront').innerHTML=`<div class="big">Fertig!</div><div>${fstat.ok} right · ${fstat.no} to repeat</div>`;$('#fback').innerHTML='';$('#fctl').innerHTML=`<div class="foot"><button class="btn pri" id="fnew">New session</button><button class="btn" id="fall">All words of this chapter</button></div>`;$('#fnew').onclick=newSession;$('#fall').onclick=()=>{S.deck='all';save();vCards($('#app'))};return}
- const v=fcur;const mean=`<div style="display:flex;flex-direction:column;gap:4px;font-size:18px">${tr(v.en,v.fa)}</div>`;
+ const v=fcur;setSt(v.id,1);const mean=`<div style="display:flex;flex-direction:column;gap:4px;font-size:18px">${tr(v.en,v.fa)}</div>`;
  const back=`<div class="big">${wordHTML(v)}</div><div class="hint">${esc(formTxt(v))}</div>${mean}<div style="font-size:15px">${esc(v.ex)}</div>${spk(`${v.n}|v|${v.i}`,v.w,1)}`;
  const rateBtns=`<div class="rate"><button class="rt1" data-r="1">1 · Nicht gewusst</button><button class="rt2" data-r="2">2 · Schwer</button><button class="rt3" data-r="3">3 · Gewusst</button></div>`;
  if(S.mode==='flip'){$('#ffront').innerHTML=`<div class="big">${wordHTML(v)}</div><div class="hint">Kapitel ${v.n} · tap to flip</div>`;$('#fback').innerHTML=back;$('#fctl').innerHTML=rateBtns;if(S.auto&&!fflip)setTimeout(()=>A(v.n,'v',v.i,v.w),200)}
@@ -429,18 +451,18 @@ function showCard(){if(!$('#fc'))return;boxes();const fc=$('#fc');fc.classList.t
   $('#fback').innerHTML=back+(ftyped?`<div class="${ftyped.ok?'ok':ftyped.near?'near':'no'}" style="border-radius:10px;padding:4px 10px">You wrote: ${esc(ftyped.val||'–')}</div>`:'');
   $('#fctl').innerHTML=fflip?rateBtns:'';
   const inp=$('#ftin');if(inp&&!fflip){setTimeout(()=>inp.focus(),60);const goC=()=>{const val=inp.value.trim();const n=s=>s.toLowerCase().replace(/\s+/g,' ').replace(/[().…]/g,'').trim();const exact=val===v.w,loose=n(val)===n(v.w);ftyped={val,ok:exact,near:!exact&&loose};
-   rec(v.art?'artikel':'wortschatz',loose);if(!loose)addMist({key:'card:'+v.id,k:'card',ch:v.n,tag:v.art?'artikel':'wortschatz',q:`${v.en} · ${v.fa}`,your:val||'–',right:[v.w],vid:v.id,rule:v.art?`Learn the noun with its article: ${v.w} (${formTxt(v)}).`:`Example: ${v.ex}`,ruleFa:v.fa});save();fflip=true;showCard();A(v.n,'v',v.i,v.w)};
+   rec(v.art?'artikel':'wortschatz',loose);if(loose)recall(v.id);if(!loose)addMist({key:'card:'+v.id,k:'card',ch:v.n,tag:v.art?'artikel':'wortschatz',q:`${v.en} · ${v.fa}`,your:val||'–',right:[v.w],vid:v.id,rule:v.art?`Learn the noun with its article: ${v.w} (${formTxt(v)}).`:`Example: ${v.ex}`,ruleFa:v.fa});save();fflip=true;showCard();A(v.n,'v',v.i,v.w)};
    inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();goC()}};$('#ftgo').onclick=e=>{e.stopPropagation();goC()}}}
  else{$('#ffront').innerHTML=`<div class="big">___ ${esc(v.base)}</div><div class="hint" style="display:flex;flex-direction:column">${tr(v.en,v.fa)}</div>`;$('#fback').innerHTML=back;
   $('#fctl').innerHTML=`<div class="artbtns"><button style="background:var(--der)" data-g="der">der</button><button style="background:var(--die)" data-g="die">die</button><button style="background:var(--das)" data-g="das">das</button></div>`;
-  $$('.artbtns button').forEach(b=>b.onclick=()=>{const ok=b.dataset.g===v.art;rec('artikel',ok);if(!ok)addMist({key:'art:'+v.id,k:'art',ch:v.n,tag:'artikel',q:`___ ${v.base}`,your:b.dataset.g+' '+v.base,right:[v.art],vid:v.id,rule:`${v.w}: ${v.en}. Tip: picture it in its colour.`,ruleFa:v.fa});toast(ok?'Richtig!':`Falsch: ${v.w}`);A(v.n,'v',v.i,v.w);rate(ok?3:1)})}
+  $$('.artbtns button').forEach(b=>b.onclick=()=>{const ok=b.dataset.g===v.art;rec('artikel',ok);if(ok)setSt(v.id,2);if(!ok)addMist({key:'art:'+v.id,k:'art',ch:v.n,tag:'artikel',q:`___ ${v.base}`,your:b.dataset.g+' '+v.base,right:[v.art],vid:v.id,rule:`${v.w}: ${v.en}. Tip: picture it in its colour.`,ruleFa:v.fa});toast(ok?'Richtig!':`Falsch: ${v.w}`);A(v.n,'v',v.i,v.w);rate(ok?3:1)})}
  $$('#fctl [data-r]').forEach(b=>b.onclick=()=>rate(+b.dataset.r))}
-function rate(r){const v=fcur;if(!v)return;let b=S.box[v.id]||0;
+function rate(r){const v=fcur;if(!v)return;let b=S.box[v.id]||0;if(S.mode==='flip'&&r>1)setSt(v.id,2);
  if(b>=2){S.rev.n++;if(r>1)S.rev.ok++}
  if(r===1){b=1;S.lapse[v.id]=(S.lapse[v.id]||0)+1;fq.splice(Math.min(3,fq.length),0,v);fstat.no++}else if(r===2){b=Math.max(1,b);fstat.ok++}else{b=Math.min(5,b+1);fstat.ok++;solveMist('card:'+v.id);solveMist('art:'+v.id)}
  S.box[v.id]=b;S.due[v.id]=r===1?0:today0()+IV[b]*864e5;act('cards');save();nextCard()}
-document.addEventListener('keydown',e=>{if(R!=='karten'||e.target.matches('input,textarea,select'))return;
- if(e.code==='Space'&&S.mode==='flip'&&fcur){e.preventDefault();fflip=!fflip;showCard()}else if(['1','2','3'].includes(e.key)&&fcur&&(S.mode==='flip'||fflip))rate(+e.key);else if(e.key==='a'&&fcur)A(fcur.n,'v',fcur.i,fcur.w)});
+document.addEventListener('keydown',e=>{if(R!=='karten'||e.target.matches('input,textarea,select,button'))return;
+ if((e.code==='Space'||(e.key==='Enter'&&e.target.id==='fc'))&&S.mode==='flip'&&fcur){e.preventDefault();fflip=!fflip;showCard()}else if(['1','2','3'].includes(e.key)&&fcur&&(S.mode==='flip'||fflip))rate(+e.key);else if(e.key==='a'&&fcur)A(fcur.n,'v',fcur.i,fcur.w)});
 
 /* ---------- GRAMMATIK ---------- */
 function vGram(el){const c=CH(S.ch);let gi=0;
@@ -548,20 +570,80 @@ function diff(a,b){const n=a.length,m=b.length;const d=Array.from({length:n+1},(
  while(i<n)o+=`<span class="x">${esc(a[i++])}</span>`;while(j<m)o+=`<span class="m">${esc(b[j++])}</span>`;
  return a===b?'<b style="color:var(--ok)">Perfekt!</b>':o+'<div class="mute small">red = remove · green = missing</div>'}
 
+/* ---------- LESEN ---------- */
+let LIDX=null;
+function lexIndex(){if(LIDX)return LIDX;LIDX=new Map();allV().forEach(v=>{const b=v.base.toLowerCase().replace(/^sich /,'').replace(/[|()]/g,'').split(/[ ,]/)[0];if(b&&!LIDX.has(b))LIDX.set(b,v)});return LIDX}
+function lookup(w,gl){const g=gl.find(x=>x[0].toLowerCase()===w.toLowerCase());if(g)return{w:g[0],en:g[1],fa:g[2]};const ix=lexIndex(),lw=w.toLowerCase();
+ const c=[lw];['en','n','e','es','s','er','em','et','st','t','te','ten'].forEach(x=>{if(lw.endsWith(x)&&lw.length-x.length>2)c.push(lw.slice(0,-x.length))});
+ if(/^ge.+(t|en)$/.test(lw)){const st=lw.slice(2).replace(/(t|en)$/,'');c.push(st)}
+ for(const k of c){for(const f of [k,k+'en',k+'n',k+'e']){const v=ix.get(f);if(v)return{w:v.w,en:v.en,fa:v.fa,v}}}return null}
+function vRead(el){const c=CH(S.ch);const RD=c.reading||[];
+ el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Lesen</h2><p class="mute">Two original texts on the chapter's topic. Tap any word to see its meaning in English and Dari. Words with a yellow line are explained. Then answer the questions.</p></div></div>
+ ${RD.length?RD.map((r,i)=>`<div class="card" style="margin-bottom:20px" data-rd="${i}"><div class="row" style="justify-content:space-between"><span class="pill">${esc(r.type)}</span>${spk(`${c.n}|r|${i}`,r.text)}</div><h3 style="font-size:26px;margin-top:10px">${esc(r.title)}</h3>
+  <div class="grid2"><div class="rtext">${r.text.split(/\n\n+/).map(par=>`<p>${par.split('\n').map(ln=>ln.replace(/[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*|[^A-Za-zÄÖÜäöüß]+/g,m=>/^[A-Za-zÄÖÜäöüß]/.test(m)?`<span class="w${r.gloss.some(g=>g[0]===m)?' gl':''}" tabindex="0">${esc(m)}</span>`:esc(m))).join('<br>')}</p>`).join('')}</div>
+  <div class="panel">${r.tasks.map((t,ti)=>`<div data-tk="${ti}"><h3 style="font-size:17px">${t.kind==='tf'?'Richtig oder falsch?':t.kind==='mc'?'Was ist richtig?':'Finden Sie die Information.'}</h3>${t.items.map((it,ii)=>`<div class="q" data-it="${ii}"><div>${esc(it[0])}</div>${t.kind==='find'?`<input type="text" style="width:100%;margin-top:6px" autocomplete="off" aria-label="Answer">`:`<div class="opts">${(t.kind==='tf'?['richtig','falsch']:it[1]).map((o,oi)=>`<button data-o="${oi}">${esc(o)}</button>`).join('')}</div>`}</div>`).join('')}</div>`).join('')}
+  <div class="foot"><button class="btn pri" data-rc="${i}">Check</button><span class="result"></span></div></div></div></div>`).join(''):'<div class="panel">No reading texts for this chapter yet.</div>'}</div></div>`;
+ $$('.opts button',el).forEach(b=>b.onclick=()=>{$$('button',b.parentNode).forEach(x=>x.classList.remove('sel','ok','no'));b.classList.add('sel')});
+ const pop=$('#wpop');
+ $$('.rtext .w',el).forEach(sp=>{const show=()=>{const r=RD[+sp.closest('[data-rd]').dataset.rd];const x=lookup(sp.textContent,r.gloss);
+  pop.innerHTML=`<div class="row" style="justify-content:space-between"><b>${esc(x?x.w:sp.textContent)}</b><span class="row">${x&&x.v?spk(`${x.v.n}|v|${x.v.i}`,x.v.w):spk('t|0|0',sp.textContent)}<button class="ic" id="wpx" aria-label="Close">✕</button></span></div>${x?`<div>${S.lang!=='fa'?esc(x.en):''}</div>${S.lang!=='en'?`<div class="fa">${esc(x.fa)}</div>`:''}${x.v?`<div class="mute small">Kapitel ${x.v.n} · ${esc(formTxt(x.v))}</div>`:''}`:`<div class="mute small">This word is not in the book's word lists. It may be a form of a word you know.</div>`}`;
+  pop.classList.remove('hide');$('#wpx').onclick=()=>pop.classList.add('hide');setSt(x&&x.v?x.v.id:'',0)};sp.onclick=show;sp.onkeydown=e=>{if(e.key==='Enter')show()}});
+ $$('[data-rc]',el).forEach(b=>b.onclick=()=>{const i=+b.dataset.rc,r=RD[i],box=b.closest('[data-rd]');let ok=0,tot=0;
+  r.tasks.forEach((t,ti)=>t.items.forEach((it,ii)=>{tot++;const q=$(`[data-tk="${ti}"] [data-it="${ii}"]`,box);let good,your,right;
+   if(t.kind==='find'){const v=norm($('input',q).value).toLowerCase();const alts=it[1].split('/').map(a=>norm(a).toLowerCase());good=!!v&&alts.some(a=>v===a||v.includes(a)||a.includes(v)&&v.length>=3);your=$('input',q).value||'–';right=it[1].split('/');$('input',q).classList.toggle('ok',good);$('input',q).classList.toggle('no',!good)}
+   else{const sel=$('.sel',q),k=t.kind==='tf'?(it[1]?0:1):it[2];const bs=$$('button',q);bs.forEach(x=>x.classList.remove('ok','no'));good=sel&&+sel.dataset.o===k;if(sel)sel.classList.add(good?'ok':'no');if(!good)bs[k].classList.add('ok');const opts=t.kind==='tf'?['richtig','falsch']:it[1];your=sel?opts[+sel.dataset.o]:'–';right=[opts[k]];var op=opts}
+   if(good)ok++;rec('lesen',good);const mk=`rd:${c.n}:${r.id}:${ti}:${ii}`;if(good)solveMist(mk);else addMist({key:mk,k:t.kind==='find'?'gap':'choice',ch:c.n,tag:'lesen',q:`${r.title}: ${it[0]}`,your,right,opts:t.kind==='find'?undefined:op,rule:'Find the sentence in the text that answers the question. Watch for synonyms.',ruleFa:'جمله‌ای را که جواب سوال در آن است در متن پیدا کنید. به کلمه‌های هم‌معنا دقت کنید.'})}));
+  S.rd[c.n+'-'+r.id]=Math.max(Math.round(ok/tot*100),S.rd[c.n+'-'+r.id]||0);act('read');save();$('.result',box).textContent=`${ok} / ${tot}`})}
+
+/* ---------- DIALOG ---------- */
+let DG=null;
+function vDialog(el){const c=CH(S.ch),d=c.dialog;if(!d){el.innerHTML='<div class="band"><div class="wrap"><div class="panel">No dialogue for this chapter yet.</div></div></div>';return}
+ if(!DG||DG.n!==c.n)DG={n:c.n,i:0,log:[],pts:0,max:0};
+ const t=d.turns[DG.i];
+ el.innerHTML=`<div class="band"><div class="wrap" style="max-width:860px"><div class="sechead"><div><h2>Dialog-Training: ${esc(d.title)}</h2><p class="mute">A guided conversation. Listen to your partner, then write your answer in German. The app checks the key elements and shows a model answer. Small mistakes are fine; what matters is that your message gets across.</p></div></div>
+ <div class="panel"><b>${esc(d.scene)}</b><div class="mute small" style="display:flex;flex-direction:column">${tr(d.sceneEn,d.sceneFa)}</div></div>
+ <div class="chat">${DG.log.map(x=>`<div class="bub p">${esc(x.p)}</div><div class="bub me">${esc(x.me)}</div>`).join('')}
+ ${t?`<div class="bub p">${spk(`${c.n}|q|${DG.i*2}`,t.p)}<span>${esc(t.p)}</span></div>`:''}</div>
+ ${t?`<div class="card"><p><b>Your turn (${DG.i+1}/${d.turns.length}):</b> ${S.lang!=='fa'?esc(t.task):''} ${S.lang!=='en'?`<span class="fa" style="display:block">${esc(t.taskFa)}</span>`:''}</p>
+  <textarea id="dgin" style="min-height:90px" aria-label="Your answer in German" placeholder="Ich …"></textarea>
+  <div class="foot"><button class="btn pri" id="dgck">Check</button><button class="btn ghost" id="dgsk">Show model answer</button></div><div id="dgres"></div></div>`
+ :`<div class="card"><h3>Gut gemacht!</h3><p>You finished the conversation: ${DG.pts} of ${DG.max} key elements.</p><div class="foot"><button class="btn pri" id="dgagain">Practise again</button></div></div>`}</div></div>`;
+ const au=setTimeout(()=>{if(t&&R==='dialog')A(c.n,'q',DG.i*2,t.p)},300);
+ if(!t){$('#dgagain').onclick=()=>{DG=null;vDialog(el)};S.dg[c.n]=Math.round(DG.pts/Math.max(1,DG.max)*100);save();return}
+ const finish=(txt,checked)=>{const res=t.need.map(n=>{let r=false;try{r=new RegExp(n[1],'i').test(txt)}catch(e){}return[n[0],r]});const got=res.filter(x=>x[1]).length;
+  if(checked){DG.pts+=got;DG.max+=res.length;const all=got===res.length;rec('sprechen',all);act('dialog');const mk=`dlg:${c.n}:${DG.i}`;if(all)solveMist(mk);else addMist({key:mk,k:'dlg',ch:c.n,tag:'sprechen',q:`${d.title}: ${t.task}`,your:txt||'–',right:[t.model],need:t.need,rule:'Your answer should contain: '+t.need.map(n=>n[0]).join(', '),ruleFa:t.taskFa});save()}
+  $('#dgres').innerHTML=`${checked?`<ul class="checks">${res.map(r=>`<li class="${r[1]?'done':''}">${esc(r[0])}</li>`).join('')}</ul>`:''}<div class="bub md" style="max-width:100%">${spk(`${c.n}|q|${DG.i*2+1}`,t.model)}<span><b>Model:</b> ${esc(t.model)}</span></div><div class="foot"><button class="btn sea" id="dgnx">Next</button></div>`;
+  A(c.n,'q',DG.i*2+1,t.model);$('#dgnx').onclick=()=>{DG.log.push({p:t.p,me:txt||'…'});DG.i++;vDialog(el)}};
+ $('#dgck').onclick=()=>{const v=$('#dgin').value.trim();if(!v)return toast('Write your answer first');finish(v,true)};$('#dgsk').onclick=()=>finish($('#dgin').value.trim(),false)}
+
+/* ---------- writing rubric ---------- */
+const RCN=['weil','da','denn','obwohl','trotzdem','deshalb','deswegen','darum','dann','danach','zuerst','außerdem','aber','sondern','dass','wenn','als','damit','später','schließlich','am ende','zum schluss','zum beispiel','einerseits','andererseits'];
+function rubric(x,w,n){const words=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]);const wc=words.length;const low=' '+x.toLowerCase().replace(/[.,!?;:„“"()]/g,' ')+' ';
+ const task=w.checks.length?w.checks.filter(k=>{try{return new RegExp(k[1],'i').test(x)}catch(e){return false}}).length/w.checks.length:1;
+ const len=wc<w.min?wc/w.min:wc>w.max*1.4?.8:1;const cn=RCN.filter(c=>low.includes(' '+c+' ')).length;const conn=Math.min(1,cn/4);
+ const uniq=new Set(words.map(t=>t.toLowerCase())).size;const ttr=wc?uniq/wc:0;const V=voc(n);const used=V.filter(v=>{const b=v.base.toLowerCase().split(/[ |,(]/)[0];return b.length>3&&low.includes(b.slice(0,Math.max(4,b.length-2)))}).length;
+ const vocab=Math.min(1,.5*Math.min(1,ttr/.6)+.5*Math.min(1,used/5));return{task,len,conn,vocab,wc,cn,used}}
+const RG=['Every main clause has the verb in position 2','After weil, dass, wenn, obwohl the verb is at the end','All nouns start with a capital letter','Verb endings match the subject (ich gehe, er geht)'],RC=['The text has a beginning, middle and end','Every point of the task is answered in order','Sentences are linked, not just listed'];
+
 /* ---------- SCHREIBEN & SPRECHEN ---------- */
 let tmr=null;
 function vWrite(el){const c=CH(S.ch),w=c.writing;
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Schreiben</h2><p class="mute">The checklist updates as you type. Your draft is saved in this browser.</p></div></div>
  <div class="card"><p style="font-size:18px"><b>${esc(w.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(w.en,w.fa)}</p>
  <div class="grid2"><div><textarea id="wtxt" aria-label="Your text" placeholder="…">${esc(S.draft[c.n]||'')}</textarea><div class="foot"><button class="btn" id="wcopy">Copy text</button><button class="btn ghost" id="wmod">Show model text</button><span class="mute" id="wcnt"></span></div><div class="trans hide" id="wmodel"><p>${esc(w.model)}</p>${spk(`${c.n}|s|${c.speaking.length}`,w.model)}</div></div>
- <div class="panel"><h3>Checklist</h3><ul class="checks" id="wchk"></ul></div></div></div>
+ <div class="panel"><h3>Checklist</h3><ul class="checks" id="wchk"></ul></div></div>
+ <h3 style="margin-top:20px">Rubric: how good is my text?</h3><p class="mute small">Four criteria are measured automatically. Grammar and coherence you check yourself after re-reading your text. This is a learning estimate, not an official exam mark.</p>
+ <div class="grid2"><div class="scroll"><table class="rub" id="wrub"></table></div><div class="panel"><b>Grammar self-check</b>${RG.map((g,i)=>`<label class="row small" style="margin:6px 0"><input type="checkbox" data-rg="${i}"> ${g}</label>`).join('')}<b>Coherence self-check</b>${RC.map((g,i)=>`<label class="row small" style="margin:6px 0"><input type="checkbox" data-rcx="${i}"> ${g}</label>`).join('')}</div></div></div>
  <div class="sechead" style="margin-top:30px"><div><h2>Sprechen</h2><p class="mute">Take 1 minute to prepare, then speak for 1–2 minutes, ideally recording yourself on your phone. Then compare with the model answer.</p></div></div>
  <div class="lgrid">${c.speaking.map((s,i)=>`<div class="card"><p style="font-size:18px"><b>${esc(s.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(s.en,s.fa)}</p><b>Redemittel</b><ul>${s.redemittel.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
   <div class="row"><span class="timer" data-tm="${i}">1:00</span><button class="btn pri" data-ts="${i}">Prepare 1:00</button><button class="btn" data-tsp="${i}">Speak 2:00</button></div>
   <details style="margin-top:12px"><summary>Model answer</summary><div class="trans"><p>${esc(s.model)}</p>${spk(`${c.n}|s|${i}`,s.model)}</div></details></div>`).join('')}</div></div></div>`;
  const t=$('#wtxt');const an=()=>{const x=t.value;S.draft[c.n]=x;save();const wc=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]).length;$('#wcnt').textContent=`${wc} words (aim: ${w.min}–${w.max})`;
   $('#wchk').innerHTML=[[wc>=w.min,`${w.min}–${w.max} words`]].concat(w.checks.map(k=>{let r=false;try{r=new RegExp(k[1],'i').test(x)}catch(e){}return[r,k[0]]})).map(k=>`<li class="${k[0]?'done':''}">${esc(k[1])}</li>`).join('')};
- t.oninput=()=>{an();clearTimeout(t._a);t._a=setTimeout(()=>{act('write');save()},3000)};an();
+ const rb=S.rub[c.n]||(S.rub[c.n]={g:[],c:[]});$$('[data-rg]').forEach(x=>{x.checked=!!rb.g[+x.dataset.rg];x.onchange=()=>{rb.g[+x.dataset.rg]=x.checked;save();rub()}});$$('[data-rcx]').forEach(x=>{x.checked=!!rb.c[+x.dataset.rcx];x.onchange=()=>{rb.c[+x.dataset.rcx]=x.checked;save();rub()}});
+ const rub=()=>{const r=rubric(t.value,w,c.n);const g=rb.g.filter(Boolean).length/RG.length,co=rb.c.filter(Boolean).length/RC.length;const rows=[['Task completion',r.task,'points of the task covered'],['Word count',r.len,`${r.wc} words`],['Connectors',r.conn,`${r.cn} different connectors`],['Vocabulary',r.vocab,`varied words · ${r.used} chapter words used`],['Grammar (self)',g,'from your self-check'],['Coherence (self)',co,'from your self-check']];const tot=Math.round(rows.reduce((a,b)=>a+b[1],0)/rows.length*100);
+  $('#wrub').innerHTML=rows.map(x=>`<tr><td>${x[0]}<div class="mute small">${esc(x[2])}</div></td><td style="width:40%"><div class="bar"><i style="width:${Math.round(x[1]*100)}%;background:${x[1]<.5?'var(--red)':x[1]<.8?'var(--sun)':'var(--ok)'}"></i></div></td><td><b>${Math.round(x[1]*100)}%</b></td></tr>`).join('')+`<tr><td><b>Overall estimate</b></td><td></td><td><b>${tot}%</b></td></tr>`};
+ t.oninput=()=>{an();rub();clearTimeout(t._a);t._a=setTimeout(()=>{act('write');save()},3000)};an();rub();
  $('#wcopy').onclick=()=>navigator.clipboard.writeText(t.value).then(()=>toast('Copied'),()=>toast('Copying is not allowed here. Select the text instead.'));
  $('#wmod').onclick=()=>$('#wmodel').classList.toggle('hide');
  const run=(i,sec)=>{clearInterval(tmr);let s=sec;const el2=$(`[data-tm="${i}"]`);const f=()=>{el2.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(s--<=0){clearInterval(tmr);toast(sec===60?'Time to speak!':'Time is up. Compare with the model.');act('speak')}};f();tmr=setInterval(f,1000)};
@@ -669,7 +751,7 @@ function examRun(el){const P=EXM.parts[EXM.p];clearInterval(tmr);
  if(P.k==='Hören')P.items.forEach(({L,n})=>{const d=document.createElement('div');d.innerHTML=trackHTML(L,n);body.append(d);fns.push(wireTrack(d,L,n,true).check)});
  if(P.k==='Schreiben'){const w=CH(P.n).writing;body.innerHTML=`<div class="card"><p style="font-size:18px"><b>${esc(w.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(w.en,w.fa)}</p><p class="mute small">Time: about 20 minutes · ${w.min}–${w.max} words</p><textarea id="xw" aria-label="Your text"></textarea><p class="mute small" id="xwc"></p></div>`;
   $('#xw').oninput=()=>{$('#xwc').textContent=($('#xw').value.match(/[A-Za-zÄÖÜäöüß]+/g)||[]).length+' words'};
-  fns.push(()=>{const x=$('#xw').value,wc=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]).length;const ch=[wc>=w.min].concat(w.checks.map(k=>{try{return new RegExp(k[1],'i').test(x)}catch(e){return false}}));const ok=ch.filter(Boolean).length;EXM.wtext={x,model:w.model,checks:[[`${w.min}+ words`]].concat(w.checks).map((k,i)=>[k[0],ch[i]])};return{ok,tot:ch.length}})}
+  fns.push(()=>{const x=$('#xw').value,wc=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]).length;const ch=[wc>=w.min].concat(w.checks.map(k=>{try{return new RegExp(k[1],'i').test(x)}catch(e){return false}}));const rr=rubric(x,w,P.n);EXM.rub=rr;const ok=Math.round((rr.task+rr.len+rr.conn+rr.vocab)/4*10);EXM.wtext={x,model:w.model,checks:[[`${w.min}+ words`]].concat(w.checks).map((k,i)=>[k[0],ch[i]])};return{ok,tot:10}})}
  if(P.k==='Sprechen'){const s=CH(P.n).speaking[P.i];body.innerHTML=`<div class="card"><p style="font-size:18px"><b>${esc(s.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(s.en,s.fa)}</p><div class="row"><span class="timer" id="xst">1:00</span><button class="btn" id="xsp">Prepare 1:00</button><button class="btn" id="xss">Speak 2:00</button></div><p class="small">Record yourself on your phone if you can. Afterwards, rate yourself honestly:</p><div class="lv" id="xsr">${[1,2,3,4,5].map(n=>`<button data-r="${n}">${n}</button>`).join('')}</div><details style="margin-top:10px"><summary>Model answer (open after speaking)</summary><div class="trans"><p>${esc(s.model)}</p>${spk(`${P.n}|s|${P.i}`,s.model)}</div></details></div>`;
   let rt=0;$$('#xsr button').forEach(b=>b.onclick=()=>{rt=+b.dataset.r;$$('#xsr button').forEach(x=>x.classList.toggle('on',x===b))});
   let st2=null;const run=sec=>{clearInterval(st2);let x=sec;const f=()=>{$('#xst').textContent=`${Math.floor(x/60)}:${String(x%60).padStart(2,'0')}`;if(x--<=0){clearInterval(st2);toast(sec===60?'Speak now!':'Time is up')}};f();st2=setInterval(f,1000)};$('#xsp').onclick=()=>run(60);$('#xss').onclick=()=>run(120);
@@ -681,7 +763,7 @@ function examRun(el){const P=EXM.parts[EXM.p];clearInterval(tmr);
   S.exam.push({d:dstr(),chs:EXM.chs.join(','),p,parts:EXM.score,min:mins});act('exam');save();
   el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Ergebnis: ${p}%</h2><p class="mute">${mins} minutes · chapters ${esc(EXM.chs.join(', '))}. B1 exams usually need 60% in each module.</p></div></div>
   <div class="card">${parts.map(([k,v])=>{const q=Math.round(v[0]/v[1]*100);return `<div class="hbar"><span>${k}</span><div class="bar"><i style="width:${q}%;background:${q>=60?'var(--ok)':'var(--red)'}"></i></div><b>${q}%</b></div>`}).join('')}
-  ${EXM.wtext?`<h3 style="margin-top:18px">Writing self-check</h3><ul class="checks">${EXM.wtext.checks.map(c=>`<li class="${c[1]?'done':''}">${esc(c[0])}</li>`).join('')}</ul><details><summary>Model text</summary><p>${esc(EXM.wtext.model)}</p></details><p class="mute small">The writing score is an estimate from the checklist. A teacher would also mark grammar and range.</p>`:''}
+  ${EXM.wtext?`<h3 style="margin-top:18px">Writing self-check</h3><ul class="checks">${EXM.wtext.checks.map(c=>`<li class="${c[1]?'done':''}">${esc(c[0])}</li>`).join('')}</ul><details><summary>Model text</summary><p>${esc(EXM.wtext.model)}</p></details>${EXM.rub?`<p class="small">Rubric: task ${Math.round(EXM.rub.task*100)}% · length ${Math.round(EXM.rub.len*100)}% · connectors ${Math.round(EXM.rub.conn*100)}% · vocabulary ${Math.round(EXM.rub.vocab*100)}%</p>`:''}<p class="mute small">The writing score is an automatic estimate (task points, length, connectors, vocabulary). A real examiner also marks grammar accuracy and range, so treat this as practice feedback, not an official result.</p>`:''}
   <div class="foot"><button class="btn pri" id="xagain">New mock exam</button><a class="btn" href="#fortschritt">See progress</a></div></div></div></div>`;
   $('#xagain').onclick=()=>{EXM=null;vExam(el)}}}
 
@@ -701,7 +783,8 @@ function mistHTML(m){const rt=Array.isArray(m.right)?m.right.join(' / '):m.right
  ${m.rule?`<div class="small" style="background:var(--sand);border-radius:10px;padding:8px">${S.lang!=='fa'?esc(m.rule):''} ${S.lang!=='en'&&m.ruleFa?`<span class="fa">${esc(m.ruleFa)}</span>`:''}</div>`:''}
  ${m.open?`<div><button class="btn sea" data-mr="${esc(m.key)}" data-mt="${m.t}">Retry</button></div>`:'<b style="color:var(--ok)">Fixed</b>'}</div>`}
 function retry(m,box,after){if(!m)return;const hide=`<b>${esc(m.q||'')}</b>`;let html='',check;
- const done=ok=>{rec(m.tag,ok);act('mist');if(ok){solveMist(m.key);if(m.vid){S.box[m.vid]=Math.max(1,S.box[m.vid]||0)}}save();toast(ok?'Richtig! Moved to fixed.':'Not yet. Look at the correct answer.');if(after)setTimeout(after,ok?600:1600)};
+ const done=ok=>{rec(m.tag,ok);act('mist');if(ok){solveMist(m.key);if(m.vid){S.box[m.vid]=Math.max(1,S.box[m.vid]||0);if(m.k==='card')recall(m.vid)}}save();toast(ok?'Richtig! Moved to fixed.':'Not yet. Look at the correct answer.');if(after)setTimeout(after,ok?600:1600)};
+ if(m.k==='dlg'){box.innerHTML=`${hide}<textarea style="min-height:80px;margin-top:8px" aria-label="Your answer"></textarea><button class="btn pri" data-c="1">Check</button>`;$('[data-c]',box).onclick=()=>{const v=$('textarea',box).value;done(m.need.every(n=>{try{return new RegExp(n[1],'i').test(v)}catch(e){return false}}))};return}
  if(m.k==='lab'){const it={...NW.global.lab[m.lab],i:m.lab};box.innerHTML='';const d=document.createElement('div');box.append(d);labItem(d,it,ok=>{if(ok)solveMist(m.key);save();if(after)setTimeout(after,1500)});return}
  if(m.opts&&m.k!=='build'){html=`${hide}<div class="opts">${shuffle(m.opts).map(o=>`<button data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;box.innerHTML=html+(m.track?`<div class="mute small">Track: <button class="btn ghost" data-tr="1">Play the track again</button></div>`:'');
   if(m.track){$('[data-tr]',box).onclick=()=>{const a=new Audio('audio/'+m.track+'.mp3');a.play().catch(()=>{})}}
@@ -715,6 +798,15 @@ function retry(m,box,after){if(!m)return;const hide=`<b>${esc(m.q||'')}</b>`;let
 function retrySession(el){const L=shuffle(S.mist.filter(m=>m.open)).slice(0,10);let i=0;
  const step=()=>{if(i>=L.length){toast('Session complete');vMist(el);return}const m=L[i++];el.innerHTML=`<div class="band"><div class="wrap" style="max-width:760px"><div class="sechead"><h2>Fehler-Training ${i}/${L.length}</h2><span class="pill">${esc(TAGN[m.tag]||m.tag)} · Kapitel ${m.ch}</span></div><div class="card"><div id="rb"></div><div class="foot"><button class="btn ghost" id="rskip">Skip</button><button class="btn ghost" id="rend">End</button></div><details style="margin-top:8px"><summary>Show rule</summary><p class="small">${esc(m.rule||'')} ${m.ruleFa?`<span class="fa">${esc(m.ruleFa)}</span>`:''}</p></details></div></div></div>`;
   retry(m,$('#rb'),step);$('#rskip').onclick=step;$('#rend').onclick=()=>vMist(el)};step()}
+
+/* ---------- grammar path ---------- */
+const GP=[['verbpos','Verbposition',[],1],['artikel','Artikel',[],1],['modal','Modalverben',['verbpos'],2],['perfekt','Perfekt',['verbpos'],2],['konnektor','Konnektoren & Inversion',['verbpos'],2],['pronomen','Pronomen',['artikel'],2],['praeposition','Präpositionen',['artikel'],2],['adjektiv','Adjektivendungen',['artikel'],2],
+ ['zu-inf','Infinitiv mit zu',['modal'],3],['praeteritum','Präteritum',['perfekt'],3],['kausal','Gründe',['konnektor'],3],['temporal','Temporalsätze',['konnektor'],3],['reflexiv','Reflexive Verben',['pronomen'],3],['komparativ','Komparativ',['adjektiv'],3],['futur','Futur I',['modal'],3],['n-dekl','n-Deklination',['artikel'],3],
+ ['final','damit / um … zu',['zu-inf','konnektor'],4],['plusquamperfekt','Plusquamperfekt',['praeteritum'],4],['indirekt','Indirekte Fragen',['konnektor'],4],['relativ','Relativsätze',['pronomen','konnektor'],4],['konjunktiv2','Konjunktiv II',['modal','praeteritum'],4],['passiv','Passiv',['perfekt'],4],['partizip','Partizip als Adjektiv',['adjektiv','perfekt'],4]];
+const weakT=t=>S.tags[t]&&S.tags[t].n>=3&&acc(t)<.6;
+function prereqFirst(t){const g=GP.find(x=>x[0]===t);if(!g)return t;const w=g[2].find(weakT);return w?prereqFirst(w):t}
+function practiseTag(t){const cand=NW.list.flatMap(m=>CH(m.n).exercises.filter(e=>e.tag===t).map(e=>({e,n:m.n}))).sort((a,b)=>(S.ex[a.n+'-'+a.e.id]??-1)-(S.ex[b.n+'-'+b.e.id]??-1));if(cand[0]){S.lastEx[cand[0].n]=cand[0].e.id;save();go('uebungen',cand[0].n)}else{labF=t;go('satzlabor')}}
+function gpathHTML(){return `<div class="gpath">${[1,2,3,4].map(l=>`<div class="col"><h4>Stufe ${l}</h4>${GP.filter(g=>g[3]===l).map(g=>{const a=acc(g[0]);const cls=a==null?'':a<.6?'r':a<.8?'y':'g';const blk=g[2].filter(weakT);return `<button class="gn ${cls}" data-gp="${g[0]}">${esc(g[1])}<small>${a==null?'not practised yet':Math.round(a*100)+'% correct'}${blk.length?` · revise ${esc(GP.find(x=>x[0]===blk[0])[1])} first`:''}</small></button>`}).join('')}</div>`).join('')}</div>`}
 
 /* ---------- FORTSCHRITT ---------- */
 function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.id]).length;const ret=S.rev.n?Math.round(S.rev.ok/S.rev.n*100):null;
@@ -730,14 +822,45 @@ function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.i
   <h3 style="margin-top:18px">Grammar topics</h3>${gt.length?gt.map(t=>`<div class="hbar"><span>${esc(TAGN[t]||t)}</span><div class="bar"><i style="width:${Math.round(acc(t)*100)}%;background:${acc(t)<.6?'var(--red)':acc(t)<.8?'var(--sun)':'var(--ok)'}"></i></div><b>${Math.round(acc(t)*100)}%</b></div>`).join(''):'<p class="mute small">Answer a few exercises to see your topics here.</p>'}</div>
  <div class="card"><h3>Chapters</h3>${NW.list.map(c=>{const v=voc(c.n),ch=CH(c.n);const w=mastered(v)/v.length,e=ch.exercises.filter(x=>S.ex[c.n+'-'+x.id]!=null).length/ch.exercises.length,l=ch.listen.filter(L=>S.lis[c.n+'-'+L.id]!=null).length/ch.listen.length;
   return `<div class="hbar" style="grid-template-columns:110px minmax(0,1fr) 56px"><span>${c.n} · ${esc(c.title.length>12?c.title.slice(0,11)+'…':c.title)}</span><div style="display:grid;gap:3px"><div class="bar" style="height:6px" title="words"><i style="width:${w*100}%;background:${COL[(c.n-1)%12]}"></i></div><div class="bar" style="height:6px" title="exercises"><i style="width:${e*100}%;background:var(--sea)"></i></div><div class="bar" style="height:6px" title="listening"><i style="width:${l*100}%;background:var(--sun)"></i></div></div><b>${Math.round((w*.5+e*.35+l*.15)*100)}%</b></div>`}).join('')}<p class="mute small">The three bars per chapter show words mastered, exercises done and listening done.</p></div></div>
+ <div class="card" style="margin-top:22px"><h3>Vocabulary mastery: 4 stages</h3><p class="mute small">Seen = shown on a card · Recognised = known when flipping or picking the article · Recalled = typed correctly from memory · Mastered = recalled on two days at least 3 days apart.</p>${(()=>{const n=[0,0,0,0,0];all.forEach(v=>n[stage(v.id)]++);return `<div style="display:flex;height:22px;border-radius:9px;overflow:hidden;background:var(--line)">${[1,2,3,4].map(s=>`<i title="${STG[s]}: ${n[s]}" style="width:${n[s]/all.length*100}%;background:${['','#9db2bb','var(--sun)','var(--sea)','var(--ok)'][s]}"></i>`).join('')}</div><div class="row small" style="margin-top:8px">${[1,2,3,4].map(s=>`<span><b>${n[s]}</b> ${STG[s]}</span>`).join('')}<span class="mute">${n[0]} not started</span></div>`})()}</div>
+ <div class="card" style="margin-top:22px"><h3>Grammar path</h3><p class="mute small">Topics ordered by what builds on what. Green = solid, yellow = needs practice, red = weak. Tap a topic to practise it.</p>${gpathHTML()}</div>
  <div class="card" style="margin-top:22px"><h3>Activity · last 12 weeks</h3><div class="heat">${heat.map(([d,n])=>`<i title="${d}: ${n}" style="background:${n?`color-mix(in srgb,var(--ok) ${Math.min(100,25+n*6)}%,var(--line))`:''}"></i>`).join('')}</div></div>
  <div class="grid2" style="margin-top:22px"><div class="card"><h3>Words you keep forgetting</h3>${weak.length?`<div class="chips">${weak.map(v=>`<span class="chip" style="display:inline-flex;gap:6px;align-items:center">${spk(`${v.n}|v|${v.i}`,v.w)}${esc(v.w)} <span class="mute small">×${S.lapse[v.id]}</span></span>`).join('')}</div><button class="btn sea" id="pw">Practise these</button>`:'<p class="mute small">None yet. Words you miss twice or more show up here.</p>'}</div>
- <div class="card"><h3>Backup: export and import</h3><p class="mute small">Copy your progress as text and keep it safe, for example in a note. To restore, paste it in and import.</p><textarea id="bx" style="min-height:120px;font-size:13px" aria-label="Progress data"></textarea><div class="foot"><button class="btn" id="bexp">Show and copy</button><button class="btn" id="bdl">Download file</button><button class="btn pri" id="bimp">Import</button><button class="btn ghost" id="brst">Reset all</button></div><p class="mute small" id="bmsg"></p></div></div></div></div>`;
+ <div class="card"><h3>Backup: export and import</h3><p class="mute small">Copy your progress as text and keep it safe, for example in a note. To restore, paste it in and import.</p><textarea id="bx" style="min-height:120px;font-size:13px" aria-label="Progress data"></textarea><div class="foot"><button class="btn" id="bexp">Show and copy</button><button class="btn" id="bdl">Download file</button><button class="btn pri" id="bimp">Import</button><button class="btn" id="bprint">Print report</button></div><p class="mute small" id="bmsg"></p><div id="bcmp"></div>
+  <h3 style="margin-top:16px">Automatic snapshots</h3><p class="mute small">The app keeps a copy of your progress from each of the last 5 days you studied.</p><div id="snaps"></div>
+  <h3 style="margin-top:16px">Reset everything</h3><p class="mute small">This deletes all progress in this browser. Make a backup first. Type RESET to confirm.</p><div class="row"><input type="text" id="rsin" placeholder="RESET" aria-label="Type RESET to confirm" style="width:140px"><button class="btn ghost" id="brst" disabled>Reset all</button></div></div></div></div></div>`;
+ $$('[data-gp]').forEach(b=>b.onclick=()=>practiseTag(b.dataset.gp));
+ const sn=snaps();$('#snaps').innerHTML=sn.length?sn.map((x,i)=>`<div class="row small" style="margin:4px 0"><span>${esc(x.d)}</span><button class="btn ghost" data-sn="${i}">Restore</button></div>`).join(''):'<p class="mute small">No snapshots yet. They are made automatically from tomorrow.</p>';
+ $$('[data-sn]').forEach(b=>b.onclick=()=>{if(b.dataset.ok){S=Object.assign({},JSON.parse(sn[+b.dataset.sn].s));save();toast('Snapshot restored');vProg(el)}else{b.dataset.ok=1;b.textContent='Click again to restore'}});
+ $('#bprint').onclick=()=>printReport();
+ $('#rsin').oninput=e=>{$('#brst').disabled=e.target.value.trim()!=='RESET'};
  const pw=$('#pw');if(pw)pw.onclick=()=>{S.deck='weak';S.mode='type';save();fq=[];fcur=null;go('karten')};
- $('#bexp').onclick=()=>{const t=JSON.stringify(S);$('#bx').value=t;navigator.clipboard.writeText(t).then(()=>toast('Copied to clipboard'),()=>toast('Select the text and copy it'))};
- $('#bdl').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download=`netzwerk-b1-progress-${dstr()}.json`;a.click();$('#bmsg').textContent='If nothing downloaded, use “Show and copy” instead.'}catch(e){toast('Download blocked: use copy')}};
- $('#bimp').onclick=()=>{try{const o=JSON.parse($('#bx').value);if(!o||typeof o!=='object'||!o.box)throw 0;S=Object.assign(S,o);save();toast('Progress imported');vProg(el)}catch(e){$('#bmsg').textContent='That text is not a valid backup.'}};
- let rs=0;$('#brst').onclick=()=>{if(++rs<2){$('#bmsg').textContent='Press “Reset all” again to delete all progress in this browser.';return}localStorage.removeItem(KEY);location.reload()}}
+ $('#bexp').onclick=()=>{S.lastExport=Date.now();save();const t=JSON.stringify(S);$('#bx').value=t;navigator.clipboard.writeText(t).then(()=>toast('Copied to clipboard'),()=>toast('Select the text and copy it'))};
+ $('#bdl').onclick=()=>{S.lastExport=Date.now();save();try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download=`netzwerk-b1-progress-${dstr()}.json`;a.click();$('#bmsg').textContent='If nothing downloaded, use “Show and copy” instead.'}catch(e){toast('Download blocked: use copy')}};
+ $('#bimp').onclick=()=>{let o;try{o=JSON.parse($('#bx').value);if(!o||typeof o!=='object'||!o.box)throw 0}catch(e){$('#bmsg').textContent='That text is not a valid backup.';return}
+  const sum=x=>{const ex=Object.keys(x.ex||{}).length,w=Object.keys(x.box||{}).length,mi=(x.mist||[]).filter(m=>m.open).length,days=Object.keys(x.log||{}).sort();return[w,ex,mi,days.length,days[days.length-1]||'–']};const a=sum(S),b=sum(o);
+  $('#bcmp').innerHTML=`<div class="panel" style="margin-top:10px"><b>Compare before importing</b><table class="small"><tr><th></th><th>This browser</th><th>Backup</th></tr>${['Words started','Exercises done','Open mistakes','Active days','Last active'].map((l,i)=>`<tr><td>${l}</td><td>${a[i]}</td><td>${b[i]}</td></tr>`).join('')}</table>
+  <div class="foot"><button class="btn pri" id="bmerge">Merge (keep the best of both)</button><button class="btn" id="brepl">Replace with backup</button><button class="btn ghost" id="bcan">Cancel</button></div><p class="mute small">${b[4]<a[4]?'Note: this backup is older than your current progress. Merging keeps your newer results.':''}</p></div>`;
+  $('#bcan').onclick=()=>$('#bcmp').innerHTML='';$('#brepl').onclick=()=>{S=Object.assign({},S,o);save();toast('Progress replaced');vProg(el)};$('#bmerge').onclick=()=>{mergeState(o);save();toast('Progress merged');vProg(el)}};
+ $('#brst').onclick=()=>{if($('#rsin').value.trim()!=='RESET')return;localStorage.removeItem(KEY);location.reload()}}
+function mergeState(o){const mx=(a,b)=>{for(const k in b){if(a[k]==null||b[k]>a[k])a[k]=b[k]}};mx(S.box,o.box||{});for(const k in (o.due||{}))if((o.box||{})[k]===S.box[k]&&(S.due[k]==null||o.due[k]>S.due[k]))S.due[k]=o.due[k];
+ mx(S.lapse,o.lapse||{});mx(S.ex,o.ex||{});mx(S.lis,o.lis||{});mx(S.st,o.st||{});mx(S.can,o.can||{});mx(S.rd||(S.rd={}),o.rd||{});mx(S.dg||(S.dg={}),o.dg||{});
+ for(const k in (o.rc||{}))S.rc[k]=[...new Set([...(S.rc[k]||[]),...o.rc[k]])].sort();for(const k in (o.star||{}))S.star[k]=S.star[k]||o.star[k];
+ for(const t in (o.tags||{})){if(!S.tags[t]||o.tags[t].n>S.tags[t].n)S.tags[t]=o.tags[t]}
+ for(const d in (o.log||{})){S.log[d]=S.log[d]||{};for(const k in o.log[d])S.log[d][k]=Math.max(S.log[d][k]||0,o.log[d][k])}
+ const keys=new Set(S.mist.map(m=>m.key+m.t));(o.mist||[]).forEach(m=>{if(!keys.has(m.key+m.t))S.mist.push(m)});S.mist.sort((a,b)=>b.t-a.t);S.mist.length=Math.min(S.mist.length,500);
+ const ek=new Set(S.exam.map(e=>e.d+e.p));(o.exam||[]).forEach(e=>{if(!ek.has(e.d+e.p))S.exam.push(e)});for(const k in (o.draft||{}))if(!S.draft[k])S.draft[k]=o.draft[k]}
+const SNK='nwb1-snap';function snaps(){try{return JSON.parse(localStorage.getItem(SNK)||'[]')}catch(e){return[]}}
+function snapshot(){try{const a=snaps(),d=dstr();if(!Object.keys(S.log).length||a.some(x=>x.d===d))return;a.unshift({d,s:JSON.stringify(S)});localStorage.setItem(SNK,JSON.stringify(a.slice(0,5)))}catch(e){}}
+function printReport(){const all=allV();const n=[0,0,0,0,0];all.forEach(v=>n[stage(v.id)]++);const exd=NW.list.flatMap(c=>CH(c.n).exercises.map(e=>S.ex[c.n+'-'+e.id]).filter(x=>x!=null));
+ let p=$('#print');if(!p){p=document.createElement('div');p.id='print';document.body.append(p)}
+ p.innerHTML=`<h1>Netzwerk neu B1: learning report</h1><p>${new Date().toLocaleDateString()} · ${Object.keys(S.log).length} active days · streak ${streak()} days</p>
+ <h2>Vocabulary</h2><p>${n[4]} mastered · ${n[3]} recalled · ${n[2]} recognised · ${n[1]} seen · ${n[0]} not started (of ${all.length})</p>
+ <h2>Exercises</h2><p>${exd.length} done · average ${exd.length?Math.round(exd.reduce((a,b)=>a+b,0)/exd.length):0}%</p>
+ <h2>Chapters</h2><table><tr><th>Kapitel</th><th>Words mastered</th><th>Exercises</th></tr>${NW.list.map(c=>{const v=voc(c.n),ch=CH(c.n);return `<tr><td>${c.n} ${esc(c.title)}</td><td>${mastered(v)}/${v.length}</td><td>${ch.exercises.filter(e=>S.ex[c.n+'-'+e.id]!=null).length}/${ch.exercises.length}</td></tr>`}).join('')}</table>
+ <h2>Skills</h2><table>${Object.keys(S.tags).filter(t=>S.tags[t].n>=2).map(t=>`<tr><td>${esc(TAGN[t]||t)}</td><td>${Math.round(acc(t)*100)}%</td><td>${S.tags[t].n} answers</td></tr>`).join('')}</table>
+ <h2>Mock exams</h2><table>${S.exam.map(e=>`<tr><td>${esc(e.d)}</td><td>Kapitel ${esc(e.chs)}</td><td>${e.p}%</td></tr>`).join('')||'<tr><td>none yet</td></tr>'}</table>
+ <p>Mock exam scores are practice estimates, not official B1 results.</p>`;try{window.print()}catch(e){toast('Printing is not available here')}}
 
 /* ---------- PERSISCH-HILFE ---------- */
 function vFa(el){const G=NW.global;let ri=0;
@@ -749,7 +872,7 @@ function vFa(el){const G=NW.global;let ri=0;
  <div class="tgrid">${NW.list.map(c=>`<div class="tip"><h3>Kapitel ${c.n} · ${esc(c.title)}</h3>${CH(c.n).contrast.map(cmpHTML).join('')}</div>`).join('')}</div></div></div>`}
 
 /* ---------- boot ---------- */
-function boot(){$('#loading').remove();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">Kapitel ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;drawLang();route();
+function boot(){$('#loading').remove();const wp=document.createElement('div');wp.id='wpop';wp.className='wpop hide';wp.setAttribute('role','dialog');document.body.append(wp);snapshot();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">Kapitel ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;drawLang();route();
  window.claude?.hot?.snapshot?.(()=>S)}
 let ld=0;const L0=NW.list;if(!L0.length){$('#ldmsg').textContent='No chapters found.'}
 L0.forEach(m=>{const s=document.createElement('script');s.src=`data/k${m.n}.js`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading chapter ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});

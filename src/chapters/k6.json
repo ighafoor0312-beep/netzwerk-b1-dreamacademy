@@ -2077,5 +2077,356 @@
    "note": "In German the preposition moves in front of the relative pronoun (mit der), and its case follows from the preposition. Persian uses the invariable „که“ and repeats the person with a pronoun after the preposition („با او“).",
    "noteFa": "در آلمانی حرف اضافه قبل از ضمیر موصولی می‌آید، مثل mit der، و حالت دستوری ضمیر از حرف اضافه تعیین می‌شود. در دری «که» ثابت است و بعد از حرف اضافه ضمیر شخصی تکرار می‌شود: «با او»."
   }
- ]
+ ],
+ "reading": [
+  {
+   "id": "R1",
+   "type": "Artikel",
+   "title": "So werden wir in zwanzig Jahren leben",
+   "text": "Forscher gehen davon aus, dass sich unser Alltag in den nächsten zwanzig Jahren stark verändern wird. Die Prognose lautet: Die Städte werden grüner, und der Verkehr wird ruhiger sein. Viele Menschen werden mit Bahn, Fahrrad oder selbstfahrenden Elektrobussen unterwegs sein, denn die Fußgängerzonen wachsen, und Autos werden aus den Stadtvierteln verschwinden.\n\nAuch die Arbeit verändert sich. Das Homeoffice wird für viele selbstverständlich sein: Ein Fünftel aller Beschäftigten wird möglicherweise von zu Hause aus arbeiten. Die Lebensqualität soll dadurch steigen, weil man weniger Zeit im Stau verbringt. Ein Nachteil könnte allerdings sein, dass die Kollegen sich seltener begegnen.\n\nIm Gesundheitsbereich helfen neue Chips und kleine Geräte auf der Haut, die ständig den Puls messen. Der Arzt, dem ein Patient sein Messgerät schickt, erkennt eine Krankheit viel früher. Und die Solarzellen auf den Dächern, von denen heute noch wenige zu sehen sind, werden bald fast jedes Haus mit Strom versorgen.\n\nEin Professor erklärt: „Niemand weiß genau, was passieren wird. Voraussichtlich werden wir aber nicht weniger, sondern anders arbeiten und leben.“ Spannend bleibt es auf jeden Fall.",
+   "gloss": [
+    [
+     "Prognose",
+     "forecast",
+     "پیش‌بینی"
+    ],
+    [
+     "Fußgängerzonen",
+     "pedestrian zones",
+     "مناطق پیاده‌رو"
+    ],
+    [
+     "Stadtvierteln",
+     "city districts",
+     "ناحیه‌های شهر"
+    ],
+    [
+     "Homeoffice",
+     "working from home",
+     "کار در خانه"
+    ],
+    [
+     "Fünftel",
+     "one fifth",
+     "یک پنجم"
+    ],
+    [
+     "möglicherweise",
+     "possibly",
+     "شاید، احتمالاً"
+    ],
+    [
+     "Lebensqualität",
+     "quality of life",
+     "کیفیت زندگی"
+    ],
+    [
+     "begegnen",
+     "to meet",
+     "برخورد کردن، دیدن"
+    ],
+    [
+     "Solarzellen",
+     "solar cells",
+     "سلول‌های آفتابی"
+    ],
+    [
+     "Voraussichtlich",
+     "probably",
+     "احتمالاً"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Forscher glauben, dass die Städte grüner werden.",
+       true
+      ],
+      [
+       "Die Fußgängerzonen werden kleiner.",
+       false
+      ],
+      [
+       "Ein Fünftel der Beschäftigten wird vielleicht im Homeoffice arbeiten.",
+       true
+      ],
+      [
+       "Ein möglicher Nachteil des Homeoffice ist, dass man sich seltener trifft.",
+       true
+      ],
+      [
+       "Der Professor weiß ganz genau, was passieren wird.",
+       false
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Womit werden viele Menschen unterwegs sein?",
+       [
+        "Mit Bahn, Fahrrad oder Elektrobussen",
+        "Nur mit dem Auto",
+        "Nur zu Fuß"
+       ],
+       0
+      ],
+      [
+       "Warum soll die Lebensqualität steigen?",
+       [
+        "Man hat weniger Stau.",
+        "Die Arbeit wird länger.",
+        "Es gibt weniger Strom."
+       ],
+       0
+      ],
+      [
+       "Was sollen die Chips auf der Haut tun?",
+       [
+        "Musik spielen",
+        "Den Puls messen",
+        "Das Wetter vorhersagen"
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Wie viele Jahre betrifft die Prognose im Text?",
+       "20/zwanzig"
+      ],
+      [
+       "Was werden Solarzellen auf den Dächern liefern?",
+       "Strom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "Blog",
+   "title": "Meine Vorsätze für das neue Jahr",
+   "text": "Silvester ist für mich immer ein guter Anlass, über das Leben nachzudenken. Dieses Jahr habe ich mir drei Dinge vorgenommen. Erstens werde ich weniger Zeit am Handy verbringen. Zweitens werde ich jede Woche zweimal laufen gehen, denn ich möchte fitter werden. Drittens werde ich endlich Spanisch lernen.\n\nIch weiß, dass viele Vorsätze nach drei Wochen vergessen sind. Meine Freundin Sara, der ich davon erzählt habe, sagt immer: „Die Ausrede ist schnell gefunden, die Gewohnheit dauert länger.“ Sie hat recht. Deshalb habe ich einen Plan gemacht und hänge ihn an die Wand.\n\nDer Kurs, für den ich mich angemeldet habe, beginnt schon im Januar in der Volkshochschule. Das Laufen mache ich mit meinem Nachbarn, mit dem ich mich jeden Dienstag und Samstag um sieben Uhr treffe. So wird es mir bestimmt gelingen, nicht aufzugeben.\n\nAm Ende des Jahres schreibe ich hier, was ich realisiert habe und was nicht. Habt ihr auch Vorsätze? Schreibt sie mir in die Kommentare! Vielleicht kann ich euch mit meinem Plan helfen, und wir motivieren uns gegenseitig.",
+   "gloss": [
+    [
+     "Silvester",
+     "New Year's Eve",
+     "شب سال نو، شب اول جدی"
+    ],
+    [
+     "Anlass",
+     "occasion",
+     "مناسبت"
+    ],
+    [
+     "nachzudenken",
+     "to think about",
+     "فکر کردن"
+    ],
+    [
+     "vorgenommen",
+     "resolved, decided",
+     "تصمیم گرفته"
+    ],
+    [
+     "Vorsätze",
+     "resolutions",
+     "تصمیم‌ها برای سال نو"
+    ],
+    [
+     "Ausrede",
+     "excuse",
+     "بهانه"
+    ],
+    [
+     "Gewohnheit",
+     "habit",
+     "عادت"
+    ],
+    [
+     "Volkshochschule",
+     "adult education centre",
+     "مرکز آموزش بزرگسالان"
+    ],
+    [
+     "gelingen",
+     "to succeed",
+     "موفق شدن"
+    ],
+    [
+     "realisiert",
+     "realised, achieved",
+     "عملی کرده"
+    ]
+   ],
+   "tasks": [
+    {
+     "kind": "tf",
+     "items": [
+      [
+       "Die Autorin hat sich drei Vorsätze vorgenommen.",
+       true
+      ],
+      [
+       "Sie will mehr Zeit am Handy verbringen.",
+       false
+      ],
+      [
+       "Sie wird jede Woche zweimal laufen gehen.",
+       true
+      ],
+      [
+       "Der Sprachkurs beginnt im Sommer.",
+       false
+      ],
+      [
+       "Sie läuft zusammen mit ihrem Nachbarn.",
+       true
+      ]
+     ]
+    },
+    {
+     "kind": "mc",
+     "items": [
+      [
+       "Was sagt Sara?",
+       [
+        "Vorsätze sind unwichtig.",
+        "Eine Ausrede ist schnell da, eine Gewohnheit braucht Zeit.",
+        "Man soll nie laufen."
+       ],
+       1
+      ],
+      [
+       "Wo findet der Kurs statt?",
+       [
+        "In der Volkshochschule",
+        "Im Hallenbad",
+        "Im Altenheim"
+       ],
+       0
+      ],
+      [
+       "Was möchte die Autorin am Ende des Jahres tun?",
+       [
+        "Einen Preis gewinnen",
+        "Umziehen",
+        "Berichten, was sie geschafft hat"
+       ],
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "find",
+     "items": [
+      [
+       "Welche Sprache will die Autorin lernen?",
+       "Spanisch"
+      ],
+      [
+       "Um wie viel Uhr trifft sie ihren Nachbarn?",
+       "7/sieben/7 Uhr/sieben Uhr"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Gute Vorsätze zu Silvester",
+  "scene": "Du feierst Silvester mit einer Freundin. Ihr sprecht über eure Pläne und Vorsätze für das neue Jahr.",
+  "sceneEn": "You are celebrating New Year's Eve with a friend. You talk about your plans and resolutions for the new year.",
+  "sceneFa": "تو شب سال نو را با یک دوست جشن می‌گیری. دربارهٔ پلان‌ها و تصمیم‌هایتان برای سال نو صحبت می‌کنید.",
+  "turns": [
+   {
+    "p": "Hallo! Frohes neues Jahr bald! Hast du dir etwas für das neue Jahr vorgenommen?",
+    "voice": "T",
+    "task": "Say that you will do more sport next year (use werden).",
+    "taskFa": "بگو سال آینده بیشتر ورزش خواهی کرد (با werden).",
+    "model": "Ja, ich werde im neuen Jahr mehr Sport machen.",
+    "need": [
+     [
+      "werden",
+      "werde"
+     ],
+     [
+      "sport / exercise",
+      "sport|laufen|joggen|fitness|schwimmen|bewegung|training"
+     ]
+    ]
+   },
+   {
+    "p": "Das ist ein guter Vorsatz. Aber schaffst du das wirklich? Viele geben nach ein paar Wochen auf.",
+    "voice": "C",
+    "task": "Say that you will run with a friend twice a week.",
+    "taskFa": "بگو با یک دوست هفته‌ای دوبار می‌دوی.",
+    "model": "Ja, ich werde zweimal pro Woche mit einer Freundin laufen gehen.",
+    "need": [
+     [
+      "twice / a week",
+      "zweimal|2 ?mal|zwei ?mal|woche|wöchentlich"
+     ],
+     [
+      "with a friend",
+      "mit|freund|zusammen"
+     ]
+    ]
+   },
+   {
+    "p": "Das klingt gut. Und was meinst du: Wie wird die Welt in zwanzig Jahren aussehen?",
+    "voice": "T",
+    "task": "Give a prediction: the cities will be greener.",
+    "taskFa": "یک پیش‌بینی بده: شهرها سبزتر خواهند بود.",
+    "model": "Ich glaube, die Städte werden viel grüner sein.",
+    "need": [
+     [
+      "cities / world",
+      "städte|stadt|welt|menschen|leben"
+     ],
+     [
+      "future werden",
+      "werden|wird|wirst"
+     ]
+    ]
+   },
+   {
+    "p": "Wirklich? Ich denke, wir werden dann auch mehr von zu Hause aus arbeiten. Arbeitest du gern im Homeoffice?",
+    "voice": "C",
+    "task": "Say it depends: you like it, but you also miss your colleagues.",
+    "taskFa": "بگو بستگی دارد: خوشت می‌آید، اما همکارانت را هم یاد می‌کنی.",
+    "model": "Ich arbeite gern zu Hause, aber ich vermisse meine Kollegen.",
+    "need": [
+     [
+      "like it",
+      "gern|gut|mag|schön|toll|praktisch"
+     ],
+     [
+      "but / colleagues",
+      "aber|allerdings|kollege|kolleg|vermisse|fehlen"
+     ]
+    ]
+   },
+   {
+    "p": "Das verstehe ich. So, gleich ist es zwölf! Auf ein tolles Jahr!",
+    "voice": "T",
+    "task": "Make a toast: wish her a happy new year.",
+    "taskFa": "نوشیدنی بنوش و برایش سال نو مبارک بگو.",
+    "model": "Prost! Ich wünsche dir ein glückliches neues Jahr!",
+    "need": [
+     [
+      "wish / toast",
+      "prost|wünsch|glück|frohes|gutes|alles gute|zum wohl"
+     ]
+    ]
+   }
+  ]
+ }
 }

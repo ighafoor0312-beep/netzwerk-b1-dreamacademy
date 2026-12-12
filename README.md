@@ -6,17 +6,19 @@ Use it together with your own copy of the books.
 **Open the app:** `index.html` (works offline from disk, or via GitHub Pages).
 
 ## What's inside
-- **Wörter** – every Lernwortschatz entry with English + Persian (فارسی) translation, example sentence and neural German audio
+- **Wörter** – every Lernwortschatz entry with English + Dari (دری) translation, example sentence and neural German audio
 - **Karten** – spaced-repetition flashcards (Leitner boxes), article drill, typing mode
 - **Grammatik** – each chapter's grammar explained in English and Persian, with Redemittel
 - **Übungen** – 170 checked exercises, each labelled with the matching Übungsbuch exercise
 - **Hören** – original listening tracks and dictation
-- **Schreiben & Sprechen** – writing tasks with live checklist, speaking tasks with timers and model answers
+- **Lesen** – 2 original texts per chapter, tap any word for its English/Dari meaning, true/false, multiple choice and find-the-detail tasks
+- **Schreiben & Sprechen** – writing tasks with live checklist and 6-criteria rubric, speaking tasks with timers and model answers
+- **Dialog** – guided role-play per chapter: listen, reply in German, get checked on the key elements
 - **Satzlabor** – sentence building with a word-order (field) diagram
 - **Aussprache** – minimal pairs, sound guide for Persian speakers, shadowing
 - **Prüfung** – timed B1 mock exam (Lesen, Hören, Schreiben, Sprechen)
 - **Fehlerbuch** – automatic mistake notebook with rules and retry training
-- **Fortschritt** – retention, skills, activity, backup export/import
+- **Fortschritt** – 4-stage vocabulary mastery, grammar path (prerequisites), skills, activity, backup with merge/replace import, daily snapshots, printable report
 
 Progress is stored in your browser (localStorage). Use *Fortschritt → Export* to back it up.
 
