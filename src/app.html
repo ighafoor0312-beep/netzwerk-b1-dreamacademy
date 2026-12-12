@@ -875,7 +875,7 @@ function vFa(el){const G=NW.global;let ri=0;
 function boot(){$('#loading').remove();const wp=document.createElement('div');wp.id='wpop';wp.className='wpop hide';wp.setAttribute('role','dialog');document.body.append(wp);snapshot();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">Kapitel ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;drawLang();route();
  window.claude?.hot?.snapshot?.(()=>S)}
 let ld=0;const L0=NW.list;if(!L0.length){$('#ldmsg').textContent='No chapters found.'}
-L0.forEach(m=>{const s=document.createElement('script');s.src=`data/k${m.n}.js`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading chapter ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});
+L0.forEach(m=>{const s=document.createElement('script');s.src=`data/k${m.n}.js?v=${NW.ver||''}`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading chapter ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});
 try{speechSynthesis.getVoices()}catch(e){}
 /* keep Latin (German/English) runs inside Dari text in their own left-to-right box */
 const LAT=/[A-Za-zÀ-ÖØ-öø-ÿß0-9](?:[A-Za-zÀ-ÖØ-öø-ÿß0-9.\-–/+'’…*|→=]|\s(?=[A-Za-zÀ-ÖØ-öø-ÿß0-9→=]))*/g;

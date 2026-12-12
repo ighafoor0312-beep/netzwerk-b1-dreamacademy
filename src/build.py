@@ -22,5 +22,9 @@ for p in sorted(glob.glob(f"{SRC}/chapters/k*.json"), key=lambda p: int(re.finda
 g = json.load(open(f"{SRC}/global.json", encoding="utf-8"))
 g["audio"] = {k: idx.get(f"g-{k}") for k in ("pairs", "lab", "fa")}
 open(f"{DATA}/global.js", "w", encoding="utf-8").write(f"NW.global={dump(g)};\nNW.list={dump(manifest)};\n")
-shutil.copy(f"{SRC}/app.html", f"{ROOT}/index.html")
+import hashlib
+ver = hashlib.sha1(b"".join(open(f, "rb").read() for f in sorted(glob.glob(f"{DATA}/*.js")) + [f"{SRC}/app.html"])).hexdigest()[:10]
+open(f"{DATA}/global.js", "a", encoding="utf-8").write(f"NW.ver={json.dumps(ver)};\n")
+html = open(f"{SRC}/app.html", encoding="utf-8").read().replace('src="data/global.js"', f'src="data/global.js?v={ver}"')
+open(f"{ROOT}/index.html", "w", encoding="utf-8").write(html)
 print("chapters:", [m["n"] for m in manifest], "audio ok:", [m["n"] for m in manifest if m["audio"]])
