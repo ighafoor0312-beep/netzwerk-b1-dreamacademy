@@ -27,5 +27,8 @@ import hashlib
 ver = hashlib.sha1(b"".join(open(f, "rb").read() for f in sorted(glob.glob(f"{DATA}/*.js")) + [f"{SRC}/app.html"])).hexdigest()[:10]
 open(f"{DATA}/global.js", "a", encoding="utf-8").write(f"NW.ver={json.dumps(ver)};\n")
 html = open(f"{SRC}/app.html", encoding="utf-8").read().replace('src="data/global.js"', f'src="data/global.js?v={ver}"')
+if cfg.get("cfBeacon"):
+    tok = json.dumps({"token": cfg["cfBeacon"], "spa": True})
+    html = html.replace("</body>", f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{tok}'></script>\n</body>", 1)
 open(f"{ROOT}/index.html", "w", encoding="utf-8").write(html)
 print("chapters:", [m["n"] for m in manifest], "audio ok:", [m["n"] for m in manifest if m["audio"]])
