@@ -73,7 +73,7 @@ export default {
     const h = cors(origin, env);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: h });
     const url = new URL(request.url);
-    if (request.method === "GET" && url.pathname === "/") return json({ ok: true, service: "KI-Tutor proxy", configured: !!env.GEMINI_API_KEY }, 200, h);
+    if (request.method === "GET" && url.pathname === "/") return json({ ok: true, service: "KI-Tutor proxy", version: 3, configured: !!env.GEMINI_API_KEY }, 200, h);
     if (request.method !== "POST" || url.pathname !== "/chat") return json({ error: "not_found" }, 404, h);
     if (h["Access-Control-Allow-Origin"] !== origin) return json({ error: "origin_not_allowed" }, 403, h);
     if (!env.GEMINI_API_KEY) return json({ error: "not_configured", message: "The tutor is not set up yet (missing GEMINI_API_KEY)." }, 500, h);
@@ -97,16 +97,23 @@ export default {
     if (used > limit) return json({ error: "daily_limit", message: `Daily limit of ${limit} questions reached. Try again tomorrow.`, limit }, 429, h);
 
     const model = env.GEMINI_MODEL || "gemini-flash-latest";
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+    const call = (thinking) => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: SYSTEM({ mode, lang, chapter }) }] },
         contents,
-        generationConfig: { maxOutputTokens: mode === "write" ? 8192 : 4096, temperature: mode === "chat" ? 0.8 : 0.4 },
+        generationConfig: {
+          maxOutputTokens: mode === "write" ? 8192 : 4096,
+          temperature: mode === "chat" ? 0.8 : 0.4,
+          // keep "thinking" short so answers arrive in seconds; dropped automatically if the model rejects it
+          ...(thinking ? { thinkingConfig: { thinkingBudget: mode === "write" ? 1024 : 128 } } : {}),
+        },
       }),
     });
-    const data = await r.json().catch(() => ({}));
+    let r = await call(true);
+    let data = await r.json().catch(() => ({}));
+    if (r.status === 400 && /thinking/i.test(JSON.stringify(data))) { r = await call(false); data = await r.json().catch(() => ({})); }
     if (!r.ok) {
       const code = r.status === 429 ? "gemini_quota" : "gemini_error";
       const message = r.status === 429 ? "The free Gemini quota is used up for now. Please try again later." : (data.error && data.error.message) || "Gemini returned an error.";
