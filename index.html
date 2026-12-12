@@ -37,6 +37,7 @@ nav .r3{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 0 
 nav .r3:empty{display:none}
 nav .r3 a{flex:none;color:#e6f4f8;text-decoration:none;padding:7px 14px;border-radius:99px;font-weight:600;font-size:14px;background:#0b4c60;min-height:36px;display:inline-flex;align-items:center}
 nav .r3 a.on{background:var(--sun);color:#10232b}
+nav .r4{padding-top:0;margin-top:-4px}nav .r4 a{background:none;border:2px solid #3d8aa1;min-height:34px;padding:5px 12px;font-size:13px}nav .r4 a.on{background:#fff;color:#0e5f78;border-color:#fff}
 nav .brand{font:800 18px Outfit,sans-serif;white-space:nowrap}
 nav select{background:#0b4c60;color:#fff;border:0;border-radius:10px;min-height:38px;padding:4px 10px;font-size:15px;max-width:min(52vw,360px)}
 nav .r2 a{flex:none;color:#d8eef5;text-decoration:none;padding:10px 14px;font-weight:700;font-size:15px;border-bottom:3px solid transparent}
@@ -258,6 +259,9 @@ main:focus{outline:none}
 .skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}@media(max-width:700px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sk{background:var(--sand);border-radius:16px;padding:12px 14px;display:grid;gap:6px}.sk b{font:800 26px/1 Outfit,sans-serif;color:var(--hi)}.sk .tr{font-size:13px;font-weight:700}.sk .up{color:var(--ok)}.sk .dn{color:var(--bad)}
 .path{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 0 12px}
+.path .plab{flex:none;align-self:center;font-size:12px;font-weight:700;color:#ffffffb0;margin-inline-end:2px}
+.path .ps{flex:none;display:inline-flex;align-items:center;gap:5px;color:#ffffffc0;font-size:12px;font-weight:600;padding:4px 8px;border-radius:99px;border:1px solid #ffffff40}
+.path .ps .d{width:18px;height:18px;border-radius:50%;display:inline-grid;place-items:center;font-size:11px;background:#ffffff33}.path .ps.ok{color:#fff}.path .ps.ok .d{background:var(--ok)}.path .ps.cur{border-color:#fff;color:#fff}
 .path a{flex:none;display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#fff;background:#ffffff22;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;min-height:36px}
 .path a .d{width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-size:12px;background:#ffffff44}.path a.ok .d{background:var(--ok)}.path a.nx{background:var(--sun);color:#10232b}.path a.cur{outline:2px solid #fff}
 .ovl{position:fixed;inset:0;background:#0009;z-index:80;display:grid;place-items:center;padding:16px}
@@ -306,6 +310,7 @@ label.row,label.chip{min-height:40px;cursor:pointer}
   <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">دری</button><button data-l="both">EN+دری</button></div></div>
  <div class="r2" id="groups"></div>
  <div class="r3" id="subnav"></div>
+ <div class="r3 r4" id="subsub" aria-label="Sprechen"></div>
 </div></nav>
 <div id="loading"><h2>Gute Reise!</h2><p class="mute" id="ldmsg">Loading the book…</p><div class="bar" style="max-width:320px;margin:auto"><i id="ldbar" style="width:0"></i></div></div>
 <div id="chead" class="chead hide"><div class="wrap"><b id="chT"></b><span id="chS"></span></div><div class="wrap"><div class="path" id="cpath" aria-label="Recommended steps for this chapter"></div></div></div>
@@ -319,7 +324,7 @@ label.row,label.chip{min-height:40px;cursor:pointer}
 <footer><div class="wrap" style="padding-block:22px">Study companion for <i>Netzwerk neu B1</i> (Kursbuch and Übungsbuch, Klett). Use it with your books. The vocabulary lists follow the Lernwortschatz pages. All exercises, texts, dialogues and exam tasks were written for this app and are not official exam material. Audio is neural text-to-speech. The books' own recordings are at <a href="https://www.klett-sprachen.de/netzwerkneu/medienB1">klett-sprachen.de/netzwerkneu/medienB1</a>.</div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="data/global.js?v=8bb88df90d"></script>
+<script src="data/global.js?v=6230081718"></script>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -374,8 +379,8 @@ function recall(id){setSt(id,3);const d=dstr(),a=S.rc[id]||(S.rc[id]=[]);if(a[a.
 const mastered=l=>l.filter(v=>stage(v.id)>=4).length;
 
 /* ---------- router ---------- */
-const ROUTES=['start','woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog','tutor','satzlabor','aussprache','pruefung','fehlerbuch','fortschritt','persisch'];
-const CHVIEWS=['woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','dialog'];
+const ROUTES=['start','woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','sprechen','dialog','tutor','satzlabor','aussprache','pruefung','fehlerbuch','fortschritt','persisch'];
+const CHVIEWS=['woerter','karten','grammatik','uebungen','hoeren','lesen','schreiben','sprechen','dialog'];
 let R='start';
 function route(){let r=location.hash.slice(1);if(!ROUTES.includes(r))r='start';R=r;
  drawNav(r);if(r!=='start')S.last={r,ch:S.ch,t:Date.now()};
@@ -383,19 +388,22 @@ function route(){let r=location.hash.slice(1);if(!ROUTES.includes(r))r='start';R
  document.documentElement.style.setProperty('--ch',COL[(S.ch-1)%12]);
  if(c){$('#chT').textContent=`Kapitel ${c.n} · ${c.title}`;$('#chS').innerHTML=`Kursbuch S. ${c.kb[0]}–${c.kb[1]} · Übungsbuch S. ${c.ub[0]}–${c.ub[1]} · ${esc(c.titleEn)} · <span class="fa">${esc(c.titleFa)}</span>`}
  $('#cpath').innerHTML=c?pathHTML(c.n,r):'';
- const V={start:vStart,woerter:vWords,karten:vCards,grammatik:vGram,uebungen:vEx,hoeren:vListen,lesen:vRead,dialog:vDialog,schreiben:vWrite,tutor:vTutor,satzlabor:vLab,aussprache:vPron,pruefung:vExam,fehlerbuch:vMist,fortschritt:vProg,persisch:vFa}[r];
+ const V={start:vStart,woerter:vWords,karten:vCards,grammatik:vGram,uebungen:vEx,hoeren:vListen,lesen:vRead,dialog:vDialog,schreiben:e=>vWrite(e,'w'),sprechen:e=>vWrite(e,'s'),tutor:vTutor,satzlabor:vLab,aussprache:vPron,pruefung:vExam,fehlerbuch:vMist,fortschritt:vProg,persisch:vFa}[r];
  $('#app').innerHTML='';V($('#app'));window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 function setCh(n){S.ch=+n;save();$('#chsel').value=S.ch;fq=[];fcur=null;exCur=null}
 $('#chsel').onchange=e=>{setCh(e.target.value);if(!$('#book').classList.contains('hide')){S.bkPage=S.bkPage||{};S.bkPage[BK.cur]=bkJumps()[0][1];save();bkRender()}route()};
 const drawLang=()=>$$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===S.lang));
 $$('.lang button').forEach(b=>b.onclick=()=>{S.lang=b.dataset.l;save();drawLang();route()});
-const GR=[['start','Start',['start'],'M12 3 2 12h3v8h5v-6h4v6h5v-8h3z'],['learn','Lernen',['woerter','karten','grammatik','lesen'],'M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zm16 0h-5a3 3 0 0 0-1 .2V20a2 2 0 0 1 2-2h4z'],['practice','Üben',['uebungen','hoeren','schreiben','dialog'],'M3 17.2V21h3.8l11-11-3.8-3.8zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.8 3.8z'],['tools','Werkzeuge',['tutor','satzlabor','aussprache','persisch'],'M12 2 9.5 8.5 3 9.3l5 4.4L6.6 20 12 16.8 17.4 20 16 13.7l5-4.4-6.5-.8z'],['review','Prüfen',['pruefung','fehlerbuch','fortschritt'],'M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z']];
-const RN={start:'Start',woerter:'Wörter',karten:'Karten',grammatik:'Grammatik',lesen:'Lesen',uebungen:'Übungen',hoeren:'Hören',schreiben:'Schreiben & Sprechen',dialog:'Dialog',tutor:'KI-Tutor',satzlabor:'Satzlabor',aussprache:'Aussprache',persisch:'Dari-Hilfe',pruefung:'Prüfung',fehlerbuch:'Fehlerbuch',fortschritt:'Fortschritt'};
-const grpOf=r=>GR.find(g=>g[2].includes(r))||GR[0];
-function drawNav(r){const g=grpOf(r);S.gl=S.gl||{};S.gl[g[0]]=r;const href=x=>'#'+((S.gl||{})[x[0]]||x[2][0]);
+const GR=[['start','Start',['start'],'M12 3 2 12h3v8h5v-6h4v6h5v-8h3z'],['learn','Lernen',['woerter','karten','grammatik','lesen'],'M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zm16 0h-5a3 3 0 0 0-1 .2V20a2 2 0 0 1 2-2h4z'],['practice','Üben',['uebungen','hoeren','schreiben','sprechen'],'M3 17.2V21h3.8l11-11-3.8-3.8zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.8 3.8z'],['tools','Werkzeuge',['tutor','satzlabor','persisch'],'M12 2 9.5 8.5 3 9.3l5 4.4L6.6 20 12 16.8 17.4 20 16 13.7l5-4.4-6.5-.8z'],['review','Prüfen',['pruefung','fehlerbuch','fortschritt'],'M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z']];
+const SUB={sprechen:['sprechen','dialog','aussprache']};const SUBN={sprechen:'Sprechaufgaben',dialog:'Dialogtraining',aussprache:'Aussprache'};
+const RN={start:'Start',woerter:'Wortschatz',karten:'Karteikarten',grammatik:'Grammatik',lesen:'Lesen',uebungen:'Übungen',hoeren:'Hören',schreiben:'Schreiben',sprechen:'Sprechen',dialog:'Dialogtraining',tutor:'KI-Tutor',satzlabor:'Satzlabor',aussprache:'Aussprache',persisch:'Dari-Hilfe',pruefung:'Prüfung',fehlerbuch:'Fehlerbuch',fortschritt:'Fortschritt'};
+const parentOf=r=>Object.keys(SUB).find(k=>SUB[k].includes(r))||r;
+const grpOf=r=>GR.find(g=>g[2].includes(parentOf(r)))||GR[0];
+function drawNav(r){const g=grpOf(r),pr=parentOf(r);S.gl=S.gl||{};S.gl[g[0]]=r;if(pr!==r||SUB[r])S.gl['sub-'+pr]=r;const href=x=>'#'+((S.gl||{})[x[0]]||x[2][0]);const subHref=x=>'#'+(SUB[x]?((S.gl||{})['sub-'+x]||x):x);
  $('#groups').innerHTML=GR.map(x=>`<a href="${href(x)}" class="${x===g?'on':''}" ${x===g?'aria-current="true"':''}>${x[1]}</a>`).join('');
- $('#subnav').innerHTML=g[2].length>1?g[2].map(x=>`<a href="#${x}" class="${x===r?'on':''}" ${x===r?'aria-current="page"':''}>${RN[x]}</a>`).join(''):'';
+ $('#subnav').innerHTML=g[2].length>1?g[2].map(x=>`<a href="${subHref(x)}" class="${x===pr?'on':''}" ${x===pr?'aria-current="page"':''}>${RN[x]}</a>`).join(''):'';
+ $('#subsub').innerHTML=SUB[pr]?SUB[pr].map(x=>`<a href="#${x}" class="${x===r?'on':''}" ${x===r?'aria-current="page"':''}>${SUBN[x]}</a>`).join(''):'';
  $('#bnav').innerHTML=GR.map(x=>`<a href="${href(x)}" class="${x===g?'on':''}" ${x===g?'aria-current="true"':''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${x[3]}"/></svg>${x[1]}</a>`).join('')}
 const go=(r,n)=>{if(n)setCh(n);if(location.hash==='#'+r)route();else location.hash=r};
 
@@ -406,14 +414,14 @@ const go=(r,n)=>{if(n)setCh(n);if(location.hash==='#'+r)route();else location.ha
 const MASTER={woerter:'60% of the words recalled from memory (typed correctly)',grammatik:'every grammar exercise of this chapter scored 70% or more',uebungen:'80% of the exercises scored 70% or more',hoeren:'every listening task scored 60% or more',lesen:'every reading text scored 60% or more',schreiben:'writing rubric 60% or more',dialog:'60% or more of the key points in the dialogue'};
 function steps(n){const c=CH(n),V=voc(n);const fr=(a,b)=>b?Math.min(1,a/b):0;const sc=k=>S.ex[n+'-'+k]||0;
  const gx=c.exercises.filter(e=>e.sec==='Grammatik'||e.sec==='Wortbildung');
- return[['woerter','Wörter lernen',fr(V.filter(v=>stage(v.id)>=3).length,V.length*.6)],
+ return[['woerter','Wortschatz',fr(V.filter(v=>stage(v.id)>=3).length,V.length*.6)],
   ['grammatik','Grammatik',gx.length?fr(gx.filter(e=>sc(e.id)>=70).length,gx.length):(S.gv&&S.gv[n]?1:0)],
   ['uebungen','Übungen',fr(c.exercises.filter(e=>sc(e.id)>=70).length,c.exercises.length*.8)],
   ['hoeren','Hören',fr(c.listen.filter(L=>(S.lis[n+'-'+L.id]||0)>=60).length,c.listen.length)],
   ['lesen','Lesen',fr((c.reading||[]).filter(x=>(S.rd[n+'-'+x.id]||0)>=60).length,(c.reading||[]).length)],
   ['schreiben','Schreiben',S.wr&&S.wr[n]!=null?Math.min(1,S.wr[n]/.6):0],['dialog','Dialog',S.dg&&S.dg[n]!=null?Math.min(1,S.dg[n]/60):0]]}
 const nextStep=n=>steps(n).find(x=>x[2]<1);
-function pathHTML(n,r){const st=steps(n),nx=nextStep(n);return st.map((x,i)=>`<a href="#${x[0]}" title="Done when: ${MASTER[x[0]]}" class="${x[2]>=1?'ok':''} ${nx&&nx[0]===x[0]?'nx':''} ${x[0]===r?'cur':''}"><span class="d">${x[2]>=1?'✓':i+1}</span>${x[1]}${x[2]>0&&x[2]<1?` · ${Math.round(x[2]*100)}%`:''}</a>`).join('')}
+function pathHTML(n,r){const st=steps(n),nx=nextStep(n);return `<span class="plab">Kapitel-Fortschritt</span>`+st.map((x,i)=>`<span class="ps ${x[2]>=1?'ok':''} ${x[0]===r?'cur':''}" title="${esc(x[1])}: done when ${MASTER[x[0]]}"><span class="d">${x[2]>=1?'✓':i+1}</span>${x[1]}${x[2]>0&&x[2]<1?` ${Math.round(x[2]*100)}%`:''}</span>`).join('')+(nx&&nx[0]!==r?`<a class="nx" href="#${nx[0]}">Weiter: ${esc(nx[1])} ›</a>`:'')}
 const chPct=n=>{const st=steps(n);return Math.round(st.reduce((a,x)=>a+x[2],0)/st.length*100)};
 /* ---------- CEFR skills with trend ---------- */
 function skillStats(){const hist=ts=>ts.flatMap(t=>(S.tags[t]&&S.tags[t].h)||[]);const st=(h)=>{if(!h.length)return[null,null];const a=h.slice(-10),avg=a.reduce((x,y)=>x+y,0)/a.length;const prev=h.slice(-20,-10);const tr=prev.length>=4?avg-prev.reduce((x,y)=>x+y,0)/prev.length:null;return[avg,tr]};
@@ -790,17 +798,17 @@ const RG=['Every main clause has the verb in position 2','After weil, dass, wenn
 
 /* ---------- SCHREIBEN & SPRECHEN ---------- */
 let tmr=null;
-function vWrite(el){const c=CH(S.ch),w=c.writing;
- el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Schreiben</h2><p class="mute">The checklist updates as you type. Your draft is saved in this browser.</p></div></div>
+function vWrite(el,part='w'){const c=CH(S.ch),w=c.writing;const hw=part==='s'?'hide':'',hs=part==='w'?'hide':'';
+ el.innerHTML=`<div class="band"><div class="wrap"><div class="${hw}"><div class="sechead"><div><h2>Schreiben</h2><p class="mute">The checklist updates as you type. Your draft is saved in this browser.</p></div></div>
  <div class="card"><p style="font-size:18px"><b>${esc(w.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(w.en,w.fa)}</p>
  <div class="grid2"><div><textarea id="wtxt" aria-label="Your text" placeholder="…">${esc(S.draft[c.n]||'')}</textarea><div class="foot"><button class="btn" id="wcopy">Copy text</button><button class="btn ghost" id="wmod">Show model text</button><button class="btn sea" id="wai">AI feedback</button><span class="mute" id="wcnt"></span></div><div class="trans hide" id="wmodel"><p>${esc(w.model)}</p>${spk(`${c.n}|s|${c.speaking.length}`,w.model)}</div></div>
  <div class="panel"><h3>Checklist</h3><ul class="checks" id="wchk"></ul></div></div>
  <h3 style="margin-top:20px">Rubric: how good is my text?</h3><p class="mute small">Four criteria are measured automatically. Grammar and coherence you check yourself after re-reading your text. This is a learning estimate, not an official exam mark.</p>
  <div class="grid2"><div class="scroll"><table class="rub" id="wrub"></table></div><div class="panel"><b>Grammar self-check</b>${RG.map((g,i)=>`<label class="row small" style="margin:6px 0"><input type="checkbox" data-rg="${i}"> ${g}</label>`).join('')}<b>Coherence self-check</b>${RC.map((g,i)=>`<label class="row small" style="margin:6px 0"><input type="checkbox" data-rcx="${i}"> ${g}</label>`).join('')}</div></div></div>
- <div class="sechead" style="margin-top:30px"><div><h2>Sprechen</h2><p class="mute">Take 1 minute to prepare, then speak for 1–2 minutes, ideally recording yourself on your phone. Then compare with the model answer.</p></div></div>
+ </div><div class="${hs}"><div class="sechead"><div><h2>Sprechaufgaben</h2><p class="mute">Take 1 minute to prepare, then speak for 1–2 minutes, ideally recording yourself on your phone. Then compare with the model answer. More speaking practice: <a href="#dialog">Dialogtraining</a> · <a href="#aussprache">Aussprache</a>.</p></div></div>
  <div class="lgrid">${c.speaking.map((s,i)=>`<div class="card"><p style="font-size:18px"><b>${esc(s.task)}</b></p><p class="mute" style="display:flex;flex-direction:column">${tr(s.en,s.fa)}</p><b>Redemittel</b><ul>${s.redemittel.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
   <div class="row"><span class="timer" data-tm="${i}">1:00</span><button class="btn pri" data-ts="${i}">Prepare 1:00</button><button class="btn" data-tsp="${i}">Speak 2:00</button></div>
-  <details style="margin-top:12px"><summary>Model answer</summary><div class="trans"><p>${esc(s.model)}</p>${spk(`${c.n}|s|${i}`,s.model)}</div></details></div>`).join('')}</div></div></div>`;
+  <details style="margin-top:12px"><summary>Model answer</summary><div class="trans"><p>${esc(s.model)}</p>${spk(`${c.n}|s|${i}`,s.model)}</div></details></div>`).join('')}</div></div></div></div>`;
  const t=$('#wtxt');const an=()=>{const x=t.value;S.draft[c.n]=x;save();const wc=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]).length;$('#wcnt').textContent=`${wc} words (aim: ${w.min}–${w.max})`;
   $('#wchk').innerHTML=[[wc>=w.min,`${w.min}–${w.max} words`]].concat(w.checks.map(k=>{let r=false;try{r=new RegExp(k[1],'i').test(x)}catch(e){}return[r,k[0]]})).map(k=>`<li class="${k[0]?'done':''}">${esc(k[1])}</li>`).join('')};
  const rb=S.rub[c.n]||(S.rub[c.n]={g:[],c:[]});$$('[data-rg]').forEach(x=>{x.checked=!!rb.g[+x.dataset.rg];x.onchange=()=>{rb.g[+x.dataset.rg]=x.checked;save();rub()}});$$('[data-rcx]').forEach(x=>{x.checked=!!rb.c[+x.dataset.rcx];x.onchange=()=>{rb.c[+x.dataset.rcx]=x.checked;save();rub()}});

@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-const ROUTES = ["start","woerter","karten","grammatik","uebungen","hoeren","lesen","schreiben","dialog","tutor","satzlabor","aussprache","pruefung","fehlerbuch","fortschritt","persisch"];
+const ROUTES = ["start","woerter","karten","grammatik","uebungen","hoeren","lesen","schreiben","sprechen","dialog","tutor","satzlabor","aussprache","pruefung","fehlerbuch","fortschritt","persisch"];
 
 // Open the app with optional saved progress; onboarding skipped unless asked for.
 async function open(page, { state = {}, onboarding = false, hash = "start" } = {}) {
@@ -33,7 +33,7 @@ test("grouped navigation shows the right sections", async ({ page, isMobile }) =
   const groups = isMobile ? page.locator("#bnav a") : page.locator("#groups a");
   await expect(groups).toHaveCount(5);
   await groups.filter({ hasText: "Üben" }).click();
-  await expect(page.locator("#subnav a")).toHaveText(["Übungen", "Hören", "Schreiben & Sprechen", "Dialog"]);
+  await expect(page.locator("#subnav a")).toHaveText(["Übungen", "Hören", "Schreiben", "Sprechen"]);
   await expect(page.locator("#subnav a.on")).toHaveAttribute("aria-current", "page");
 });
 
@@ -63,8 +63,8 @@ test("progress counts mastery, not attempts", async ({ page }) => {
   const ex = await page.evaluate(() => Object.fromEntries(NW.ch[1].exercises.map(e => ["1-" + e.id, 30])));
   await page.evaluate(ex => { const s = JSON.parse(localStorage.getItem("nwb1-v1")); s.ex = ex; s.gv = { 1: 1 }; s.ch = 1; localStorage.setItem("nwb1-v1", JSON.stringify(s)); }, ex);
   await page.reload(); await go(page, "uebungen");
-  await expect(page.locator("#cpath a").filter({ hasText: "Übungen" })).not.toHaveClass(/\bok\b/);
-  await expect(page.locator("#cpath a").filter({ hasText: "Grammatik" })).not.toHaveClass(/\bok\b/);
+  await expect(page.locator("#cpath .ps").filter({ hasText: "Übungen" })).not.toHaveClass(/\bok\b/);
+  await expect(page.locator("#cpath .ps").filter({ hasText: "Grammatik" })).not.toHaveClass(/\bok\b/);
 });
 
 test("finishing chapter 12 offers a book review, not 'go to chapter 12'", async ({ page }) => {
@@ -148,4 +148,32 @@ test("book viewer opens the learner's own PDF locally and jumps to chapter pages
   await expect(page.locator("#bkpg")).toHaveValue(String(p0 + 1));
   await page.click("[data-bk='kb']");
   await expect(page.locator("#bkfile")).toBeVisible(); // Kursbuch not chosen yet: asks for its own file
+});
+
+test("Sprechen has a third level and each item appears once", async ({ page, isMobile }) => {
+  await open(page, { hash: "sprechen" });
+  await expect(page.locator("#subsub a")).toHaveText(["Sprechaufgaben", "Dialogtraining", "Aussprache"]);
+  await page.click("#subsub a:has-text('Dialogtraining')");
+  await expect(page.locator("#subnav a.on")).toHaveText("Sprechen");
+  await expect(page.locator("#subsub a.on")).toHaveText("Dialogtraining");
+  const groups = isMobile ? "#bnav a" : "#groups a";
+  await page.locator(groups).filter({ hasText: "Werkzeuge" }).click();
+  await expect(page.locator("#subnav a")).toHaveText(["KI-Tutor", "Satzlabor", "Dari-Hilfe"]);
+  // the chapter path is a tracker: no repeated menu links, only one "Weiter" link
+  await page.locator(groups).filter({ hasText: "Lernen" }).click();
+  expect(await page.locator("#cpath a").count()).toBeLessThanOrEqual(1);
+});
+
+test("switching main groups returns to the page you were on", async ({ page, isMobile }) => {
+  await open(page);
+  const groups = isMobile ? "#bnav a" : "#groups a";
+  await page.locator(groups).filter({ hasText: "Lernen" }).click();
+  await page.click("#subnav a:has-text('Grammatik')");
+  await page.locator(groups).filter({ hasText: "Üben" }).click();
+  await page.click("#subnav a:has-text('Sprechen')");
+  await page.click("#subsub a:has-text('Aussprache')");
+  await page.locator(groups).filter({ hasText: "Lernen" }).click();
+  await expect(page).toHaveURL(/#grammatik$/);
+  await page.locator(groups).filter({ hasText: "Üben" }).click();
+  await expect(page).toHaveURL(/#aussprache$/);
 });
