@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Netzwerk neu B1 Lernbegleiter</title>
-<meta name="claude:search" content="An interactive study companion for a complete B1 German course and workbook, covering all twelve chapters. Learners study each chapter's vocabulary with native-voice audio and English and Persian translations, review spaced-repetition flashcards, read grammar explanations, do checked exercises, listening and dictation, writing and speaking tasks, build sentences in a word-order lab, train pronunciation with minimal pairs, take a timed mock B1 exam, and track progress and mistakes. Coastal look with a lighthouse illustration; like a digital textbook, language-learning app or exam trainer.">
+<meta name="claude:search" content="An interactive study companion for a complete B1 German course and workbook, covering all twelve chapters. Learners study each chapter's vocabulary with native-voice audio and English and Dari translations, review spaced-repetition flashcards, read grammar explanations, do checked exercises, listening and dictation, writing and speaking tasks, build sentences in a word-order lab, train pronunciation with minimal pairs, take a timed mock B1 exam, and track progress and mistakes. Coastal look with a lighthouse illustration; like a digital textbook, language-learning app or exam trainer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@400;600&display=swap">
 <style>
@@ -20,7 +20,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-
 h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
 h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px}
 a{color:var(--hi)}
-.fa{font-family:Vazirmatn,Tahoma,sans-serif;direction:rtl;unicode-bidi:isolate}
+.fa{font-family:Vazirmatn,Tahoma,sans-serif;direction:rtl;unicode-bidi:isolate;text-align:right;line-height:1.9}
+.fa .lt{direction:ltr;unicode-bidi:isolate;font-family:Inter,system-ui,sans-serif}
 button,select,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
@@ -246,9 +247,9 @@ footer a{color:#fff}
 <body>
 <nav><div class="wrap">
  <div class="r1"><span class="brand">Netzwerk neu B1</span><select id="chsel" aria-label="Kapitel"></select>
-  <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">فا</button><button data-l="both">EN+فا</button></div></div>
+  <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">دری</button><button data-l="both">EN+دری</button></div></div>
  <div class="r2">
-  <a href="#start" data-r="start">Start</a><a href="#woerter" data-r="woerter">Wörter</a><a href="#karten" data-r="karten">Karten</a><a href="#grammatik" data-r="grammatik">Grammatik</a><a href="#uebungen" data-r="uebungen">Übungen</a><a href="#hoeren" data-r="hoeren">Hören</a><a href="#schreiben" data-r="schreiben">Schreiben & Sprechen</a><a href="#satzlabor" data-r="satzlabor">Satzlabor</a><a href="#aussprache" data-r="aussprache">Aussprache</a><a href="#pruefung" data-r="pruefung">Prüfung</a><a href="#fehlerbuch" data-r="fehlerbuch">Fehlerbuch</a><a href="#fortschritt" data-r="fortschritt">Fortschritt</a><a href="#persisch" data-r="persisch">Persisch-Hilfe</a>
+  <a href="#start" data-r="start">Start</a><a href="#woerter" data-r="woerter">Wörter</a><a href="#karten" data-r="karten">Karten</a><a href="#grammatik" data-r="grammatik">Grammatik</a><a href="#uebungen" data-r="uebungen">Übungen</a><a href="#hoeren" data-r="hoeren">Hören</a><a href="#schreiben" data-r="schreiben">Schreiben & Sprechen</a><a href="#satzlabor" data-r="satzlabor">Satzlabor</a><a href="#aussprache" data-r="aussprache">Aussprache</a><a href="#pruefung" data-r="pruefung">Prüfung</a><a href="#fehlerbuch" data-r="fehlerbuch">Fehlerbuch</a><a href="#fortschritt" data-r="fortschritt">Fortschritt</a><a href="#persisch" data-r="persisch">Dari-Hilfe</a>
  </div>
 </div></nav>
 <div id="loading"><h2>Gute Reise!</h2><p class="mute" id="ldmsg">Loading the book…</p><div class="bar" style="max-width:320px;margin:auto"><i id="ldbar" style="width:0"></i></div></div>
@@ -341,12 +342,12 @@ function vStart(el){
  const all=allV(),done=NW.list.reduce((s,m)=>s+CH(m.n).exercises.filter(e=>S.ex[m.n+'-'+e.id]!=null).length,0),totEx=NW.list.reduce((s,m)=>s+CH(m.n).exercises.length,0);
  el.innerHTML=`<div class="hero"><div class="wrap"><div>
   <div class="kicker">Netzwerk neu B1 · Kursbuch + Übungsbuch · 12 Kapitel</div><h1>Gute Reise!</h1>
-  <p>Your companion for the whole B1 book: every chapter's Lernwortschatz with audio in English and Persian, grammar, exercises, listening, writing, a mock exam and a mistake notebook that learns your weak spots.</p>
-  <p class="fa" style="color:#d6ecf3">همراه شما برای کل کتاب B1: واژه‌ها با صدا، دستور زبان، تمرین، شنیداری، نوشتن، آزمون آزمایشی و دفتر اشتباهات.</p>
+  <p>Your companion for the whole B1 book: every chapter's Lernwortschatz with audio in English and Dari, grammar, exercises, listening, writing, a mock exam and a mistake notebook that learns your weak spots.</p>
+  <p class="fa" style="color:#d6ecf3">همراه شما برای تمام کتاب B1: لغت‌ها با صدا، گرامر، تمرین، شنیدن، نوشتن، امتحان آزمایشی و کتابچهٔ اشتباهات.</p>
   <div class="stats"><div class="stat"><b>${mastered(all)}</b><span>of ${all.length} words mastered</span></div><div class="stat"><b>${all.filter(isDue).length}</b><span>cards due today</span></div><div class="stat"><b>${done}/${totEx}</b><span>exercises done</span></div><div class="stat"><b>${streak()}</b><span>day streak</span></div></div>
  </div>${HERO}</div></div>
  <div class="band"><div class="wrap grid2"><div><div class="sechead"><h2>Heute: 10–20 minutes</h2></div><div class="plan" id="plan"></div>
-  <div class="sechead" style="margin-top:30px"><h2>Book tools</h2></div><div class="plan">${[['satzlabor','Satzlabor','Build sentences and see where the verb goes'],['aussprache','Aussprache-Studio','Minimal pairs, sound guide, shadowing'],['pruefung','B1 Prüfungstraining','Timed mock exam: Lesen, Hören, Schreiben, Sprechen'],['fehlerbuch','Fehlerbuch',`${S.mist.filter(m=>m.open).length} open mistakes with rules`],['persisch','Persisch-Hilfe','Grammar compared with Persian · راهنمای فارسی']].map(t=>`<a class="pl" href="#${t[0]}" style="text-decoration:none;color:inherit"><div class="num">›</div><div><b>${t[1]}</b><p>${esc(t[2])}</p></div><span></span></a>`).join('')}</div></div>
+  <div class="sechead" style="margin-top:30px"><h2>Book tools</h2></div><div class="plan">${[['satzlabor','Satzlabor','Build sentences and see where the verb goes'],['aussprache','Aussprache-Studio','Minimal pairs, sound guide, shadowing'],['pruefung','B1 Prüfungstraining','Timed mock exam: Lesen, Hören, Schreiben, Sprechen'],['fehlerbuch','Fehlerbuch',`${S.mist.filter(m=>m.open).length} open mistakes with rules`],['persisch','Dari-Hilfe','Grammar compared with Dari · رهنمای دری']].map(t=>`<a class="pl" href="#${t[0]}" style="text-decoration:none;color:inherit"><div class="num">›</div><div><b>${t[1]}</b><p>${esc(t[2])}</p></div><span></span></a>`).join('')}</div></div>
   <div><div class="sechead"><h2>Kapitel</h2><p class="mute small">Pick the chapter you are working on.</p></div><div class="chgrid" id="chg"></div></div></div></div>`;
  const pl=plan();$('#plan').innerHTML=pl.map((p,i)=>`<div class="pl ${p.done?'done':''}"><div class="num">${p.done?'✓':i+1}</div><div><b>${esc(p.t)}</b><p>${esc(p.p)}</p></div>${p.b?`<button class="btn ${i?'':'pri'}" data-pl="${i}">${p.b[0]}</button>`:''}</div>`).join('');
  $$('[data-pl]').forEach(b=>b.onclick=()=>pl[+b.dataset.pl].b[1]());
@@ -360,7 +361,7 @@ const HERO=`<svg viewBox="0 0 640 400" role="img" aria-label="Baltic coast with 
 let vCat='all',vGen='all',vScope='ch',vQ='';
 function vWords(el){const c=CH(S.ch);
  el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Lernwortschatz</h2><p class="mute">Every entry from the Übungsbuch Lernwortschatz (S. ${c.ub[1]-1}–${c.ub[1]}), with an example sentence. Tap a speaker to hear it.</p></div></div>
- <div class="chips"><input type="search" id="vq" placeholder="Search Deutsch, English, فارسی" aria-label="Search words" style="flex:1 1 220px" value="${esc(vQ)}"><button class="chip ${vScope==='ch'?'on':''}" data-sc="ch">This chapter</button><button class="chip ${vScope==='book'?'on':''}" data-sc="book">Whole book</button></div>
+ <div class="chips"><input type="search" id="vq" placeholder="Search Deutsch, English, دری" aria-label="Search words" style="flex:1 1 220px" value="${esc(vQ)}"><button class="chip ${vScope==='ch'?'on':''}" data-sc="ch">This chapter</button><button class="chip ${vScope==='book'?'on':''}" data-sc="book">Whole book</button></div>
  <div class="chips" id="vcats"></div><div class="chips" id="vgen"></div><p class="mute small" id="vcount"></p><div class="vgrid" id="vgrid"></div>
  <div class="sechead" style="margin-top:34px"><div><h2>Wortfamilien</h2><p class="mute">Words that belong together. You remember them better as a group. Tap a word to hear it.</p></div></div><div class="grid2" id="fams" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div></div></div>`;
  $$('[data-sc]').forEach(b=>b.onclick=()=>{vScope=b.dataset.sc;vWords(el)});
@@ -453,10 +454,10 @@ function vGram(el){const c=CH(S.ch);let gi=0;
    ${n?`<button class="btn sea" data-gt="${g.tag}">Practise: ${n} exercise${n>1?'s':''}</button>`:''}</div>
    <div class="exs">${exs}</div></div></div>`}).join('')}
  <div class="card"><h3 style="font-size:24px">Redemittel</h3><p class="mute">Useful phrases for speaking and writing in this chapter.</p><div class="rm">${c.redemittel.map(r=>`<div><b>${esc(r.t)}</b><ul>${r.items.map(i=>`<li>${esc(i)} <button class="ic" style="width:28px;height:28px;display:inline-grid;vertical-align:middle" data-au="t|0|0" data-t="${esc(i.replace(/…/g,''))}" aria-label="Play">${SPK}</button></li>`).join('')}</ul></div>`).join('')}</div></div>
- <div class="card"><h3 style="font-size:24px">Deutsch · English · فارسی</h3><p class="mute">The same sentence in three languages. Compare the word order.</p>${c.contrast.map(cmpHTML).join('')}</div>
+ <div class="card"><h3 style="font-size:24px">Deutsch · English · دری</h3><p class="mute">The same sentence in three languages. Compare the word order.</p>${c.contrast.map(cmpHTML).join('')}</div>
  <div class="card"><h3>Themen dieses Kapitels</h3><ul>${c.topics.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></div></div></div>`;
  $$('[data-gt]').forEach(b=>b.onclick=()=>{const e=c.exercises.find(x=>x.tag===b.dataset.gt);S.lastEx[c.n]=e.id;save();go('uebungen')})}
-const cmpHTML=x=>`<div class="cmp"><div><span class="lg">DE</span><b>${mark(x.de)}</b>${spk('t|0|0',x.de.replace(/\*/g,''))}</div><div><span class="lg">EN</span><span>${mark(x.en)}</span><span></span></div><div><span class="lg">FA</span><span class="fa">${mark(x.fa)}</span><span></span></div></div><p class="small">${S.lang!=='fa'?esc(x.note):''} ${S.lang!=='en'?`<span class="fa">${esc(x.noteFa)}</span>`:''}</p>`;
+const cmpHTML=x=>`<div class="cmp"><div><span class="lg">DE</span><b>${mark(x.de)}</b>${spk('t|0|0',x.de.replace(/\*/g,''))}</div><div><span class="lg">EN</span><span>${mark(x.en)}</span><span></span></div><div><span class="lg">DA</span><span class="fa">${mark(x.fa)}</span><span></span></div></div><p class="small">${S.lang!=='fa'?esc(x.note):''} ${S.lang!=='en'?`<span class="fa">${esc(x.noteFa)}</span>`:''}</p>`;
 
 /* ---------- ÜBUNGEN (engine) ---------- */
 const norm=s=>s.trim().replace(/\s+/g,' ').replace(/[.!?]$/,'');
@@ -530,7 +531,7 @@ function wireTrack(box,L,n,exam){const key=n+'-'+L.id;const name=`k${n}-${L.id}`
  $$('.opts button',box).forEach(x=>x.onclick=()=>{$$('button',x.parentNode).forEach(y=>y.classList.remove('sel','ok','no'));x.classList.add('sel')});
  $('[data-tx]',box).onclick=()=>$('.trans',box).classList.toggle('hide');if(exam)$('[data-tx]',box).classList.add('hide');
  const check=()=>{const keys=L.q?L.q.map(q=>q[2]):L.key;let ok=0;keys.forEach((k,i)=>{const g=$(`[data-q="${i}"]`,box);const s=$('.sel',g);$$('button',g).forEach(x=>x.classList.remove('ok','no'));const r=s&&+s.dataset.j===k;if(r){ok++;s.classList.add('ok')}else{if(s)s.classList.add('no');$$('button',g)[k].classList.add('ok')}
-  if(!exam){rec('hoeren',r);const mk=`lis:${n}:${L.id}:${i}`;if(r)solveMist(mk);else addMist({key:mk,k:'listen',ch:n,tag:'hoeren',q:L.q?L.q[i][0]:`Person ${i+1}: which statement?`,your:s?(L.q?L.q[i][1][+s.dataset.j]:L.statements[+s.dataset.j]):'–',right:[L.q?L.q[i][1][k]:L.statements[k]],opts:L.q?L.q[i][1]:L.statements,track:name,rule:'Listen again with the transcript and find the sentence that gives the answer.',ruleFa:'دوباره با متن گوش دهید و جمله‌ای را که پاسخ در آن است پیدا کنید.'})}});
+  if(!exam){rec('hoeren',r);const mk=`lis:${n}:${L.id}:${i}`;if(r)solveMist(mk);else addMist({key:mk,k:'listen',ch:n,tag:'hoeren',q:L.q?L.q[i][0]:`Person ${i+1}: which statement?`,your:s?(L.q?L.q[i][1][+s.dataset.j]:L.statements[+s.dataset.j]):'–',right:[L.q?L.q[i][1][k]:L.statements[k]],opts:L.q?L.q[i][1]:L.statements,track:name,rule:'Listen again with the transcript and find the sentence that gives the answer.',ruleFa:'دوباره همراه با متن گوش کنید و جمله‌ای را که جواب در آن است پیدا کنید.'})}});
   if(!exam){S.lis[key]=Math.max(Math.round(ok/keys.length*100),S.lis[key]||0);act('listen');save()}$('.result',box).textContent=`${ok} / ${keys.length}`;return{ok,tot:keys.length}};
  $('[data-ck]',box).onclick=check;if(exam)$('[data-ck]',box).classList.add('hide');return{check}}
 function vListen(el){const c=CH(S.ch);
@@ -541,7 +542,7 @@ function vListen(el){const c=CH(S.ch);
  c.listen.forEach((L,i)=>wireTrack($('#lis').children[i],L,c.n));
  $('#dict').innerHTML=c.dict.map((d,i)=>`<div class="q"><div class="row">${spk(`${c.n}|d|${i}`,d,1)}<input type="text" data-di="${i}" style="flex:1 1 220px" autocomplete="off" spellcheck="false" aria-label="Sentence ${i+1}"><button class="btn sea" data-dc="${i}">Check</button></div><div class="diff" data-dd="${i}"></div></div>`).join('');
  $$('[data-dc]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dc,val=$(`[data-di="${i}"]`).value.trim(),ok=val===c.dict[i];$(`[data-dd="${i}"]`).innerHTML=diff(val,c.dict[i]);rec('diktat',ok);act('listen');
-  const mk=`dict:${c.n}:${i}`;if(ok)solveMist(mk);else addMist({key:mk,k:'dict',ch:c.n,tag:'diktat',q:'Dictation',your:val||'–',right:[c.dict[i]],au:`${c.n}|d|${i}`,rule:'Check capital letters on nouns, umlauts (ä ö ü), ß and verb endings.',ruleFa:'به حروف بزرگ اسم‌ها، اوملاوت‌ها، ß و پایانهٔ فعل‌ها دقت کنید.'});save()})}
+  const mk=`dict:${c.n}:${i}`;if(ok)solveMist(mk);else addMist({key:mk,k:'dict',ch:c.n,tag:'diktat',q:'Dictation',your:val||'–',right:[c.dict[i]],au:`${c.n}|d|${i}`,rule:'Check capital letters on nouns, umlauts (ä ö ü), ß and verb endings.',ruleFa:'به حرف کلان در اول نام‌ها، به اوملاوت‌ها، به ß و به آخر فعل‌ها دقت کنید.'});save()})}
 function diff(a,b){const n=a.length,m=b.length;const d=Array.from({length:n+1},()=>new Array(m+1).fill(0));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)d[i][j]=a[i]===b[j]?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
  let i=0,j=0,o='';while(i<n&&j<m){if(a[i]===b[j]){o+=esc(a[i]);i++;j++}else if(d[i+1][j]>=d[i][j+1]){o+=`<span class="x">${esc(a[i])}</span>`;i++}else{o+=`<span class="m">${esc(b[j])}</span>`;j++}}
  while(i<n)o+=`<span class="x">${esc(a[i++])}</span>`;while(j<m)o+=`<span class="m">${esc(b[j++])}</span>`;
@@ -578,7 +579,7 @@ function vLab(el){const G=NW.global;const items=G.lab.map((x,i)=>({...x,i})).fil
   <p class="small"><b>Main clause:</b> the conjugated verb is always in position 2. Whatever comes first (subject, time, deshalb…) is the <i>Vorfeld</i>. Other verb parts (infinitive, participle, prefix) go to the <i>end</i>, which makes a bracket.</p>
   <p class="small"><b>Subordinate clause</b> (weil, dass, wenn, obwohl, damit, relative pronoun): the conjugated verb goes to the very end.</p>
   <p class="small"><b>Position 0</b> (und, aber, denn, sondern, oder): it doesn't count, so normal order follows.</p>
-  <span class="fa fabox small">جملهٔ اصلی: فعل صرف‌شده همیشه در جایگاه دوم. بخش دوم فعل (مصدر، اسم مفعول، پیشوند) در آخر. جملهٔ وابسته: فعل صرف‌شده در آخر، مثل فارسی.</span>
+  <span class="fa fabox small">جملهٔ اصلی: فعل صرف‌شده همیشه در جای دوم می‌آید. بخش دوم فعل، یعنی مصدر، صفت مفعولی یا پیشوند، در آخر جمله می‌آید. جملهٔ وابسته: فعل صرف‌شده در آخر جمله می‌آید، درست مثل دری.</span>
   <div class="foot"><button class="btn" id="lprev">Previous</button><span class="mute">${labI+1} / ${items.length}</span><button class="btn sea" id="lnext">Next</button></div></div></div>
  <div class="sechead" style="margin-top:34px"><div><h2>Werkzeuge</h2><p class="mute">Interactive grammar tools.</p></div></div><div id="tools" style="display:grid;gap:20px"></div></div></div>`;
  $$('[data-lf]').forEach(b=>b.onclick=()=>{labF=b.dataset.lf;labI=0;vLab(el)});
@@ -599,11 +600,11 @@ function zuForm(v){v=v.trim().toLowerCase();if(!v)return null;const parts=v.spli
  for(const p of SEP){if(last.startsWith(p)&&last.length-p.length>=4&&!(p==='da'&&last.startsWith('dau'))&&!(p==='an'&&last.startsWith('and'))&&!(p==='um'&&last.startsWith('umar'))&&!(p==='be'))return{type:'sep',pre,a:p,b:last.slice(p.length)}}
  const ins=INSEP.find(p=>last.startsWith(p)&&last.length>p.length+3);return{type:ins?'insep':'plain',pre,a:'',b:last,ins}}
 const KS={weil:{t:[['Wir','s'],['bleiben','v'],['zu Hause','o'],[',','c'],['weil','k'],['es','s'],['regnet','v'],['.','c']],f:[['Weil','k'],['es','s'],['regnet','v'],[',','c'],['bleiben','v'],['wir','s'],['zu Hause','o'],['.','c']],m:'Reason: subordinate clause, so the verb goes to the end.',fa:'چون'},
- da:{t:[['Wir','s'],['bleiben','v'],['zu Hause','o'],[',','c'],['da','k'],['es','s'],['regnet','v'],['.','c']],f:[['Da','k'],['es','s'],['regnet','v'],[',','c'],['bleiben','v'],['wir','s'],['zu Hause','o'],['.','c']],m:'Reason: like weil, often at the start. The verb goes to the end.',fa:'از آنجا که'},
+ da:{t:[['Wir','s'],['bleiben','v'],['zu Hause','o'],[',','c'],['da','k'],['es','s'],['regnet','v'],['.','c']],f:[['Da','k'],['es','s'],['regnet','v'],[',','c'],['bleiben','v'],['wir','s'],['zu Hause','o'],['.','c']],m:'Reason: like weil, often at the start. The verb goes to the end.',fa:'از آنجایی که'},
  denn:{t:[['Wir','s'],['bleiben','v'],['zu Hause','o'],[',','c'],['denn','k'],['es','s'],['regnet','v'],['.','c']],m:'Reason: position 0, so normal word order.',fa:'زیرا'},
- deshalb:{t:[['Es','s'],['regnet','v'],[',','c'],['deshalb','k'],['bleiben','v'],['wir','s'],['zu Hause','o'],['.','c']],m:'Result: position 1, so the verb comes next.',fa:'به همین دلیل'},
- obwohl:{t:[['Wir','s'],['gehen','v'],['wandern','o'],[',','c'],['obwohl','k'],['es','s'],['regnet','v'],['.','c']],f:[['Obwohl','k'],['es','s'],['regnet','v'],[',','c'],['gehen','v'],['wir','s'],['wandern','o'],['.','c']],m:'Contrast: subordinate clause, so the verb goes to the end.',fa:'با اینکه'},
- trotzdem:{t:[['Es','s'],['regnet','v'],[',','c'],['trotzdem','k'],['gehen','v'],['wir','s'],['wandern','o'],['.','c']],m:'Contrast: position 1, so the verb comes next.',fa:'با این حال'}};
+ deshalb:{t:[['Es','s'],['regnet','v'],[',','c'],['deshalb','k'],['bleiben','v'],['wir','s'],['zu Hause','o'],['.','c']],m:'Result: position 1, so the verb comes next.',fa:'از همین خاطر'},
+ obwohl:{t:[['Wir','s'],['gehen','v'],['wandern','o'],[',','c'],['obwohl','k'],['es','s'],['regnet','v'],['.','c']],f:[['Obwohl','k'],['es','s'],['regnet','v'],[',','c'],['gehen','v'],['wir','s'],['wandern','o'],['.','c']],m:'Contrast: subordinate clause, so the verb goes to the end.',fa:'با وجودی که'},
+ trotzdem:{t:[['Es','s'],['regnet','v'],[',','c'],['trotzdem','k'],['gehen','v'],['wir','s'],['wandern','o'],['.','c']],m:'Contrast: position 1, so the verb comes next.',fa:'با آن هم'}};
 let kSel='weil',mSel=0;
 function tools(box){box.innerHTML=`<div class="card"><h3>Konnektoren: watch the verb move</h3><div class="chips" id="kb"></div><label class="chip" style="display:inline-flex;gap:6px;align-items:center"><input type="checkbox" id="kf"> Nebensatz first</label><div class="slots" id="ko"></div><p class="mute small" id="km"></p>
   <div class="pos"><div><b>Position 0</b>und · aber · denn · sondern · oder<br><small class="mute">memory word ADUSO: normal order</small></div><div><b>Position 1</b>deshalb · trotzdem · dann · danach<br><small class="mute">the verb comes right after</small></div><div><b>Nebensatz</b>weil · da · obwohl · dass · wenn · damit<br><small class="mute">the verb goes to the end</small></div></div></div>
@@ -628,7 +629,7 @@ function vPron(el){const G=NW.global,c=CH(S.ch);let wi=0;const widx=[];G.pairs.f
  <div class="grid2"><div class="card"><h3>Minimalpaare: which word do you hear?</h3><div class="chips">${G.pairs.map((g,i)=>`<button class="chip ${i===pg?'on':''}" data-pg="${i}">${esc(g.g)}</button>`).join('')}</div><p class="fa small">${esc(grp.fa)}</p>
   <div class="row" style="justify-content:center;margin:16px 0">${spk('t|0|0','',1).replace('data-au="t|0|0"','id="mpPlay"')}</div><div class="artbtns" id="mpBtns" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div><p class="result" id="mpRes" style="text-align:center">Press play to start.</p>
   <details><summary>Listen to all pairs</summary><div class="pgrid" style="margin-top:10px">${grp.p.map((p,i)=>`<div class="pc">${p.map((w,j)=>`<span class="row">${spk(`g|pairs|${(base+i)*2+j}`,w)} <b>${esc(w)}</b></span>`).join('')}</div>`).join('')}</div></details></div>
- <div class="panel"><h3>Sound guide for Persian speakers</h3>${G.sounds.map(s=>`<details><summary><b>${esc(s[0])}</b></summary><p class="small">${S.lang!=='fa'?esc(s[1]):''}</p>${S.lang!=='en'?`<p class="fa small">${esc(s[2])}</p>`:''}</details>`).join('')}</div></div>
+ <div class="panel"><h3>Sound guide for Dari speakers</h3>${G.sounds.map(s=>`<details><summary><b>${esc(s[0])}</b></summary><p class="small">${S.lang!=='fa'?esc(s[1]):''}</p>${S.lang!=='en'?`<p class="fa small">${esc(s[2])}</p>`:''}</details>`).join('')}</div></div>
  <div class="card" style="margin-top:22px"><h3>${esc(c.pron.title)} · Kapitel ${c.n}</h3><p class="mute" style="display:flex;flex-direction:column">${tr(c.pron.en,c.pron.fa)}</p><div class="pgrid">${c.pron.items.map((p,i)=>`<div class="pc">${spk(`${c.n}|p|${i}`,p[0],1)}<div class="opts" data-pr="${i}">${c.pron.opts.map(o=>`<button data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div><div class="mute" data-pw="${i}" style="font-weight:700;min-height:1.5em"></div></div>`).join('')}</div></div>
  <div class="card" style="margin-top:22px"><h3>Shadowing: say it right after the voice</h3><p class="mute">The app plays a word or sentence, then leaves a pause for you to repeat it out loud. Read along on the screen.</p><div class="chips"><button class="chip on" data-sh="v">Words · Kapitel ${c.n}</button><button class="chip" data-sh="e">Sentences · Kapitel ${c.n}</button></div><div class="row"><button class="btn pri" id="shGo">Start</button><button class="btn ghost" id="shStop">Stop</button></div><p style="font:700 26px Outfit,sans-serif;min-height:1.5em" id="shTxt"></p></div></div></div>`;
  $$('[data-pg]').forEach(b=>b.onclick=()=>{pg=+b.dataset.pg;pr={n:0,ok:0,cur:null};vPron(el)});
@@ -740,9 +741,9 @@ function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.i
 
 /* ---------- PERSISCH-HILFE ---------- */
 function vFa(el){const G=NW.global;let ri=0;
- el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Persisch-Hilfe · راهنمای فارسی‌زبانان</h2><p class="mute">Where German and Persian differ, and where your Persian helps you. Each topic shows the same sentence in German, English and Persian, with the key part highlighted.</p></div></div>
+ el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Dari-Hilfe · رهنمای دری‌زبانان</h2><p class="mute">Where German and Dari differ, and where your Dari helps you. Each topic shows the same sentence in German, English and Dari, with the key part highlighted.</p></div></div>
  <div class="tgrid">${G.persian.map(t=>`<div class="tip"><h3>${esc(t.t)} · <span class="fa">${esc(t.fa)}</span></h3>${S.lang!=='fa'?`<p class="small">${esc(t.en)}</p>`:''}${S.lang!=='en'?`<p class="fa small">${esc(t.faTxt)}</p>`:''}
-  ${t.rows.map(r=>{const k=ri++;return `<div class="cmp"><div><span class="lg">DE</span><b>${mark(r[0]).replace(/class="vb"/g,'class="vb"')}</b>${spk(`g|fa|${k}`,r[0].replace(/\*/g,''))}</div><div><span class="lg">EN</span><span>${esc(r[1])}</span><span></span></div><div><span class="lg">FA</span><span class="fa">${r[2].replace(/\*([^*]+)\*/g,(m,a)=>`<em>${esc(a)}</em>`).replace(/^([^<]*)/,s=>s)}</span><span></span></div></div>`}).join('')}
+  ${t.rows.map(r=>{const k=ri++;return `<div class="cmp"><div><span class="lg">DE</span><b>${mark(r[0]).replace(/class="vb"/g,'class="vb"')}</b>${spk(`g|fa|${k}`,r[0].replace(/\*/g,''))}</div><div><span class="lg">EN</span><span>${esc(r[1])}</span><span></span></div><div><span class="lg">DA</span><span class="fa">${r[2].replace(/\*([^*]+)\*/g,(m,a)=>`<em>${esc(a)}</em>`).replace(/^([^<]*)/,s=>s)}</span><span></span></div></div>`}).join('')}
   <p class="small" style="margin-top:10px"><b>Tip:</b> ${esc(t.tip)}</p></div>`).join('')}</div>
  <div class="sechead" style="margin-top:34px"><div><h2>Chapter by chapter</h2><p class="mute">Word-order comparisons for each chapter's grammar.</p></div></div>
  <div class="tgrid">${NW.list.map(c=>`<div class="tip"><h3>Kapitel ${c.n} · ${esc(c.title)}</h3>${CH(c.n).contrast.map(cmpHTML).join('')}</div>`).join('')}</div></div></div>`}
@@ -753,6 +754,13 @@ function boot(){$('#loading').remove();$('#chsel').innerHTML=NW.list.map(m=>`<op
 let ld=0;const L0=NW.list;if(!L0.length){$('#ldmsg').textContent='No chapters found.'}
 L0.forEach(m=>{const s=document.createElement('script');s.src=`data/k${m.n}.js`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading chapter ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});
 try{speechSynthesis.getVoices()}catch(e){}
+/* keep Latin (German/English) runs inside Dari text in their own left-to-right box */
+const LAT=/[A-Za-zÀ-ÖØ-öø-ÿß0-9](?:[A-Za-zÀ-ÖØ-öø-ÿß0-9.\-–/+'’…*|→=]|\s(?=[A-Za-zÀ-ÖØ-öø-ÿß0-9→=]))*/g;
+function bidi(){$$('.fa:not([data-bd])').forEach(el=>{el.dataset.bd=1;const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
+ ns.forEach(t=>{if(t.parentNode.closest('.lt'))return;const d=t.data;LAT.lastIndex=0;if(!LAT.test(d))return;LAT.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;
+  while((m=LAT.exec(d))){if(m.index>last)f.append(d.slice(last,m.index));const sp=document.createElement('span');sp.className='lt';sp.dir='ltr';sp.textContent=m[0];f.append(sp);last=m.index+m[0].length}
+  if(last<d.length)f.append(d.slice(last));t.replaceWith(f)})})}
+let bq=0;new MutationObserver(()=>{if(!bq){bq=1;requestAnimationFrame(()=>{bq=0;bidi()})}}).observe(document.body,{childList:true,subtree:true});bidi();
 }
 </script>
 </body>

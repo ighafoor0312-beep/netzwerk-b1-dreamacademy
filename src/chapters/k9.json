@@ -148,7 +148,7 @@
    "andere",
    "andere wichtige Wörter und Wendungen",
    "Other important words and phrases",
-   "واژه‌ها و عبارت‌های مهم دیگر"
+   "کلمه‌ها و عبارت‌های مهم دیگر"
   ]
  ],
  "vocab": [
@@ -170,7 +170,7 @@
    "چیدمان هنری، اینستالیشن",
    "Die Installation besteht aus hundert alten Stühlen.",
    "The installation consists of a hundred old chairs.",
-   "این چیدمان هنری از صد صندلی کهنه تشکیل شده است."
+   "این چیدمان هنری از صد چوکی کهنه تشکیل شده است."
   ],
   [
    "kunst",
@@ -180,7 +180,7 @@
    "مجسمه",
    "Vor dem Rathaus steht eine Statue aus Bronze.",
    "There is a bronze statue in front of the town hall.",
-   "جلوی شهرداری یک مجسمهٔ برنزی ایستاده است."
+   "جلوی شاروالی یک مجسمهٔ برنزی ایستاده است."
   ],
   [
    "kunst",
@@ -210,7 +210,7 @@
    "اصل (نه کپی)",
    "Im Museum hängt das Original, zu Hause nur eine Kopie.",
    "The original hangs in the museum, only a copy at home.",
-   "اصلِ تابلو در موزه است و در خانه فقط یک کپی."
+   "اصلِ تابلو در موزیم است و در خانه فقط یک کپی."
   ],
   [
    "kunst",
@@ -250,7 +250,7 @@
    "برانگیختن، تشویق کردن (به)",
    "Das Bild regt mich zum Nachdenken an.",
    "The picture makes me think.",
-   "این تابلو مرا به فکر کردن وامی‌دارد."
+   "این تابلو مرا به فکر می‌اندازد."
   ],
   [
    "galerie",
@@ -340,7 +340,7 @@
    "شرکت نظافتی",
    "Die Putzfirma kommt jeden Abend ins Museum.",
    "The cleaning company comes to the museum every evening.",
-   "شرکت نظافتی هر شب به موزه می‌آید."
+   "شرکت نظافتی هر شب به موزیم می‌آید."
   ],
   [
    "musik",
@@ -367,20 +367,20 @@
    "der Schulchor",
    "¨-e",
    "school choir",
-   "گروه کُر مدرسه",
+   "گروه سرود مکتب",
    "Der Schulchor singt beim Sommerfest.",
    "The school choir sings at the summer fair.",
-   "گروه کُر مدرسه در جشن تابستانی می‌خواند."
+   "گروه سرود مکتب در جشن تابستانی می‌خواند."
   ],
   [
    "musik",
    "das Volkslied",
    "-er",
    "folk song",
-   "ترانهٔ محلی/سنتی",
+   "آهنگ محلی/سنتی",
    "Meine Oma kennt noch viele alte Volkslieder.",
    "My grandma still knows many old folk songs.",
-   "مادربزرگم هنوز ترانه‌های سنتی قدیمی زیادی بلد است."
+   "مادرکلانم هنوز آهنگ‌های سنتی قدیمی زیادی بلد است."
   ],
   [
    "musik",
@@ -497,20 +497,20 @@
    "das Kostüm",
    "-e",
    "costume",
-   "لباس نمایش، کاستوم",
+   "کالای نمایش، کاستوم",
    "Für das Stück brauche ich ein rotes Kostüm.",
    "I need a red costume for the play.",
-   "برای این نمایش به یک لباس قرمز احتیاج دارم."
+   "برای این نمایش به یک کالای سرخ ضرورت دارم."
   ],
   [
    "buehne",
    "die Uniform",
    "-en",
    "uniform",
-   "لباس فرم، یونیفرم",
+   "یونیفورم، کالای رسمی",
    "Der Schauspieler trägt eine alte Uniform.",
    "The actor is wearing an old uniform.",
-   "بازیگر یک لباس فرم قدیمی به تن دارد."
+   "بازیگر یک یونیفورم قدیمی به تن دارد."
   ],
   [
    "buehne",
@@ -550,7 +550,7 @@
    "روی صحنه رفتن، ظاهر شدن",
    "Heute Abend tritt der Schulchor im Rathaus auf.",
    "The school choir performs in the town hall tonight.",
-   "امشب گروه کُر مدرسه در شهرداری اجرا دارد."
+   "امشب گروه سرود مکتب در شاروالی اجرا دارد."
   ],
   [
    "auff",
@@ -560,7 +560,7 @@
    "عملی کردن، اجرا کردن",
    "Die Schüler setzen ihre eigenen Ideen um.",
    "The pupils put their own ideas into practice.",
-   "دانش‌آموزان ایده‌های خودشان را عملی می‌کنند."
+   "شاگردان ایده‌های خودشان را عملی می‌کنند."
   ],
   [
    "auff",
@@ -590,7 +590,7 @@
    "مدل مو",
    "Die neue Frisur steht dir sehr gut.",
    "The new hairstyle really suits you.",
-   "مدل موی جدید خیلی به تو می‌آید."
+   "مدل موی جدید بسیار به تو می‌آید."
   ],
   [
    "auff",
@@ -657,10 +657,10 @@
    "der Snack",
    "-s",
    "snack",
-   "تنقلات، میان‌وعده",
+   "تنقلات، خوراکهٔ سبک",
    "In der Pause kaufe ich mir einen Snack.",
    "I buy myself a snack during the break.",
-   "در زنگ تفریح برای خودم تنقلات می‌خرم."
+   "در وقت تفریح برای خودم تنقلات سودا می‌کنم."
   ],
   [
    "auff",
@@ -677,10 +677,10 @@
    "die Rose",
    "-n",
    "rose",
-   "گل رز",
+   "گل سرخ",
    "Er schenkt ihr nach der Vorstellung eine Rose.",
    "He gives her a rose after the show.",
-   "او بعد از اجرا یک گل رز به او هدیه می‌دهد."
+   "او بعد از اجرا یک گل سرخ به او هدیه می‌دهد."
   ],
   [
    "gegen",
@@ -697,10 +697,10 @@
    "der Topf",
    "¨-e",
    "pot",
-   "قابلمه",
+   "دیگچه",
    "Im Topf auf dem Herd kocht die Suppe.",
    "The soup is cooking in the pot on the stove.",
-   "سوپ در قابلمهٔ روی اجاق می‌جوشد."
+   "شوروا در دیگچهٔ روی اجاق می‌جوشد."
   ],
   [
    "gegen",
@@ -710,47 +710,47 @@
    "گلدان گل",
    "Die Rosen stehen in einer blauen Vase.",
    "The roses are in a blue vase.",
-   "گل‌های رز در یک گلدان آبی هستند."
+   "گل‌های سرخ در یک گلدان آبی هستند."
   ],
   [
    "gegen",
    "die Couch",
    "-s",
    "couch, sofa",
-   "مبل، کاناپه",
+   "کوچ، چوکی نرم",
    "Auf der Couch lag eine bunte Decke.",
    "A colourful blanket lay on the couch.",
-   "روی مبل یک پتوی رنگارنگ افتاده بود."
+   "روی کوچ یک کمپل رنگارنگ افتاده بود."
   ],
   [
    "gegen",
    "der Backofen",
    "¨-",
    "oven",
-   "فر",
+   "اوون",
    "Der Kuchen ist noch im Backofen.",
    "The cake is still in the oven.",
-   "کیک هنوز توی فر است."
+   "کیک هنوز در اوون است."
   ],
   [
    "gegen",
    "die Briefmarke",
    "-n",
    "postage stamp",
-   "تمبر پستی",
+   "تکت پوستی",
    "Er sammelt seltene Briefmarken aus aller Welt.",
    "He collects rare stamps from all over the world.",
-   "او تمبرهای کمیاب از سراسر جهان جمع می‌کند."
+   "او تکت‌های پوستی کمیاب را از سراسر جهان جمع می‌کند."
   ],
   [
    "gegen",
    "der Kuli",
    "-s",
    "ballpoint pen",
-   "خودکار",
+   "قلم خودکار",
    "Hast du einen Kuli für mich?",
    "Do you have a pen for me?",
-   "یک خودکار برای من داری؟"
+   "آیا یک قلم خودکار برای من داری؟"
   ],
   [
    "eig",
@@ -790,7 +790,7 @@
    "محدود",
    "Die Zahl der Plätze ist begrenzt.",
    "The number of seats is limited.",
-   "تعداد صندلی‌ها محدود است."
+   "تعداد چوکی‌ها محدود است."
   ],
   [
    "eig",
@@ -807,10 +807,10 @@
    "steil",
    "",
    "steep",
-   "تند، شیب‌دار",
+   "تیز، شیب‌دار",
    "Die Treppe zur Bühne ist sehr steil.",
    "The stairs to the stage are very steep.",
-   "پلکان صحنه خیلی پرشیب است."
+   "زینهٔ صحنه بسیار تیز است."
   ],
   [
    "eig",
@@ -840,7 +840,7 @@
    "بی‌زمان، همیشگی",
    "Diese Möbel sind schlicht und zeitlos.",
    "This furniture is simple and timeless.",
-   "این مبلمان ساده و همیشه‌مدرن است."
+   "این فرنیچر ساده و همیشه‌مدرن است."
   ],
   [
    "eig",
@@ -920,7 +920,7 @@
    "تنها، یگانه",
    "Das ist die einzige Karte, die noch frei ist.",
    "That is the only ticket that is still free.",
-   "این تنها بلیطی است که هنوز خالی است."
+   "این تنها تکتی است که هنوز خالی است."
   ],
   [
    "andere",
@@ -930,7 +930,7 @@
    "جایگزین کردن",
    "Wir müssen den kranken Schauspieler ersetzen.",
    "We have to replace the sick actor.",
-   "باید بازیگر بیمار را جایگزین کنیم."
+   "باید بازیگر مریض را جایگزین کنیم."
   ],
   [
    "andere",
@@ -960,7 +960,7 @@
    "بالا (به سمت بالا)",
    "Die Treppe geht bis zur Galerie hinauf.",
    "The stairs go up to the gallery.",
-   "پلکان تا گالری بالا می‌رود."
+   "زینه تا گالری بالا می‌رود."
   ],
   [
    "andere",
@@ -1017,10 +1017,10 @@
    "die Nachbarschaft",
    "Sg.",
    "neighbourhood; neighbours",
-   "همسایگی، محله",
+   "همسایگی، گذر",
    "Die ganze Nachbarschaft kam zur Vorstellung.",
    "The whole neighbourhood came to the show.",
-   "همهٔ اهل محل به اجرا آمدند."
+   "همهٔ باشندگان گذر به اجرا آمدند."
   ],
   [
    "andere",
@@ -1030,7 +1030,7 @@
    "برادرزاده، خواهرزاده (پسر)",
    "Mein Neffe spielt im Schultheater mit.",
    "My nephew takes part in the school theatre.",
-   "برادرزاده‌ام در تئاتر مدرسه بازی می‌کند."
+   "برادرزاده‌ام در تئاتر مکتب بازی می‌کند."
   ],
   [
    "andere",
@@ -1070,14 +1070,14 @@
    "بستن؛ (دوستی) برقرار کردن",
    "Beim Theaterkurs habe ich neue Freundschaften geschlossen.",
    "I made new friendships at the theatre course.",
-   "در کلاس تئاتر دوستی‌های تازه‌ای پیدا کردم."
+   "در صنف تئاتر دوستان تازه‌ای پیدا کردم."
   ],
   [
    "andere",
    "das Referat",
    "-e",
    "presentation, paper",
-   "ارائه، سخنرانی کلاسی",
+   "ارائه، سخنرانی صنفی",
    "Ich halte morgen ein Referat über moderne Kunst.",
    "I'm giving a presentation on modern art tomorrow.",
    "فردا دربارهٔ هنر مدرن ارائه دارم."
@@ -1087,30 +1087,30 @@
    "das Treppenhaus",
    "¨-er",
    "stairwell",
-   "راه‌پله",
+   "زینه",
    "Im Treppenhaus hängen Bilder der Hausbewohner.",
    "Pictures by the residents hang in the stairwell.",
-   "در راه‌پله تابلوهای ساکنان ساختمان آویزان است."
+   "در زینه تابلوهای ساکنان ساختمان آویزان است."
   ],
   [
    "andere",
    "die Stufe",
    "-n",
    "step, stair",
-   "پله",
+   "پایهٔ زینه",
    "Vorsicht, die letzte Stufe ist kaputt!",
    "Careful, the last step is broken!",
-   "مراقب باش، آخرین پله خراب است!"
+   "مراقب باش، آخرین پایهٔ زینه خراب است!"
   ],
   [
    "andere",
    "die Umleitung",
    "-en",
    "diversion, detour",
-   "مسیر انحرافی",
+   "راه انحرافی",
    "Wegen der Umleitung kamen wir zu spät ins Theater.",
    "Because of the diversion we got to the theatre late.",
-   "به خاطر مسیر انحرافی دیر به تئاتر رسیدیم."
+   "به خاطر راه انحرافی دیر به تئاتر رسیدیم."
   ],
   [
    "andere",
@@ -1120,7 +1120,7 @@
    "بیهوده، بی‌نتیجه",
    "Wir haben vergeblich nach Karten gesucht.",
    "We looked for tickets in vain.",
-   "ما بیهوده دنبال بلیط گشتیم."
+   "ما بیهوده دنبال تکت گشتیم."
   ],
   [
    "andere",
@@ -1150,7 +1150,7 @@
    "محور اصلی، تمرکز",
    "Der Schwerpunkt des Festivals liegt auf Straßentheater.",
    "The focus of the festival is on street theatre.",
-   "محور اصلی جشنواره تئاتر خیابانی است."
+   "محور اصلی جشنواره تئاتر سرکی است."
   ],
   [
    "andere",
@@ -1226,7 +1226,7 @@
    "tag": "other",
    "title": "Stellung von nicht im Satz",
    "en": "Nicht negates the whole sentence when it stands as far to the end as possible. It stands before the second verb part, before adjectives and adverbs, before prepositional complements and before place expressions. If only one word is negated, nicht stands directly before it; the correction is then introduced with „sondern“.",
-   "fa": "وقتی کل جمله منفی می‌شود، nicht تا حد ممکن به آخر جمله می‌رود. اما پیش از جزء دوم فعل، پیش از صفت و قید، پیش از متمم حرف‌اضافه‌ای و پیش از قید مکان می‌آید. اگر فقط یک کلمه منفی شود، nicht درست جلوی همان کلمه می‌آید و بعد از آن با sondern ادامه می‌دهیم. در فارسی منفی‌سازی با پیشوند «ن» روی فعل است، ولی در آلمانی nicht کلمه‌ای جدا است.",
+   "fa": "وقتی کل جمله منفی می‌شود، nicht تا حد امکان به آخر جمله می‌رود. اما پیش از جزء دوم فعل، پیش از صفت و قید، پیش از متمم حرف اضافه‌ای و پیش از قید مکان می‌آید. اگر فقط یک کلمه منفی شود، nicht درست جلوی همان کلمه می‌آید و بعد از آن با sondern ادامه می‌دهیم. در دری منفی‌سازی با پیشوند «ن» روی فعل است، ولی در آلمانی nicht کلمهٔ جدا است.",
    "table": {
     "head": [
      "Regel",
@@ -1263,7 +1263,7 @@
     [
      "Das Bild *gefällt* mir *nicht*.",
      "I don't like the picture.",
-     "این تابلو به دلم نمی‌نشیند."
+     "از این تابلو خوشم نمی‌آید."
     ],
     [
      "Ich *kann* heute *nicht* *kommen*.",
@@ -1282,14 +1282,14 @@
     ]
    ],
    "tip": "Whole sentence: nicht goes late – but always BEFORE the last verb part, adjective, preposition phrase or place.",
-   "tipFa": "برای منفی‌کردن کل جمله، nicht را آخر جمله بگذار؛ ولی همیشه پیش از جزء آخر فعل، صفت، گروه حرف‌اضافه‌ای یا مکان."
+   "tipFa": "برای منفی کردن کل جمله، nicht را در آخر جمله بگذار؛ ولی همیشه پیش از جزء آخر فعل، صفت، گروه حرف اضافه‌ای یا مکان."
   },
   {
    "id": "g2",
    "tag": "adjektiv",
    "title": "Adjektive ohne Artikel",
    "en": "Without an article, the adjective carries the ending of the missing definite article: der → -er, das → -es, die → -e, plural → -e. Exceptions: genitive masculine/neuter takes -en, and the dative plural ends in -en. You often find this in advertisements, greetings and with plural nouns.",
-   "fa": "وقتی حرف تعریف وجود ندارد، صفت پایانی می‌گیرد که معمولاً پایانهٔ همان حرف تعریفِ غایب است: der → ‎-er، das → ‎-es، die → ‎-e، جمع → ‎-e. استثنا: در حالت ملکی (Genitiv) مذکر و خنثی ‎-en و در جمعِ Dativ ‎-en می‌آید. این ساختار را بیشتر در آگهی‌ها، عبارت‌های تبریک و با اسم جمع می‌بینید. فارسی چنین تغییر پایانه‌ای روی صفت ندارد.",
+   "fa": "وقتی حرف تعریف وجود ندارد، صفت پایانه می‌گیرد که معمولاً پایانهٔ همان حرف تعریفِ غایب است: der → ‎-er، das → ‎-es، die → ‎-e، جمع → ‎-e. استثنا: در حالت ملکی مذکر و خنثی ‎-en و در جمعِ حالت Dativ ‎-en می‌آید. این ساختار را بیشتر در آگهی‌ها، عبارت‌های تبریک و با اسم جمع می‌بینید. دری چنین تغییر پایانه‌ای روی صفت ندارد.",
    "table": {
     "head": [
      "",
@@ -1333,12 +1333,12 @@
     [
      "Verkaufe *bequemes* Sofa in Blau.",
      "Selling comfortable blue sofa.",
-     "یک مبل راحت آبی می‌فروشم."
+     "یک کوچ راحت آبی می‌فروشم."
     ],
     [
      "Mit *herzlichem* Dank für Ihre Hilfe!",
      "With heartfelt thanks for your help!",
-     "با سپاس قلبی بابت کمکتان!"
+     "با سپاس قلبی برای کمک شما!"
     ],
     [
      "Er malt mit *bunten* Farben.",
@@ -1352,19 +1352,19 @@
     ]
    ],
    "tip": "No article? The adjective wears the article's ending (der → -er, das → -es, die → -e).",
-   "tipFa": "حرف تعریف نیست؟ صفت لباس آن را می‌پوشد: der ← ‎-er، das ← ‎-es، die ← ‎-e."
+   "tipFa": "حرف تعریف نیست؟ صفت جای آن را می‌گیرد: der ← ‎-er، das ← ‎-es، die ← ‎-e."
   },
   {
    "id": "g3",
    "tag": "other",
    "title": "Aussagen verstärken und relativieren",
    "en": "To say how much you like something, intensify with total, wirklich, besonders, richtig, or soften with ziemlich, eher, eigentlich, relativ. The particle stands directly before the adjective.",
-   "fa": "برای بیان اینکه چیزی چقدر خوشتان آمده، با کلمه‌هایی مثل total، wirklich، besonders، richtig تأکید می‌کنیم و با ziemlich، eher، eigentlich، relativ نظر را ملایم‌تر می‌کنیم. این قیدها درست پیش از صفت می‌آیند، شبیه «واقعاً»، «خیلی» و «نسبتاً» در فارسی.",
+   "fa": "برای بیان این‌که چیزی چقدر خوشتان آمده، می‌توان نظر را قوی‌تر یا ملایم‌تر گفت. قوی: total، wirklich، besonders، richtig. ملایم: ziemlich، eher، eigentlich، relativ. این قیدها درست پیش از صفت می‌آیند، مثل «واقعاً»، «بسیار» و «نسبتاً» در دری.",
    "examples": [
     [
      "Das Bild *gefällt* mir *total* gut.",
      "I really like the picture a lot.",
-     "این تابلو را خیلی دوست دارم."
+     "این تابلو را بسیار دوست دارم."
     ],
     [
      "Die Ausstellung *war* *richtig* toll.",
@@ -1424,9 +1424,9 @@
    "t": "Kunst und Galerie",
    "h": "Ergänzen Sie die Wörter aus dem Kasten.",
    "en": "Fill in the words from the box.",
-   "fa": "واژه‌ها را از کادر در جای خالی بنویسید.",
+   "fa": "کلمه‌ها را از کادر در جای خالی بنویسید.",
    "rule": "Match the definition in brackets to the noun; remember the article of the noun in the sentence.",
-   "ruleFa": "تعریف داخل پرانتز را با اسم مناسب تطبیق دهید.",
+   "ruleFa": "تعریفی را که در داخل قوس آمده با اسم مناسب مطابقت دهید.",
    "type": "gap",
    "bank": true,
    "lines": true,
@@ -1440,9 +1440,9 @@
    "t": "Blog: Meine erste Vernissage",
    "h": "Welches Wort passt? Wählen Sie.",
    "en": "Choose the word that fits.",
-   "fa": "واژهٔ مناسب را انتخاب کنید.",
+   "fa": "کلمهٔ مناسب را انتخاب کنید.",
    "rule": "Use the context: a gallery has an Eröffnung, a picture can ansprechen or anregen, a buyer buys.",
-   "ruleFa": "با کمک بافت جمله انتخاب کنید: گالری افتتاحیه دارد، تابلو می‌تواند جذب کند یا به فکر وادارد و خریدار می‌خرد.",
+   "ruleFa": "با کمک متن جمله انتخاب کنید: گالری افتتاحیه دارد، تابلو می‌تواند جذب کند یا به فکر بیندازد و خریدار می‌خرد.",
    "type": "choice",
    "text": "Gestern war ich auf der [Eröffnung*|Putzfirma] einer neuen Galerie. Ein Bild in [Ölfarbe*|Briefmarke] hat mich sofort [angesprochen*|erfunden]. Es sah sehr [künstlerisch*|steil] aus und [regt*|rennt] mich bis heute zum Nachdenken an. Leider ist es zu teuer für mein Konto, aber vielleicht findet es bald einen [Käufer*|Dieb]. Ich finde: Das war ein richtig toller [Abend*|Brunnen]!"
   },
@@ -1454,7 +1454,7 @@
    "t": "Wer oder was ist das?",
    "h": "Was passt zusammen? Ordnen Sie zu.",
    "en": "Match the definitions with the words.",
-   "fa": "تعریف‌ها را به واژه‌ها وصل کنید.",
+   "fa": "تعریف‌ها را به کلمه‌ها وصل کنید.",
    "rule": "Read each definition and find the noun it describes.",
    "ruleFa": "هر تعریف را بخوانید و اسمی را که توصیف می‌کند پیدا کنید.",
    "type": "match",
@@ -1497,9 +1497,9 @@
    "t": "Beim Impro-Theater",
    "h": "Ergänzen Sie das passende Verb in der richtigen Form.",
    "en": "Fill in the correct form of the verb in brackets (Präsens).",
-   "fa": "فعل داخل پرانتز را به شکل درست بنویسید (زمان حال).",
+   "fa": "فعل داخل قوس را به شکل درست بنویسید (زمان حال).",
    "rule": "Separable verbs (aufführen, zusehen) split in main clauses: the prefix goes to the end.",
-   "ruleFa": "افعال جداشدنی (aufführen، zusehen) در جملهٔ اصلی جدا می‌شوند و پیشوند به آخر جمله می‌رود.",
+   "ruleFa": "فعل‌های جداشدنی مثل aufführen و zusehen در جملهٔ اصلی جدا می‌شوند و پیشوند به آخر جمله می‌رود.",
    "type": "gap",
    "lines": true,
    "text": "Die Gruppe {führt} heute ein neues Stück {auf}. (aufführen)\nDie Schauspielerin {schminkt} sich vor der Vorstellung. (sich schminken)\nBeim Impro-Theater {erfinden} die Spieler die Geschichte spontan. (erfinden, sie …)\nDie Kinder {rennen} über die Bühne und {schreien} laut. (rennen / schreien, sie …)\nIch {sehe} den Spielern gern {zu}. (zusehen)"
@@ -1512,9 +1512,9 @@
    "t": "Wo steht nicht?",
    "h": "Wo steht nicht? Wählen Sie die richtige Version.",
    "en": "Choose the sentence with nicht in the right place.",
-   "fa": "جملهٔ درست را با جایگاه درست nicht انتخاب کنید.",
+   "fa": "جملهٔ درست را با جای درست nicht انتخاب کنید.",
    "rule": "Negation of the whole sentence: nicht goes to the end but before the second verb part, adjectives, prepositional complements and place expressions.",
-   "ruleFa": "در منفی‌کردن کل جمله nicht آخر جمله می‌آید، اما پیش از جزء دوم فعل، صفت، متمم حرف‌اضافه‌ای و قید مکان.",
+   "ruleFa": "در منفی کردن کل جمله nicht در آخر جمله می‌آید، اما پیش از جزء دوم فعل، صفت، متمم حرف اضافه‌ای و قید مکان.",
    "type": "choice",
    "lines": true,
    "text": "Das Konzert hat mir [nicht gefallen*|gefallen nicht].\nDie Karten sind [nicht teuer*|teuer nicht].\nIch interessiere mich [nicht für Kunst*|für Kunst nicht].\nWir waren gestern [nicht im Museum*|im Museum nicht].\nLeider kann ich morgen [nicht kommen*|kommen nicht]."
@@ -1529,7 +1529,7 @@
    "en": "Negate the sentences with nicht. Build the sentence.",
    "fa": "جمله‌ها را با nicht منفی کنید و جمله را بسازید.",
    "rule": "Whole-sentence negation: nicht stands before the second verb part, the adjective, the prepositional complement and place expressions, otherwise at the end.",
-   "ruleFa": "در منفی‌کردن کل جمله nicht پیش از جزء دوم فعل، صفت، متمم حرف‌اضافه‌ای و قید مکان و در غیر این‌صورت آخر جمله می‌آید.",
+   "ruleFa": "در منفی کردن کل جمله nicht پیش از جزء دوم فعل، صفت، متمم حرف اضافه‌ای و قید مکان و در غیر این صورت در آخر جمله می‌آید.",
    "type": "build",
    "items": [
     [
@@ -1568,7 +1568,7 @@
    "en": "Add the adjective with the correct ending (no article!).",
    "fa": "صفت را با پایانهٔ درست بنویسید (بدون حرف تعریف).",
    "rule": "Without an article the adjective takes the ending of the definite article; dative masculine -em, genitive masculine/neuter -en.",
-   "ruleFa": "بدون حرف تعریف، صفت پایانهٔ حرف تعریف معین را می‌گیرد؛ Dativ مذکر ‎-em و Genitiv مذکر/خنثی ‎-en.",
+   "ruleFa": "بدون حرف تعریف، صفت پایانهٔ حرف تعریف معین را می‌گیرد؛ مذکر در حالت Dativ ‎-em و مذکر/خنثی در حالت Genitiv ‎-en.",
    "type": "gap",
    "lines": true,
    "text": "Verkaufe {bequemes} Sofa in Blau. (bequem; das Sofa)\nSuche {günstigen} Kleiderschrank. (günstig; der Kleiderschrank)\nBiete {frische} Eier vom Bauernhof. (frisch; die Eier)\nZu verschenken: {alte} Bücher und {schöne} Bilder. (alt / schön; Plural)\nMit {freundlichem} Gruß, Ihre Anna Berger. (freundlich; der Gruß, Dativ)\nWegen {schlechten} Wetters fällt das Konzert aus. (schlecht; das Wetter, Genitiv)"
@@ -1583,7 +1583,7 @@
    "en": "Choose the correct adjective form.",
    "fa": "شکل درست صفت را انتخاب کنید.",
    "rule": "Check gender, number and case of the noun, then use the ending of the missing article.",
-   "ruleFa": "جنس، شمار و حالت اسم را بررسی کنید و پایانهٔ حرف تعریف غایب را بگذارید.",
+   "ruleFa": "جنس، شمار و حالت اسم را بررسی کنید و پایانهٔ حرف تعریفِ غایب را بگذارید.",
    "type": "choice",
    "lines": true,
    "text": "Wir bieten [kostenlose*|kostenlosen|kostenloses] Kurse an.\nMit [herzlichem*|herzlichen|herzliche] Dank für Ihre Hilfe!\nIm Café gibt es [frischen*|frisches|frische] Kuchen.\nSie trägt [rote*|roten|rotes] Schuhe.\nIch wünsche dir [gute*|guten|gutes] Besserung!\nDer Künstler malt mit [bunten*|bunte|bunter] Farben."
@@ -1597,9 +1597,9 @@
    "t": "Kunst in der Zeitung",
    "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
    "en": "Match each text to a headline. Two headlines are left over.",
-   "fa": "برای هر متن تیتر مناسب را انتخاب کنید. دو تیتر اضافه است.",
+   "fa": "برای هر متن سرخط مناسب را انتخاب کنید. دو سرخط اضافه است.",
    "rule": "Find the main idea of each text and ignore single details.",
-   "ruleFa": "ایدهٔ اصلی هر متن را پیدا کنید و به جزئیات تکی توجه نکنید.",
+   "ruleFa": "فکر اصلی هر متن را پیدا کنید و به جزئیات منفرد توجه نکنید.",
    "type": "match",
    "long": true,
    "pairs": [
@@ -1636,7 +1636,7 @@
    "en": "Read the ad and decide: true (richtig) or false (falsch)?",
    "fa": "آگهی و جمله‌ها را بخوانید. درست یا غلط؟",
    "rule": "Compare each statement with the exact information in the ad (day, time, price, requirements).",
-   "ruleFa": "هر جمله را با اطلاعات دقیق آگهی (روز، ساعت، قیمت، شرایط) مقایسه کنید.",
+   "ruleFa": "هر جمله را با معلومات دقیق آگهی (روز، ساعت، قیمت، شرایط) مقایسه کنید.",
    "type": "choice",
    "lines": true,
    "text": "ANZEIGE – Aquarellmalen für Anfänger: Kurs der Volkshochschule, jeden Dienstag von 18 bis 20 Uhr, acht Abende, 96 Euro. Farben und Papier bringen die Teilnehmer selbst mit. Vorkenntnisse sind nicht nötig. Anmeldung bis zum 1. März im Sekretariat.\nDer Kurs findet am Wochenende statt. [richtig|falsch*]\nMan muss schon malen können. [richtig|falsch*]\nDie Teilnehmer bringen ihr Material selbst mit. [richtig*|falsch]\nDer Kurs besteht aus acht Terminen. [richtig*|falsch]\nMan kann sich noch im Mai anmelden. [richtig|falsch*]"
@@ -1670,7 +1670,7 @@
    "t": "Verstärken oder relativieren?",
    "h": "Welches Wort passt zur Absicht in Klammern? Wählen Sie.",
    "en": "Choose the word that fits the intention in brackets (strong or mild).",
-   "fa": "واژه‌ای را انتخاب کنید که با نیت داخل پرانتز بخواند (قوی یا ملایم).",
+   "fa": "کلمه‌ای را انتخاب کنید که با نیت داخل قوس بخواند (قوی یا ملایم).",
    "rule": "Strong: total, wirklich, besonders, richtig. Mild: ziemlich, eher, relativ, eigentlich.",
    "ruleFa": "قوی: total، wirklich، besonders، richtig. ملایم: ziemlich، eher، relativ، eigentlich.",
    "type": "choice",
@@ -1687,7 +1687,7 @@
    "en": "Build sentences with sondern.",
    "fa": "با sondern جمله بسازید.",
    "rule": "After a negated word or phrase, „sondern“ introduces the correct information; no inversion after sondern.",
-   "ruleFa": "بعد از کلمه یا عبارت منفی، sondern اطلاعات درست را معرفی می‌کند و بعد از آن جابه‌جایی فعل ندارد.",
+   "ruleFa": "بعد از کلمه یا عبارت منفی، sondern معلومات درست را معرفی می‌کند و بعد از آن جابه‌جایی فعل نداریم.",
    "type": "build",
    "items": [
     [
@@ -1716,7 +1716,7 @@
    "t": "Wortbildung Kunst",
    "h": "Bilden Sie das passende Wort.",
    "en": "Form the matching noun or adjective.",
-   "fa": "واژهٔ مناسب (اسم یا صفت) را بسازید.",
+   "fa": "کلمهٔ مناسب (اسم یا صفت) را بسازید.",
    "rule": "-er/-in name persons; -ung makes nouns from verbs; -isch/-ell make adjectives from nouns.",
    "ruleFa": "‎-er/‎-in برای نام اشخاص؛ ‎-ung از فعل اسم می‌سازد؛ ‎-isch/‎-ell از اسم صفت می‌سازد.",
    "type": "gap",
@@ -1875,7 +1875,7 @@
  "pron": {
   "title": "Aussprache: Wortakzent (Kunstwörter und Vokal am Wortanfang)",
   "en": "Many art words begin with a vowel (Auktion, Original, Installation). Pronounce them with a clear start, no liaison. Choose the stressed syllable: German words with -ion, -ie, -ur are stressed on the ending.",
-  "fa": "بسیاری از واژه‌های هنری با مصوت شروع می‌شوند (Auktion، Original، Installation). آن‌ها را با شروع شفاف بگویید. هجای تکیه‌دار را انتخاب کنید؛ واژه‌های دارای ‎-ion، ‎-ie، ‎-ur معمولاً روی پایانه تکیه دارند.",
+  "fa": "بسیاری از کلمه‌های هنری با مصوت شروع می‌شوند: Auktion، Original، Installation. آن‌ها را با آغاز روشن بگویید. هجای تکیه‌دار را انتخاب کنید؛ کلمه‌های دارای ‎-ion، ‎-ie، ‎-ur معمولاً روی پایانه تکیه دارند.",
   "opts": [
    "1. Silbe",
    "2. Silbe",
@@ -1944,7 +1944,7 @@
  "writing": {
   "task": "Sie waren auf einer Ausstellung. Schreiben Sie einen Blogbeitrag (60–100 Wörter): Wo waren Sie? Was hat Ihnen gefallen oder nicht gefallen? Verwenden Sie Wörter wie „total“, „eher“ und „nicht … sondern …“.",
   "en": "You visited an exhibition. Write a blog post (60–100 words): where were you, what did you like or dislike? Use words like total, eher and nicht … sondern ….",
-  "fa": "شما از یک نمایشگاه دیدن کرده‌اید. یک پست وبلاگی (۶۰ تا ۱۰۰ کلمه) بنویسید: کجا بودید؟ چه چیزی را دوست داشتید یا نداشتید؟ از واژه‌هایی مثل total، eher و nicht … sondern … استفاده کنید.",
+  "fa": "شما از یک نمایشگاه دیدن کرده‌اید. یک پُست وبلاگی (۶۰ تا ۱۰۰ کلمه) بنویسید: کجا بودید؟ چه چیزی را دوست داشتید یا نداشتید؟ از کلمه‌هایی مثل total، eher و nicht … sondern … استفاده کنید.",
   "min": 60,
   "max": 100,
   "model": "Gestern war ich mit meiner Schwester in der Galerie am Fluss. Die Ausstellung zeigt Bilder junger Künstler. Mir hat besonders ein großes Gemälde in Ölfarbe gefallen: Es war total bunt und hat mich zum Nachdenken angeregt. Die Skulpturen im zweiten Raum haben mich eher nicht angesprochen, denn sie waren mir zu chaotisch. Das Beste war aber nicht die Kunst, sondern das Café mit frischem Kuchen. Meine Schwester war begeistert und will nächste Woche wiederkommen. Das war ein wirklich schöner Nachmittag!",
@@ -1975,7 +1975,7 @@
   {
    "task": "Sie sind mit einem Freund im Museum. Sprechen Sie über ein Bild: Wie gefällt es Ihnen? Begründen Sie und fragen Sie nach der Meinung Ihres Freundes.",
    "en": "You are in a museum with a friend. Talk about a picture: how do you like it? Give reasons and ask for your friend's opinion.",
-   "fa": "با یک دوست در موزه هستید. دربارهٔ یک تابلو صحبت کنید: چقدر دوستش دارید؟ دلیل بیاورید و نظر دوستتان را بپرسید.",
+   "fa": "با یک دوست در موزیم هستید. دربارهٔ یک تابلو صحبت کنید: چقدر آن را دوست دارید؟ دلیل بیاورید و نظر دوستتان را بپرسید.",
    "redemittel": [
     "Das Bild gefällt mir total gut.",
     "Ich finde es eher langweilig.",
@@ -1987,7 +1987,7 @@
   {
    "task": "Sie möchten bei einem Impro-Theaterkurs mitmachen. Rufen Sie an und fragen Sie nach: Kosten, Termine, Vorkenntnisse. Fragen Sie nach, wenn Sie etwas nicht verstanden haben.",
    "en": "You want to join an improv theatre course. Phone and ask about costs, dates and prior knowledge. Ask again if you did not understand something.",
-   "fa": "می‌خواهید در یک کلاس تئاتر بداهه شرکت کنید. تماس بگیرید و دربارهٔ هزینه، زمان و پیش‌نیاز بپرسید. اگر چیزی را نفهمیدید دوباره بپرسید.",
+   "fa": "می‌خواهید در یک صنف تئاتر بداهه شرکت کنید. تماس بگیرید و دربارهٔ هزینه، وقت و شرط‌های ورود بپرسید. اگر چیزی را نفهمیدید دوباره بپرسید.",
    "redemittel": [
     "Habe ich richtig verstanden, dass …?",
     "Könnten Sie mir noch einmal erklären, wie viel …?",
@@ -2002,14 +2002,14 @@
    "en": "I did not buy the picture.",
    "fa": "من تابلو را نخریدم.",
    "note": "German negates with the separate word nicht, placed before the participle at the end. Persian adds the prefix ن- directly to the verb.",
-   "noteFa": "در آلمانی منفی‌سازی با کلمهٔ جدای nicht است که پیش از اسم‌مفعول آخر جمله می‌آید؛ در فارسی پیشوند «ن» به فعل چسبیده است."
+   "noteFa": "در آلمانی منفی‌سازی با کلمهٔ جدای nicht است که پیش از اسم مفعول در آخر جمله می‌آید؛ در دری پیشوند «ن» به فعل چسپیده است."
   },
   {
    "de": "Mit herzlichem Dank für Ihre Hilfe!",
    "en": "With heartfelt thanks for your help!",
-   "fa": "با سپاس قلبی بابت کمکتان!",
+   "fa": "با سپاس قلبی برای کمک شما!",
    "note": "The German adjective changes its ending (-em) according to case and gender even without article. In Persian the adjective follows the noun with ezafe and never changes.",
-   "noteFa": "صفت آلمانی حتی بدون حرف تعریف بر اساس حالت و جنس پایانه می‌گیرد (‎-em). در فارسی صفت با کسرهٔ اضافه بعد از اسم می‌آید و تغییر نمی‌کند."
+   "noteFa": "صفت آلمانی حتی بدون حرف تعریف بر اساس حالت و جنس پایانه می‌گیرد، مثلاً ‎-em. در دری صفت با کسرهٔ اضافه بعد از اسم می‌آید و تغییر نمی‌کند."
   }
  ]
 }

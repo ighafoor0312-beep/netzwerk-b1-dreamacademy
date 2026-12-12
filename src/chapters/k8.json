@@ -119,13 +119,13 @@
    "kh",
    "Im Krankenhaus",
    "In hospital",
-   "در بیمارستان"
+   "در شفاخانه"
   ],
   [
    "kl",
    "Kleidung und Hygiene",
    "Clothing and hygiene",
-   "لباس و بهداشت"
+   "کالا و بهداشت"
   ],
   [
    "te",
@@ -171,7 +171,7 @@
    "تلاش کردن، به خود فشار آوردن",
    "Du musst dich beim Lernen nicht so anstrengen.",
    "You don't have to exert yourself so much when studying.",
-   "لازم نیست موقع درس خواندن اینقدر به خودت فشار بیاوری."
+   "لازم نیست موقع درس خواندن این‌قدر به خودت فشار بیاوری."
   ],
   [
    "fit",
@@ -201,7 +201,7 @@
    "توصیه کردن، حدس زدن",
    "Der Arzt rät mir zu mehr Bewegung.",
    "The doctor advises me to get more exercise.",
-   "پزشک به من توصیه می‌کند بیشتر تحرک داشته باشم."
+   "داکتر به من توصیه می‌کند بیشتر تحرک داشته باشم."
   ],
   [
    "fit",
@@ -218,10 +218,10 @@
    "ein|cremen",
    "",
    "to put cream on",
-   "کرم زدن",
+   "کریم زدن",
    "Vergiss nicht, dich vor dem Strand einzucremen!",
    "Don't forget to put on sun cream before the beach!",
-   "فراموش نکن قبل از رفتن به ساحل کرم ضدآفتاب بزنی!"
+   "فراموش نکن قبل از رفتن به ساحل کریم ضدآفتاب بزنی!"
   ],
   [
    "fit",
@@ -311,7 +311,7 @@
    "خونی، نیم‌پز",
    "Mir ist das Steak zu blutig.",
    "The steak is too rare for me.",
-   "این استیک برای من خیلی نیم‌پز است."
+   "این استیک برای من بسیار نیم‌پز است."
   ],
   [
    "es",
@@ -328,7 +328,7 @@
    "eiskalt",
    "",
    "ice-cold",
-   "یخ‌زده، خیلی سرد",
+   "یخ‌زده، بسیار سرد",
    "Im Sommer trinke ich gern ein eiskaltes Wasser.",
    "In summer I like to drink an ice-cold water.",
    "در تابستان دوست دارم یک آب یخ بنوشم."
@@ -351,7 +351,7 @@
    "رنگ‌پریده",
    "Du siehst heute sehr blass aus. Bist du krank?",
    "You look very pale today. Are you ill?",
-   "امروز خیلی رنگ‌پریده به نظر می‌رسی. مریضی؟"
+   "امروز بسیار رنگ‌پریده به نظر می‌رسی. مریض هستی؟"
   ],
   [
    "koe",
@@ -361,7 +361,7 @@
    "گیج، سرگیجه‌دار",
    "Mir wird schwindelig, wenn ich zu schnell aufstehe.",
    "I get dizzy when I stand up too fast.",
-   "وقتی خیلی سریع بلند می‌شوم سرگیجه می‌گیرم."
+   "وقتی بسیار تند بلند می‌شوم سرگیجه می‌گیرم."
   ],
   [
    "koe",
@@ -391,7 +391,7 @@
    "رنج بردن (از)",
    "Meine Oma leidet an einer schweren Krankheit.",
    "My grandma suffers from a serious illness.",
-   "مادربزرگم از یک بیماری سخت رنج می‌برد."
+   "مادرکلانم از یک مریضی سخت رنج می‌برد."
   ],
   [
    "kh",
@@ -408,10 +408,10 @@
    "die Medizin",
    "Sg.",
    "medicine (science, remedy)",
-   "پزشکی، دارو",
+   "طب، دوا",
    "Meine Schwester studiert Medizin in Wien.",
    "My sister studies medicine in Vienna.",
-   "خواهرم در وین پزشکی می‌خواند."
+   "خواهرم در وین طب می‌خواند."
   ],
   [
    "kh",
@@ -428,10 +428,10 @@
    "ein|nehmen",
    "nimmt ein, nahm ein, hat eingenommen",
    "to take (medicine)",
-   "مصرف کردن (دارو)",
+   "استعمال کردن (دوا)",
    "Nehmen Sie die Tabletten bitte nach dem Essen ein.",
    "Please take the tablets after eating.",
-   "لطفاً قرص‌ها را بعد از غذا مصرف کنید."
+   "لطفاً قرص‌ها را بعد از غذا استعمال کنید."
   ],
   [
    "kh",
@@ -441,7 +441,7 @@
    "حل کردن",
    "Lösen Sie das Pulver in einem Glas Wasser auf.",
    "Dissolve the powder in a glass of water.",
-   "پودر را در یک لیوان آب حل کنید."
+   "پودر را در یک گیلاس آب حل کنید."
   ],
   [
    "kh",
@@ -451,17 +451,17 @@
    "نسخه کردن",
    "Die Ärztin hat mir ein Medikament gegen den Husten verschrieben.",
    "The doctor prescribed me a medicine for the cough.",
-   "پزشک برای سرفه‌ام دارویی تجویز کرد."
+   "داکتر برای سرفه‌ام دوایی نسخه کرد."
   ],
   [
    "kh",
    "krank|schreiben",
    "schreibt krank, schrieb krank, hat krankgeschrieben",
    "to give a sick note",
-   "گواهی استعلاجی دادن",
+   "تصدیق‌نامهٔ مریضی دادن",
    "Der Arzt hat mich für drei Tage krankgeschrieben.",
    "The doctor signed me off sick for three days.",
-   "پزشک برای سه روز استعلاجی به من داد."
+   "داکتر برای سه روز رخصتی مریضی به من داد."
   ],
   [
    "kh",
@@ -488,17 +488,17 @@
    "die Versichertenkarte",
    "-n",
    "health insurance card",
-   "کارت بیمهٔ درمانی",
+   "کارت بیمهٔ صحی",
    "Bitte vergessen Sie Ihre Versichertenkarte nicht.",
    "Please don't forget your health insurance card.",
-   "لطفاً کارت بیمهٔ درمانی‌تان را فراموش نکنید."
+   "لطفاً کارت بیمهٔ صحی‌تان را فراموش نکنید."
   ],
   [
    "kh",
    "der Klinikaufenthalt",
    "-e",
    "hospital stay",
-   "بستری شدن در بیمارستان",
+   "بستر شدن در شفاخانه",
    "Sein Klinikaufenthalt dauerte nur zwei Tage.",
    "His hospital stay lasted only two days.",
    "بستری شدنش فقط دو روز طول کشید."
@@ -508,10 +508,10 @@
    "die Entlassung",
    "-en",
    "discharge (from hospital), dismissal",
-   "ترخیص، اخراج",
+   "ترخیص، رخصت شدن",
    "Die Entlassung aus dem Krankenhaus ist morgen früh.",
    "The discharge from hospital is tomorrow morning.",
-   "ترخیص از بیمارستان فردا صبح است."
+   "ترخیص از شفاخانه فردا صبح است."
   ],
   [
    "kh",
@@ -531,7 +531,7 @@
    "ورودی اصلی",
    "Wir treffen uns am Haupteingang des Krankenhauses.",
    "We'll meet at the main entrance of the hospital.",
-   "جلوی ورودی اصلی بیمارستان همدیگر را می‌بینیم."
+   "جلوی ورودی اصلی شفاخانه همدیگر را می‌بینیم."
   ],
   [
    "kh",
@@ -571,7 +571,7 @@
    "در دسترس بودن",
    "Im Zimmer steht den Patienten ein Fernseher zur Verfügung.",
    "A television is available to the patients in the room.",
-   "در اتاق یک تلویزیون در اختیار بیماران است."
+   "در اتاق یک تلویزیون در اختیار مریضان است."
   ],
   [
    "kh",
@@ -591,7 +591,7 @@
    "ممنوع بودن",
    "Rauchen ist im ganzen Krankenhaus untersagt.",
    "Smoking is prohibited in the whole hospital.",
-   "سیگار کشیدن در سراسر بیمارستان ممنوع است."
+   "سیگار کشیدن در سراسر شفاخانه ممنوع است."
   ],
   [
    "kh",
@@ -601,7 +601,7 @@
    "هشدار دادن (دربارهٔ)",
    "Der Arzt warnt vor zu viel Stress.",
    "The doctor warns against too much stress.",
-   "پزشک نسبت به استرس زیاد هشدار می‌دهد."
+   "داکتر نسبت به استرس زیاد هشدار می‌دهد."
   ],
   [
    "kh",
@@ -618,10 +618,10 @@
    "der Bademantel",
    "¨",
    "bathrobe",
-   "حولهٔ تن‌پوش",
+   "ردای حمام",
    "Im Krankenhaus trage ich abends gern meinen Bademantel.",
    "In hospital I like to wear my bathrobe in the evening.",
-   "در بیمارستان شب‌ها دوست دارم حولهٔ تن‌پوشم را بپوشم."
+   "در شفاخانه شب‌ها دوست دارم ردای حمامم را بپوشم."
   ],
   [
    "kl",
@@ -638,10 +638,10 @@
    "der Schlafanzug",
    "¨-e",
    "pyjamas",
-   "لباس خواب، پیژامه",
+   "کالای خواب، پیژامه",
    "Mein Schlafanzug ist aus weicher Baumwolle.",
    "My pyjamas are made of soft cotton.",
-   "لباس خوابم از پنبهٔ نرم است."
+   "کالای خوابم از پنبهٔ نرم است."
   ],
   [
    "kl",
@@ -678,7 +678,7 @@
    "die Drogerie",
    "-n",
    "drugstore",
-   "داروخانهٔ لوازم بهداشتی (دروگری)",
+   "دکان لوازم بهداشتی (دروگری)",
    "In der Drogerie kaufe ich Zahnpasta und Shampoo.",
    "At the drugstore I buy toothpaste and shampoo.",
    "از دروگری خمیردندان و شامپو می‌خرم."
@@ -721,27 +721,27 @@
    "کارت هوشمند",
    "Mit der Chipkarte kann man das Telefon am Bett benutzen.",
    "With the chip card you can use the phone at the bed.",
-   "با کارت هوشمند می‌شود از تلفن کنار تخت استفاده کرد."
+   "با کارت هوشمند می‌شود از تیلفون کنار بستر استفاده کرد."
   ],
   [
    "te",
    "die Fernbedienung",
    "-en",
    "remote control",
-   "کنترل از راه دور",
+   "ریموت",
    "Wo ist denn schon wieder die Fernbedienung?",
    "Where on earth is the remote control again?",
-   "باز هم کنترل تلویزیون کجاست؟"
+   "باز هم ریموت تلویزیون کجاست؟"
   ],
   [
    "te",
    "das Festnetz",
    "Sg.",
    "landline",
-   "تلفن ثابت",
+   "تیلفون ثابت",
    "Im Zimmer gibt es nur ein Telefon fürs Festnetz.",
    "In the room there is only a phone for the landline.",
-   "در اتاق فقط یک تلفن برای خط ثابت هست."
+   "در اتاق فقط یک تیلفون برای خط ثابت هست."
   ],
   [
    "mu",
@@ -861,7 +861,7 @@
    "بدون مانع، مناسب‌سازی‌شده",
    "Das Museum ist barrierearm und hat Aufzüge.",
    "The museum is accessible and has lifts.",
-   "موزه مناسب‌سازی شده و آسانسور دارد."
+   "موزیم مناسب‌سازی شده و لفت دارد."
   ],
   [
    "or",
@@ -891,7 +891,7 @@
    "مناسب (برای)",
    "Dieser Weg ist gut für Rollstühle geeignet.",
    "This path is well suited for wheelchairs.",
-   "این مسیر برای ویلچر مناسب است."
+   "این مسیر برای چوکی چرخ‌دار مناسب است."
   ],
   [
    "or",
@@ -941,7 +941,7 @@
    "کافی",
    "Für den Test haben wir ausreichend Zeit.",
    "We have sufficient time for the test.",
-   "برای آزمون وقت کافی داریم."
+   "برای امتحان وقت کافی داریم."
   ],
   [
    "aw",
@@ -1021,7 +1021,7 @@
    "رسیدن (به)",
    "Wie gelange ich am schnellsten zum Haupteingang?",
    "How do I get to the main entrance fastest?",
-   "چطور سریع‌تر به ورودی اصلی برسم؟"
+   "چطور تندتر به ورودی اصلی برسم؟"
   ],
   [
    "aw",
@@ -1041,7 +1041,7 @@
    "اصولاً",
    "Grundsätzlich finde ich die Idee gut.",
    "In principle I think the idea is good.",
-   "اصولاً فکر می‌کنم ایده خوبی است."
+   "اصولاً فکر می‌کنم فکر خوبی است."
   ],
   [
    "aw",
@@ -1051,7 +1051,7 @@
    "چسباندن، چسبیدن",
    "Die Ärztin klebt ein Pflaster auf die Wunde.",
    "The doctor sticks a plaster on the wound.",
-   "پزشک روی زخم چسب زخم می‌چسباند."
+   "داکتر روی زخم پلستر می‌چسباند."
   ],
   [
    "aw",
@@ -1121,7 +1121,7 @@
    "با انگیزه",
    "Nach dem Konzert waren alle Schüler sehr motiviert.",
    "After the concert all pupils were very motivated.",
-   "بعد از کنسرت همهٔ دانش‌آموزان بسیار با انگیزه بودند."
+   "بعد از کنسرت همهٔ شاگردان بسیار با انگیزه بودند."
   ],
   [
    "aw",
@@ -1131,7 +1131,7 @@
    "تقاضا، پرس‌وجو",
    "Die Nachfrage nach Karten ist riesig.",
    "The demand for tickets is huge.",
-   "تقاضا برای بلیت بسیار زیاد است."
+   "تقاضا برای تکت بسیار زیاد است."
   ],
   [
    "aw",
@@ -1171,7 +1171,7 @@
    "ملاحظه، رعایت حال دیگران",
    "Im Krankenhaus muss man Rücksicht auf andere nehmen.",
    "In hospital you have to show consideration for others.",
-   "در بیمارستان باید رعایت حال دیگران را کرد."
+   "در شفاخانه باید رعایت حال دیگران را کرد."
   ],
   [
    "aw",
@@ -1211,7 +1211,7 @@
    "بررسی کردن",
    "Die Ärztin überprüft noch einmal den Blutdruck.",
    "The doctor checks the blood pressure once more.",
-   "پزشک یک بار دیگر فشار خون را بررسی می‌کند."
+   "داکتر یک بار دیگر فشار خون را بررسی می‌کند."
   ],
   [
    "aw",
@@ -1344,7 +1344,7 @@
    "tag": "zu-inf",
    "title": "nicht/kein/nur + brauchen + zu + Infinitiv",
    "en": "Brauchen with nicht, kein or nur is used like a modal verb with a negative or restricted meaning, but it takes „zu“ + infinitive. „nicht/kein brauchen zu“ = nicht müssen; „nur brauchen zu“ = nur müssen. In spoken German the „zu“ is often left out. With separable verbs: zu goes between prefix and verb (anzurufen).",
-   "fa": "فعل brauchen همراه با nicht، kein یا nur مثل یک فعل وجهی به کار می‌رود، اما با «zu» + مصدر می‌آید. «nicht/kein brauchen zu» یعنی «لازم نبودن» (nicht müssen) و «nur brauchen zu» یعنی «فقط لازم بودن». در زبان گفتاری اغلب zu حذف می‌شود. در فعل‌های جداشدنی zu بین پیشوند و ریشه می‌آید (anzurufen). در فارسی معادلش «لازم نیست ...» است.",
+   "fa": "فعل brauchen همراه با nicht، kein یا nur مثل یک فعل وجهی به کار می‌رود، اما با «zu» + مصدر می‌آید. nicht brauchen و kein brauchen یعنی «لازم نبودن»، مثل nicht müssen. nur brauchen یعنی «فقط لازم بودن». در زبان گفتاری اغلب zu حذف می‌شود. در فعل‌های جداشدنی zu بین پیشوند و ریشه می‌آید، مثل anzurufen. در دری معادلش «لازم نیست ...» است.",
    "table": {
     "head": [
      "Mit müssen",
@@ -1395,7 +1395,7 @@
    "tag": "reflexiv",
    "title": "Reflexivpronomen im Akkusativ und Dativ",
    "en": "Reflexive pronouns refer back to the subject. They are the same in Akkusativ and Dativ except for ich (mich/mir) and du (dich/dir). If a verb has a reflexive pronoun and another accusative object, the pronoun is in the Dativ: Ich wasche mich. – Ich wasche mir die Hände.",
-   "fa": "ضمیرهای بازتابی به فاعل جمله برمی‌گردند. در حالت Akkusativ و Dativ فقط برای ich (mich/mir) و du (dich/dir) فرق می‌کنند؛ بقیه یکسان‌اند. اگر فعل علاوه بر ضمیر بازتابی یک مفعول Akkusativ هم داشته باشد، ضمیر بازتابی Dativ است: Ich wasche mich. – Ich wasche mir die Hände. در فارسی از پسوند مالکیت استفاده می‌کنیم («دست‌هایم را می‌شویم»).",
+   "fa": "ضمیرهای بازتابی به فاعل جمله برمی‌گردند. در حالت Akkusativ و Dativ فقط برای ich و du فرق می‌کنند: mich/mir و dich/dir. بقیه یکسان‌اند. اگر فعل علاوه بر ضمیر بازتابی یک مفعول Akkusativ هم داشته باشد، ضمیر بازتابی Dativ است. مثال: Ich wasche mich. – Ich wasche mir die Hände. در دری از پسوند مالکیت استفاده می‌کنیم، مثل «دست‌هایم را می‌شویم».",
    "table": {
     "head": [
      "",
@@ -1431,12 +1431,12 @@
     [
      "Ich *ziehe* *mich* schnell *an*.",
      "I get dressed quickly.",
-     "سریع لباس می‌پوشم."
+     "زود کالا می‌پوشم."
     ],
     [
      "Ich *ziehe* *mir* den Pullover *an*.",
      "I put on the sweater.",
-     "پلیورم را می‌پوشم."
+     "سویترم را می‌پوشم."
     ],
     [
      "*Hast* du *dir* die Hände *gewaschen*?",
@@ -1450,7 +1450,7 @@
     ]
    ],
    "tip": "Another accusative object in the sentence? Then the reflexive pronoun is Dativ (mir, dir).",
-   "tipFa": "مفعول Akkusativ دیگری در جمله هست؟ پس ضمیر بازتابی Dativ است (mir، dir)."
+   "tipFa": "مفعول Akkusativ دیگری در جمله هست؟ پس ضمیر بازتابی Dativ است: mir، dir."
   },
   {
    "id": "g3",
@@ -1580,7 +1580,7 @@
    "en": "Fill in the words from the box.",
    "fa": "واژه‌ها را از کادر در جای خالی بنویسید.",
    "rule": "Use the article and the form that the sentence needs (nouns in the nominative, verbs in the infinitive after a modal verb).",
-   "ruleFa": "artikel و شکلی را که جمله می‌خواهد به کار ببرید (اسم‌ها اینجا Nominativ، فعل‌ها بعد از فعل وجهی مصدر).",
+   "ruleFa": "artikel و شکلی را که جمله می‌خواهد به کار ببرید. اسم‌ها اینجا Nominativ‌اند و فعل‌ها بعد از فعل وجهی مصدر می‌شوند.",
    "type": "gap",
    "bank": true,
    "lines": true,
@@ -1594,9 +1594,9 @@
    "t": "Mir geht’s nicht gut",
    "h": "Welche Aussage passt zu welcher Situation? Ordnen Sie zu.",
    "en": "Match each situation to what a doctor or nurse might say.",
-   "fa": "هر موقعیت را به جمله‌ای که پزشک یا پرستار می‌گوید وصل کنید.",
+   "fa": "هر موقعیت را به جمله‌ای که داکتر یا پرستار می‌گوید وصل کنید.",
    "rule": "Match by the key word (Kopfschmerzen → Tablette, Finger geschnitten → Pflaster).",
-   "ruleFa": "با کلمهٔ کلیدی جفت کنید (Kopfschmerzen ← Tablette، Finger geschnitten ← Pflaster).",
+   "ruleFa": "با کلمهٔ کلیدی جفت کنید: Kopfschmerzen ← Tablette، Finger geschnitten ← Pflaster.",
    "type": "match",
    "pairs": [
     [
@@ -1635,7 +1635,7 @@
    "en": "Choose the word that fits.",
    "fa": "واژهٔ مناسب را انتخاب کنید.",
    "rule": "Group words by topic (clothing, visits, technology) to find the right one.",
-   "ruleFa": "کلمه‌ها را بر اساس موضوع (لباس، ملاقات، فناوری) گروه‌بندی کنید تا درست را پیدا کنید.",
+   "ruleFa": "کلمه‌ها را بر اساس موضوع (کالا، ملاقات، فناوری) گروه‌بندی کنید تا جملهٔ درست را پیدا کنید.",
    "type": "choice",
    "text": "Im Krankenhaus gibt es feste [Besuchszeiten*|Besuchsbücher]. Die Patienten tragen oft einen [Schlafanzug*|Schlafsack] oder einen [Bademantel*|Badeanzug] und warme [Hausschuhe*|Handschuhe]. Mit der [Chipkarte*|Postkarte] kann man am Bett fernsehen und telefonieren. Wenn man Hilfe braucht, drückt man den [Alarmknopf*|Haupteingang]. Bei einem Notfall wählt man den [Notruf*|Hausflur]. Die Pfleger bitten alle, [Rücksicht*|Reklame] auf andere Patienten zu nehmen."
   },
@@ -1712,9 +1712,9 @@
    "t": "Akkusativ oder Dativ?",
    "h": "Was ist richtig? Wählen Sie.",
    "en": "Accusative (mich/dich) or dative (mir/dir)?",
-   "fa": "Akkusativ (mich/dich) یا Dativ (mir/dir)؟",
+   "fa": "Akkusativ یا Dativ؟ مثلاً mich/dich یا mir/dir.",
    "rule": "If there is another accusative object (den Pullover, die Hände, die Zähne), the reflexive pronoun is Dativ.",
-   "ruleFa": "اگر مفعول Akkusativ دیگری باشد (den Pullover، die Hände، die Zähne)، ضمیر بازتابی Dativ است.",
+   "ruleFa": "اگر مفعول Akkusativ دیگری باشد، مثل den Pullover، die Hände، die Zähne، ضمیر بازتابی Dativ است.",
    "type": "choice",
    "lines": true,
    "text": "Ich ziehe [mich*|mir] schnell an.\nIch ziehe [mir*|mich] noch die Jacke an.\nHast du [dir*|dich] die Hände gewaschen?\nWarte, ich muss [mich*|mir] noch kurz umziehen.\nDu solltest [dich*|dir] öfter ausruhen.\nIch kümmere [mich*|mir] um die Pflanzen."
@@ -1780,7 +1780,7 @@
    "en": "Match each section of the house rules to a heading. Two headings are left over.",
    "fa": "برای هر بخش از مقررات تیتر مناسب را انتخاب کنید. دو تیتر اضافه است.",
    "rule": "Find the key words (kündigen, Duschen, Essen, Rauchen) and match them with the heading.",
-   "ruleFa": "کلمه‌های کلیدی (kündigen، Duschen، Essen، Rauchen) را پیدا کنید و با تیتر جفت کنید.",
+   "ruleFa": "کلمه‌های کلیدی را پیدا کنید و با تیتر جفت کنید: kündigen، Duschen، Essen، Rauchen.",
    "type": "match",
    "long": true,
    "pairs": [
@@ -1837,7 +1837,7 @@
    "en": "Match the words with a similar meaning.",
    "fa": "کدام واژه‌ها تقریباً هم‌معنی‌اند؟ جفت کنید.",
    "rule": "Learn synonyms in pairs – you can then vary your language in writing and speaking.",
-   "ruleFa": "مترادف‌ها را جفت‌جفت یاد بگیرید؛ آن‌وقت در نوشتن و صحبت کردن می‌توانید زبانتان را متنوع کنید.",
+   "ruleFa": "مترادف‌ها را جفت‌جفت یاد بگیرید؛ آن‌گاه در نوشتن و صحبت کردن می‌توانید بیان‌تان را متنوع بسازید.",
    "type": "match",
    "pairs": [
     [
@@ -2093,7 +2093,7 @@
  "pron": {
   "title": "Aussprache: Vokallänge",
   "en": "Vowels can be long or short. A vowel is usually long before one consonant or at the end of a syllable (atmen, roh) and short before two or more consonants (blass, Schulter). Listen and decide.",
-  "fa": "مصوت‌ها در آلمانی بلند یا کوتاه‌اند. مصوت معمولاً قبل از یک همخوان یا در پایان هجا بلند است (atmen، roh) و قبل از دو یا چند همخوان کوتاه (blass، Schulter). گوش کنید و تصمیم بگیرید.",
+  "fa": "حرف‌های صدادار در آلمانی بلند یا کوتاه‌اند. حرف صدادار معمولاً قبل از یک حرف بی‌صدا یا در پایان هجا بلند است، مثل atmen و roh، و قبل از دو یا چند حرف بی‌صدا کوتاه است، مثل blass و Schulter. گوش کنید و تصمیم بگیرید.",
   "opts": [
    "lang",
    "kurz"
@@ -2195,7 +2195,7 @@
   {
    "task": "Ein Freund / Eine Freundin liegt im Krankenhaus und Sie besuchen ihn/sie. Bieten Sie Hilfe an. Er/Sie nimmt eine Hilfe an und lehnt eine andere ab. Spielen Sie das Gespräch zu zweit.",
    "en": "A friend is in hospital and you visit. Offer help; he/she accepts one offer and declines another. Role-play with a partner.",
-   "fa": "یکی از دوستانتان در بیمارستان بستری است و شما به ملاقاتش رفته‌اید. پیشنهاد کمک بدهید؛ او یکی را می‌پذیرد و دیگری را رد می‌کند. با شریک گفتگو نقش‌بازی کنید.",
+   "fa": "یکی از دوستانتان در شفاخانه بستری است و شما به ملاقاتش رفته‌اید. پیشنهاد کمک بدهید؛ او یکی را می‌پذیرد و دیگری را رد می‌کند. با هم‌صحبت‌تان نقش‌بازی کنید.",
    "redemittel": [
     "Brauchst du noch Hilfe?",
     "Kann ich noch etwas für dich tun?",
@@ -2223,14 +2223,14 @@
    "en": "You don't need to come.",
    "fa": "لازم نیست بیایی.",
    "note": "German uses brauchen with „zu“ + infinitive at the end. Persian uses an impersonal phrase („لازم نیست“) plus a subjunctive verb – there is no infinitive and no „zu“.",
-   "noteFa": "در آلمانی brauchen با «zu» + مصدر در آخر جمله می‌آید. در فارسی از عبارت بی‌شخص «لازم نیست» به‌همراه فعل التزامی استفاده می‌کنیم؛ مصدر و zu وجود ندارد."
+   "noteFa": "در آلمانی brauchen با «zu» + مصدر در آخر جمله می‌آید. در دری از عبارت بی‌شخص «لازم نیست» به‌همراه فعل التزامی استفاده می‌کنیم؛ مصدر و zu وجود ندارد."
   },
   {
    "de": "Ich putze mir die Zähne.",
    "en": "I brush my teeth.",
    "fa": "دندان‌هایم را مسواک می‌زنم.",
    "note": "German marks the owner of the body part with a dative reflexive pronoun (mir) and uses the article (die Zähne). Persian uses a possessive suffix (دندان‌هایم) and has no reflexive pronoun here.",
-   "noteFa": "در آلمانی صاحب عضو بدن با ضمیر بازتابی Dativ (mir) نشان داده می‌شود و artikel می‌آید (die Zähne). در فارسی از ضمیر ملکی پیوسته (دندان‌هایم) استفاده می‌کنیم و ضمیر بازتابی لازم نیست."
+   "noteFa": "در آلمانی صاحب عضو بدن با ضمیر بازتابی Dativ نشان داده می‌شود، مثل mir، و artikel می‌آید، مثل die Zähne. در دری از ضمیر ملکی پیوسته مثل «دندان‌هایم» استفاده می‌کنیم و ضمیر بازتابی لازم نیست."
   }
  ]
 }

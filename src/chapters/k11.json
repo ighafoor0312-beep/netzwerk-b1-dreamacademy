@@ -2,7 +2,7 @@
  "n": 11,
  "title": "Stadt, Land, Fluss",
  "titleEn": "City, country, river",
- "titleFa": "شهر، روستا، رود",
+ "titleFa": "شهر، روستا، دریا",
  "kb": [
   126,
   135
@@ -97,7 +97,7 @@
    "kh",
    "im Krankenhaus",
    "In the hospital",
-   "در بیمارستان"
+   "در شفاخانه"
   ],
   [
    "baeck",
@@ -148,30 +148,30 @@
    "der Fußgänger",
    "-",
    "pedestrian",
-   "عابر پیاده",
+   "پیاده‌رو، شخص پیاده",
    "Die Fußgänger warten an der roten Ampel.",
    "The pedestrians wait at the red light.",
-   "عابران پیاده پشت چراغ قرمز منتظر می‌ایستند."
+   "پیاده‌روان پشت چراغ سرخ منتظر می‌ایستند."
   ],
   [
    "stadt",
    "der Stadtbummel",
    "-",
    "stroll through town",
-   "گشت و گذار در شهر",
+   "سیل و گشت در شهر",
    "Nach dem Essen machen wir einen kleinen Stadtbummel.",
    "After the meal we take a little stroll through town.",
-   "بعد از غذا کمی در شهر قدم می‌زنیم و می‌گردیم."
+   "بعد از غذا کمی در شهر قدم می‌زنیم و گشت می‌کنیم."
   ],
   [
    "stadt",
    "das Schaufenster",
    "-",
    "shop window",
-   "ویترین مغازه",
+   "شیشهٔ دکان",
    "Im Schaufenster hängt ein tolles Kleid.",
    "There is a great dress in the shop window.",
-   "در ویترین مغازه یک لباس عالی آویزان است."
+   "در شیشهٔ دکان یک لباس بسیار مقبول آویزان است."
   ],
   [
    "stadt",
@@ -191,27 +191,27 @@
    "ساختمان اداری",
    "Im Bürogebäude arbeiten mehr als tausend Leute.",
    "More than a thousand people work in the office building.",
-   "در ساختمان اداری بیش از هزار نفر کار می‌کنند."
+   "در ساختمان اداری بیشتر از هزار نفر کار می‌کنند."
   ],
   [
    "stadt",
    "das Reinigungsfahrzeug",
    "-e",
    "street-cleaning vehicle",
-   "خودروی نظافت شهری",
+   "موتر پاک‌کاری شهر",
    "Früh am Morgen fährt das Reinigungsfahrzeug durch die Straßen.",
    "Early in the morning the cleaning vehicle drives through the streets.",
-   "صبح زود خودروی نظافت شهری در خیابان‌ها می‌گردد."
+   "صبح وقت موتر پاک‌کاری شهر در سرک‌ها می‌گردد."
   ],
   [
    "stadt",
    "abbiegen",
    "biegt ab, bog ab, ist abgebogen",
    "to turn (off)",
-   "پیچیدن (در خیابان)",
+   "پیچیدن (در سرک)",
    "An der Kreuzung müssen Sie links abbiegen.",
    "At the crossing you have to turn left.",
-   "سر چهارراه باید به چپ بپیچید."
+   "سر چهارراهی باید به چپ بپیچید."
   ],
   [
    "stadt",
@@ -221,7 +221,7 @@
    "سرعت، ریتم",
    "Das Tempo in der Großstadt ist mir zu hoch.",
    "The pace in the big city is too fast for me.",
-   "ریتم زندگی در شهر بزرگ برای من خیلی تند است."
+   "ریتم زندگی در شهر بزرگ برای من بسیار تیز است."
   ],
   [
    "stadt",
@@ -231,64 +231,64 @@
    "کثیفی، آلودگی",
    "Nach dem Regen liegt viel Schmutz auf der Straße.",
    "After the rain there is a lot of dirt on the street.",
-   "بعد از باران کثیفی زیادی روی خیابان است."
+   "بعد از باران کثیفی زیادی روی سرک است."
   ],
   [
    "stadt",
    "der Dreck",
    "Sg.",
    "dirt, filth",
-   "کثافت، زباله",
+   "کثافت، خاکروبه",
    "Wer macht hier den Dreck weg?",
    "Who cleans up the mess here?",
-   "چه کسی اینجا کثافت‌ها را تمیز می‌کند؟"
+   "کی اینجا کثافت‌ها را پاک می‌کند؟"
   ],
   [
    "stadt",
    "der Stadtmensch",
    "-en",
    "city person",
-   "آدمِ شهری",
+   "شهری",
    "Ich bin ein echter Stadtmensch und brauche Trubel.",
    "I am a real city person and need hustle and bustle.",
-   "من یک آدم شهری واقعی هستم و به هیاهو نیاز دارم."
+   "من یک شهری واقعی هستم و به هیاهو ضرورت دارم."
   ],
   [
    "stadt",
    "der Landmensch",
    "-en",
    "country person",
-   "آدمِ روستایی",
+   "دهاتی، روستایی",
    "Mein Onkel ist ein Landmensch und liebt die Ruhe.",
    "My uncle is a country person and loves the quiet.",
-   "دایی من آدمی روستایی است و آرامش را دوست دارد."
+   "ماما یم دهاتی است و آرامی را دوست دارد."
   ],
   [
    "stadt",
    "der/die Obdachlose",
    "-n",
    "homeless person",
-   "بی‌خانمان",
+   "بی‌خانه",
    "Im Winter bekommen Obdachlose einen Platz in der Notunterkunft.",
    "In winter homeless people get a place in the shelter.",
-   "در زمستان بی‌خانمان‌ها در پناهگاه جا می‌گیرند."
+   "در زمستان بی‌خانه‌ها در پناهگاه جا می‌گیرند."
   ],
   [
    "stadt",
    "das Freizeitangebot",
    "-e",
    "leisure activities on offer",
-   "امکانات اوقات فراغت",
+   "امکانات وقت فراغت",
    "Die Stadt hat ein großes Freizeitangebot für Jugendliche.",
    "The city has a wide range of leisure activities for young people.",
-   "شهر امکانات اوقات فراغت فراوانی برای جوانان دارد."
+   "شهر برای جوانان امکانات زیاد وقت فراغت دارد."
   ],
   [
    "stadt",
    "der Rand",
    "¨-er",
    "edge, outskirts",
-   "لبه، حاشیه",
+   "کنار، حاشیه",
    "Wir wohnen am Rand der Stadt, nahe am Wald.",
    "We live on the edge of the city, close to the forest.",
    "ما در حاشیهٔ شهر، نزدیک جنگل زندگی می‌کنیم."
@@ -298,20 +298,20 @@
    "städtisch",
    "",
    "urban, municipal",
-   "شهری، متعلق به شهرداری",
+   "شهری، متعلق به شاروالی",
    "Das städtische Schwimmbad ist im Sommer immer voll.",
    "The municipal swimming pool is always full in summer.",
-   "استخر شهرداری در تابستان همیشه شلوغ است."
+   "حوض شنای شاروالی در تابستان همیشه شلوغ است."
   ],
   [
    "stadt",
    "das Garagentor",
    "-e",
    "garage door",
-   "درِ گاراژ",
+   "دروازهٔ گاراژ",
    "Das Garagentor ist leider wieder kaputt.",
    "The garage door is broken again, unfortunately.",
-   "متأسفانه درِ گاراژ دوباره خراب است."
+   "متأسفانه دروازهٔ گاراژ دوباره خراب است."
   ],
   [
    "stadt",
@@ -321,57 +321,57 @@
    "پایین رفتن (با وسیله)",
    "Der Bus fährt langsam die steile Straße herunter.",
    "The bus slowly drives down the steep road.",
-   "اتوبوس آهسته از خیابان شیب‌دار پایین می‌رود."
+   "بس آهسته از سرک سرازیری پایین می‌رود."
   ],
   [
    "kh",
    "der Dienst",
    "-e",
    "duty, service, shift work",
-   "خدمت، شیفت کاری",
+   "وظیفه، نوبت کاری",
    "Heute habe ich Dienst bis 18 Uhr.",
    "Today I am on duty until 6 p.m.",
-   "امروز تا ساعت ۶ عصر شیفت دارم."
+   "امروز تا ساعت ۶ عصر نوبت کاری دارم."
   ],
   [
    "kh",
    "der Nachtdienst",
    "-e",
    "night duty",
-   "شیفت شب",
+   "نوبت شب",
    "Im Krankenhaus gibt es jede Woche Nachtdienst.",
    "In the hospital there is night duty every week.",
-   "در بیمارستان هر هفته شیفت شب هست."
+   "در شفاخانه هر هفته نوبت شب است."
   ],
   [
    "kh",
    "die Schicht",
    "-en",
    "shift",
-   "شیفت کاری",
+   "نوبت کاری",
    "Die Frühschicht beginnt um sechs Uhr.",
    "The early shift starts at six o'clock.",
-   "شیفت صبح ساعت شش شروع می‌شود."
+   "نوبت صبح ساعت شش آغاز می‌شود."
   ],
   [
    "kh",
    "die Frühschicht",
    "-en",
    "early shift",
-   "شیفت صبح زود",
+   "نوبت صبح وقت",
    "Nach der Frühschicht gehe ich gleich schlafen.",
    "After the early shift I go straight to bed.",
-   "بعد از شیفت صبح زود مستقیم می‌خوابم."
+   "بعد از نوبت صبح وقت مستقیم می‌خوابم."
   ],
   [
    "kh",
    "die Übergabe",
    "-n",
    "handover",
-   "تحویل (کار، شیفت)",
+   "تحویل دادن (کار، نوبت)",
    "Bei der Übergabe erzählt die Nachtschwester von den Patienten.",
    "At the handover the night nurse talks about the patients.",
-   "هنگام تحویل شیفت پرستار شب دربارهٔ بیماران توضیح می‌دهد."
+   "هنگام تحویل نوبت، نرس شب دربارهٔ مریضان معلومات می‌دهد."
   ],
   [
    "kh",
@@ -381,7 +381,7 @@
    "ناآرام، بی‌قرار",
    "Die Nacht war unruhig, viele Patienten konnten nicht schlafen.",
    "The night was restless, many patients could not sleep.",
-   "شب ناآرام بود و بسیاری از بیماران نتوانستند بخوابند."
+   "شب ناآرام بود و بسیاری از مریضان خوابیده نتوانستند."
   ],
   [
    "kh",
@@ -391,27 +391,27 @@
    "سنگین، جدی",
    "Nach dem schweren Unfall kam er sofort in die Klinik.",
    "After the serious accident he went straight to the clinic.",
-   "بعد از تصادف سنگین بلافاصله به کلینیک رفت."
+   "بعد از حادثهٔ سنگین فوراً به کلینیک رفت."
   ],
   [
    "kh",
    "einliefern",
    "liefert ein, hat eingeliefert",
    "to take (to hospital), admit",
-   "بستری کردن، به بیمارستان رساندن",
+   "بستری کردن، به شفاخانه رساندن",
    "Der Krankenwagen hat den Mann ins Krankenhaus eingeliefert.",
    "The ambulance took the man to the hospital.",
-   "آمبولانس مرد را به بیمارستان رساند."
+   "آمبولانس مرد را به شفاخانه رساند."
   ],
   [
    "kh",
    "der/die Verletzte",
    "-n",
    "injured person",
-   "مجروح",
+   "زخمی",
    "Bei dem Unfall gab es zwei Verletzte.",
    "There were two injured people in the accident.",
-   "در این تصادف دو مجروح وجود داشت."
+   "در این حادثه دو زخمی وجود داشت."
   ],
   [
    "baeck",
@@ -431,27 +431,27 @@
    "سبد",
    "Der Bäcker trägt einen Korb mit Brötchen in den Laden.",
    "The baker carries a basket of rolls into the shop.",
-   "نانوا یک سبد نان کوچک به مغازه می‌برد."
+   "نانوا یک سبد کوچک نان را به دکان می‌برد."
   ],
   [
    "baeck",
    "laden",
    "lädt, lud, hat geladen",
    "to load",
-   "بار زدن",
+   "بار کردن",
    "Die Männer laden das Brot in den Lieferwagen.",
    "The men load the bread into the delivery van.",
-   "مردها نان‌ها را در ون تحویل بار می‌زنند."
+   "مردها نان‌ها را در موتر تحویلی بار می‌کنند."
   ],
   [
    "baeck",
    "konzentriert",
    "",
    "concentrated, focused",
-   "با تمرکز",
+   "با توجه کامل",
    "Der Bäcker arbeitet ganz konzentriert an der Torte.",
    "The baker works with full concentration on the cake.",
-   "نانوا با تمرکز کامل روی کیک کار می‌کند."
+   "نانوا با توجه کامل روی کیک کار می‌کند."
   ],
   [
    "rank",
@@ -461,7 +461,7 @@
    "رتبه‌بندی",
    "Im Ranking steht Wien auf dem ersten Platz.",
    "Vienna is in first place in the ranking.",
-   "در رتبه‌بندی وین در جایگاه اول است."
+   "در رتبه‌بندی، وین در جایگاه اول است."
   ],
   [
    "rank",
@@ -471,7 +471,7 @@
    "متخصصان",
    "Fachleute haben die Lebensqualität in vielen Städten verglichen.",
    "Experts have compared the quality of life in many cities.",
-   "متخصصان کیفیت زندگی را در شهرهای زیادی مقایسه کرده‌اند."
+   "متخصصان کیفیت زندگی را در شهرهای زیاد مقایسه کرده‌اند."
   ],
   [
    "rank",
@@ -481,7 +481,7 @@
    "در اولویت بودن",
    "Bei der Wohnungssuche steht für mich der Preis im Vordergrund.",
    "When looking for a flat, the price is my main focus.",
-   "در جست‌وجوی خانه، قیمت برای من در اولویت است."
+   "در جست‌وجوی خانه، قیمت برایم در اولویت است."
   ],
   [
    "rank",
@@ -491,17 +491,17 @@
    "مرکز، کانون توجه",
    "Im Mittelpunkt der Studie steht die Lebensqualität.",
    "The focus of the study is quality of life.",
-   "محور این پژوهش کیفیت زندگی است."
+   "محور این تحقیق کیفیت زندگی است."
   ],
   [
    "rank",
    "abhängen",
    "hängt ab, hing ab, hat abgehangen",
    "to depend (on)",
-   "بستگی داشتن (به)",
+   "وابسته بودن (به)",
    "Meine Wahl hängt vom Gehalt ab.",
    "My choice depends on the salary.",
-   "انتخاب من به حقوق بستگی دارد."
+   "انتخاب من به معاش وابسته است."
   ],
   [
    "rank",
@@ -511,7 +511,7 @@
    "در نظر گرفتن",
    "Bei der Planung muss man alle Wünsche berücksichtigen.",
    "In the planning you have to take all wishes into account.",
-   "در برنامه‌ریزی باید همهٔ خواسته‌ها را در نظر گرفت."
+   "در پلان‌گذاری باید همهٔ خواسته‌ها را در نظر گرفت."
   ],
   [
    "rank",
@@ -528,20 +528,20 @@
    "betreffen",
    "betrifft, betraf, hat betroffen",
    "to affect, to concern",
-   "مربوط بودن به، تحت تأثیر قرار دادن",
+   "مربوط بودن به، شامل شدن",
    "Die neue Regel betrifft alle Autofahrer.",
    "The new rule affects all drivers.",
-   "قانون جدید همهٔ رانندگان را شامل می‌شود."
+   "قانون جدید همهٔ دریورها را شامل می‌شود."
   ],
   [
    "lq",
    "die Work-Life-Balance",
    "Sg.",
    "work-life balance",
-   "تعادل کار و زندگی",
+   "توازن کار و زندگی",
    "Eine gute Work-Life-Balance ist mir wichtiger als viel Geld.",
    "A good work-life balance is more important to me than a lot of money.",
-   "تعادل خوب بین کار و زندگی برایم از پول زیاد مهم‌تر است."
+   "توازن خوب بین کار و زندگی برایم از پول زیاد مهم‌تر است."
   ],
   [
    "lq",
@@ -561,7 +561,7 @@
    "عدالت جنسیتی",
    "Gender-Gerechtigkeit zeigt sich auch beim Gehalt.",
    "Gender equality also shows in pay.",
-   "عدالت جنسیتی در حقوق هم دیده می‌شود."
+   "عدالت جنسیتی در معاش هم دیده می‌شود."
   ],
   [
    "lq",
@@ -571,37 +571,37 @@
    "تنوع",
    "Die Diversität macht unsere Stadt interessant.",
    "Diversity makes our city interesting.",
-   "تنوع، شهر ما را جذاب می‌کند."
+   "تنوع، شهر ما را جذاب می‌سازد."
   ],
   [
    "lq",
    "das Gesundheitssystem",
    "-e",
    "health system",
-   "نظام سلامت",
+   "نظام صحی",
    "Das Gesundheitssystem ist in der Schweiz sehr gut.",
    "The health system in Switzerland is very good.",
-   "نظام سلامت در سوئیس بسیار خوب است."
+   "نظام صحی در سویس بسیار خوب است."
   ],
   [
    "lq",
    "die Kinderbetreuung",
    "Sg.",
    "childcare",
-   "مراقبت از کودک",
+   "مراقبت از طفل",
    "Ohne Kinderbetreuung kann ich nicht arbeiten.",
    "Without childcare I cannot work.",
-   "بدون مراقبت از کودک نمی‌توانم کار کنم."
+   "بدون مراقبت از طفل کار کرده نمی‌توانم."
   ],
   [
    "lq",
    "die Elternzeit",
    "Sg.",
    "parental leave",
-   "مرخصی والدین",
+   "رخصتی والدین",
    "Mein Mann nimmt zwei Monate Elternzeit.",
    "My husband is taking two months of parental leave.",
-   "شوهرم دو ماه مرخصی والدین می‌گیرد."
+   "شوهرم دو ماه رخصتی والدین می‌گیرد."
   ],
   [
    "lq",
@@ -621,17 +621,17 @@
    "بیکاری",
    "In manchen Regionen ist die Arbeitslosigkeit hoch.",
    "In some regions unemployment is high.",
-   "در برخی مناطق بیکاری زیاد است."
+   "در بعضی ساحه‌ها بیکاری زیاد است."
   ],
   [
    "lq",
    "die Hochschule",
    "-n",
    "university, college",
-   "دانشگاه، مؤسسهٔ آموزش عالی",
+   "پوهنتون، مؤسسهٔ تحصیلات عالی",
    "Die Hochschule liegt mitten in der Stadt.",
    "The university is right in the middle of the city.",
-   "دانشگاه درست در مرکز شهر است."
+   "پوهنتون درست در مرکز شهر است."
   ],
   [
    "lq",
@@ -641,7 +641,7 @@
    "دسترسی",
    "Alle Bürger brauchen Zugang zu sauberem Wasser.",
    "All citizens need access to clean water.",
-   "همهٔ شهروندان به آب سالم دسترسی لازم دارند."
+   "همهٔ شهروندان به آب صحی دسترسی لازم دارند."
   ],
   [
    "lq",
@@ -651,7 +651,7 @@
    "تعیین کردن",
    "Die Stadt hat neue Regeln für den Verkehr festgelegt.",
    "The city has set new rules for traffic.",
-   "شهر قوانین تازه‌ای برای ترافیک تعیین کرده است."
+   "شهر برای ترافیک قوانین تازه تعیین کرده است."
   ],
   [
    "lq",
@@ -681,17 +681,17 @@
    "بودجه",
    "Das Budget für den Spielplatz ist leider zu klein.",
    "The budget for the playground is unfortunately too small.",
-   "بودجه برای زمین بازی متأسفانه خیلی کم است."
+   "بودجه برای میدان بازی متأسفانه بسیار کم است."
   ],
   [
    "proj",
    "der Wohnbau",
    "Sg.",
    "housing construction",
-   "ساخت مسکن",
+   "ساختمان‌سازی مسکن",
    "Der Wohnbau soll in den nächsten Jahren gefördert werden.",
    "Housing construction is to be promoted in the coming years.",
-   "قرار است ساخت مسکن در سال‌های آینده تشویق شود."
+   "قرار است ساختمان‌سازی مسکن در سال‌های آینده تشویق شود."
   ],
   [
    "proj",
@@ -701,17 +701,17 @@
    "بازسازی، تغییر ساختار ساختمان",
    "Wegen des Umbaus ist die Bibliothek geschlossen.",
    "The library is closed because of the conversion.",
-   "به دلیل بازسازی کتابخانه تعطیل است."
+   "به دلیل بازسازی، کتابخانه بسته است."
   ],
   [
    "proj",
    "die Renovierung",
    "-en",
    "renovation",
-   "نوسازی، تعمیرات اساسی",
+   "نوسازی، ترمیم اساسی",
    "Die Renovierung des Rathauses dauert ein Jahr.",
    "The renovation of the town hall takes a year.",
-   "نوسازی شهرداری یک سال طول می‌کشد."
+   "نوسازی شاروالی یک سال را در بر می‌گیرد."
   ],
   [
    "proj",
@@ -728,10 +728,10 @@
    "die Kita",
    "-s",
    "day-care centre",
-   "مهدکودک",
+   "کودکستان",
    "Unsere Kita öffnet schon um sieben Uhr.",
    "Our day-care centre opens as early as seven o'clock.",
-   "مهدکودک ما از ساعت هفت باز می‌شود."
+   "کودکستان ما از ساعت هفت باز می‌شود."
   ],
   [
    "disk",
@@ -741,7 +741,7 @@
    "بحث، گفت‌وگو",
    "Die Diskussion über den Verkehr dauerte zwei Stunden.",
    "The discussion about traffic lasted two hours.",
-   "بحث دربارهٔ ترافیک دو ساعت طول کشید."
+   "بحث دربارهٔ ترافیک دو ساعت را در بر گرفت."
   ],
   [
    "disk",
@@ -771,7 +771,7 @@
    "نادیده گرفتن",
    "Wir dürfen die Kosten nicht außer Acht lassen.",
    "We must not disregard the costs.",
-   "نباید هزینه‌ها را نادیده بگیریم."
+   "نباید مصارف را نادیده بگیریم."
   ],
   [
    "disk",
@@ -781,7 +781,7 @@
    "میانجی‌گری کردن",
    "Bei Streit versucht Jana immer zu vermitteln.",
    "In an argument Jana always tries to mediate.",
-   "وقتی دعوا می‌شود جانا همیشه سعی می‌کند میانجی‌گری کند."
+   "وقتی جنجال می‌شود، جانا همیشه می‌کوشد میانجی‌گری کند."
   ],
   [
    "disk",
@@ -791,7 +791,7 @@
    "حرف کسی را قطع کردن",
    "Bitte unterbrechen Sie mich nicht ständig.",
    "Please don't keep interrupting me.",
-   "لطفاً مدام حرف مرا قطع نکنید."
+   "لطفاً پیهم حرف مرا قطع نکنید."
   ],
   [
    "disk",
@@ -811,17 +811,17 @@
    "ادامه دادن",
    "Nach der Pause setzen wir die Diskussion fort.",
    "After the break we continue the discussion.",
-   "بعد از استراحت بحث را ادامه می‌دهیم."
+   "بعد از وقفه بحث را ادامه می‌دهیم."
   ],
   [
    "kenn",
    "der Tourismus",
    "Sg.",
    "tourism",
-   "گردشگری",
+   "سیاحت",
    "Der Tourismus ist für die Stadt sehr wichtig.",
    "Tourism is very important for the city.",
-   "گردشگری برای این شهر بسیار مهم است."
+   "سیاحت برای این شهر بسیار مهم است."
   ],
   [
    "kenn",
@@ -831,7 +831,7 @@
    "گشت شهری",
    "Wir machen eine Rundfahrt mit dem Doppeldeckerbus.",
    "We take a tour on the double-decker bus.",
-   "با اتوبوس دو طبقه یک گشت شهری می‌کنیم."
+   "با بس دو منزله یک گشت شهری می‌کنیم."
   ],
   [
    "kenn",
@@ -841,7 +841,7 @@
    "دور زدن، گشتن (با وسیله)",
    "Wir sind den ganzen Nachmittag in der Stadt rumgefahren.",
    "We drove around the city all afternoon.",
-   "تمام بعدازظهر در شهر گشتیم."
+   "تمام بعد از چاشت در شهر گشتیم."
   ],
   [
    "kenn",
@@ -858,20 +858,20 @@
    "das Denkmal",
    "¨-er",
    "monument",
-   "بنای یادبود",
+   "یادگار، بنای یادبود",
    "Vor dem Rathaus steht ein altes Denkmal.",
    "There is an old monument in front of the town hall.",
-   "جلوی شهرداری یک بنای یادبود قدیمی است."
+   "جلوی شاروالی یک یادگار قدیمی است."
   ],
   [
    "kenn",
    "die Fassade",
    "-n",
    "facade",
-   "نما (ساختمان)",
+   "نمای ساختمان",
    "Die Fassade des Hauses ist bunt bemalt.",
    "The facade of the house is painted in bright colours.",
-   "نمای این خانه رنگارنگ نقاشی شده است."
+   "نمای این خانه رنگارنگ رنگ شده است."
   ],
   [
    "kenn",
@@ -881,7 +881,7 @@
    "کوچه",
    "In den engen Gassen der Altstadt kann man sich leicht verlaufen.",
    "In the narrow lanes of the old town it is easy to get lost.",
-   "در کوچه‌های باریک شهر قدیمی راحت می‌شود گم شد."
+   "در کوچه‌های باریک شهر قدیمی به آسانی می‌شود گم شد."
   ],
   [
    "kenn",
@@ -891,7 +891,7 @@
    "باریک",
    "Die Straße ist so schmal, dass kein Bus durchfährt.",
    "The street is so narrow that no bus can get through.",
-   "خیابان آن‌قدر باریک است که هیچ اتوبوسی رد نمی‌شود."
+   "سرک آن‌قدر باریک است که هیچ بس گذشته نمی‌تواند."
   ],
   [
    "kenn",
@@ -901,7 +901,7 @@
    "درست در میان",
    "Unser Hotel liegt mittendrin, direkt am Marktplatz.",
    "Our hotel is right in the middle, directly on the market square.",
-   "هتل ما درست در میانهٔ شهر، کنار میدان بازار است."
+   "هوتل ما درست در میانهٔ شهر، کنار میدان بازار است."
   ],
   [
    "kenn",
@@ -921,7 +921,7 @@
    "دور تا دور",
    "Um die Altstadt herum gibt es viele Parks.",
    "There are many parks around the old town.",
-   "دور تا دور شهر قدیمی پارک‌های زیادی هست."
+   "دور تا دور شهر قدیمی پارک‌های زیاد است."
   ],
   [
    "kenn",
@@ -931,7 +931,7 @@
    "جاری بودن",
    "Durch die Stadt fließt ein kleiner Fluss.",
    "A small river flows through the city.",
-   "یک رود کوچک از میان شهر می‌گذرد."
+   "یک دریای کوچک از میان شهر می‌گذرد."
   ],
   [
    "kenn",
@@ -951,7 +951,7 @@
    "بالا رفتن",
    "Wir sind auf den Turm gestiegen und hatten einen tollen Blick.",
    "We climbed up the tower and had a great view.",
-   "از برج بالا رفتیم و منظرهٔ عالی‌ای داشتیم."
+   "از برج بالا رفتیم و منظرهٔ بسیار خوب داشتیم."
   ],
   [
    "kenn",
@@ -961,17 +961,17 @@
    "بالا رفتن (با وسیله)",
    "Mit der Seilbahn kann man auf den Berg raufahren.",
    "You can go up the mountain by cable car.",
-   "با تله‌کابین می‌شود بالای کوه رفت."
+   "با تیلی‌کابین می‌شود بالای کوه رفت."
   ],
   [
    "kenn",
    "rollen",
    "rollt, ist gerollt",
    "to roll, to glide",
-   "غلتیدن، (با چرخ) رفتن",
+   "چرخیدن، با چرخ رفتن",
    "Mit dem Fahrrad rollen wir gemütlich durch die Stadt.",
    "We roll leisurely through the city by bike.",
-   "با دوچرخه آرام در شهر می‌چرخیم."
+   "با بایسکل آهسته در شهر می‌چرخیم."
   ],
   [
    "kenn",
@@ -981,37 +981,37 @@
    "بومی، اهل محل",
    "Die Einheimischen kennen die besten Restaurants.",
    "The locals know the best restaurants.",
-   "اهالی محل بهترین رستوران‌ها را می‌شناسند."
+   "اهالی محل بهترین رستورانت‌ها را می‌شناسند."
   ],
   [
    "kenn",
    "der Dialekt",
    "-e",
    "dialect",
-   "گویش",
+   "لهجه",
    "In Zürich sprechen die Leute einen starken Dialekt.",
    "People in Zurich speak a strong dialect.",
-   "مردم زوریخ با گویش غلیظی صحبت می‌کنند."
+   "مردم زوریخ با لهجهٔ غلیظ صحبت می‌کنند."
   ],
   [
    "kenn",
    "das Billett",
    "-s",
    "ticket (Swiss German)",
-   "بلیت (به لهجهٔ سوئیسی)",
+   "تکت (در لهجهٔ سویسی)",
    "Ich habe mein Billett für die Tram schon gekauft.",
    "I have already bought my ticket for the tram.",
-   "بلیت تراموا را قبلاً خریده‌ام."
+   "تکت تراموای را قبلاً خریده‌ام."
   ],
   [
    "kenn",
    "das Velo",
    "-s",
    "bicycle (Swiss German)",
-   "دوچرخه (به لهجهٔ سوئیسی)",
+   "بایسکل (در لهجهٔ سویسی)",
    "In Zürich kann man ein Velo mieten.",
    "In Zurich you can rent a bicycle.",
-   "در زوریخ می‌شود دوچرخه کرایه کرد."
+   "در زوریخ می‌شود بایسکل کرایه کرد."
   ],
   [
    "andere",
@@ -1021,7 +1021,7 @@
    "راه افتادن",
    "Wir machen uns um acht Uhr auf den Weg zum Bahnhof.",
    "We set off for the station at eight o'clock.",
-   "ساعت هشت به سمت ایستگاه راه می‌افتیم."
+   "ساعت هشت به طرف ایستگاه راه می‌افتیم."
   ],
   [
    "andere",
@@ -1031,7 +1031,7 @@
    "داخل رفتن",
    "Wollen wir in das neue Café hineingehen?",
    "Shall we go into the new cafe?",
-   "بریم داخل کافهٔ جدید؟"
+   "بیایید به کافهٔ جدید داخل شویم؟"
   ],
   [
    "andere",
@@ -1048,20 +1048,20 @@
    "der Sozialarbeiter",
    "-",
    "social worker (m.)",
-   "مددکار اجتماعی",
+   "کارمند خدمات اجتماعی",
    "Der Sozialarbeiter hilft Familien mit Problemen.",
    "The social worker helps families with problems.",
-   "مددکار اجتماعی به خانواده‌های دارای مشکل کمک می‌کند."
+   "کارمند خدمات اجتماعی به خانواده‌های دارای مشکل کمک می‌کند."
   ],
   [
    "andere",
    "der Flüchtling",
    "-e",
    "refugee",
-   "پناهنده",
+   "مهاجر، پناهنده",
    "Die Stadt hat viele Flüchtlinge aufgenommen.",
    "The city has taken in many refugees.",
-   "شهر پناهندگان زیادی پذیرفته است."
+   "شهر مهاجران زیاد را پذیرفته است."
   ],
   [
    "andere",
@@ -1078,10 +1078,10 @@
    "irgendein, irgendeine, irgendwelche",
    "",
    "any, some … or other",
-   "هر، یک … (نامشخص)",
+   "هر، یک … (نامعلوم)",
    "Hast du irgendeine Idee für das Wochenende?",
    "Do you have any idea for the weekend?",
-   "برای آخر هفته هیچ ایده‌ای داری؟"
+   "برای آخر هفته کدام فکری داری؟"
   ],
   [
    "andere",
@@ -1091,14 +1091,14 @@
    "ظاهراً",
    "Anscheinend ist der Bus schon abgefahren.",
    "Apparently the bus has already left.",
-   "ظاهراً اتوبوس قبلاً رفته است."
+   "ظاهراً بس قبلاً رفته است."
   ],
   [
    "andere",
    "eindeutig",
    "",
    "clear, unambiguous",
-   "روشن، بی‌تردید",
+   "روشن، بی‌شک",
    "Das Ergebnis der Umfrage ist eindeutig.",
    "The result of the survey is clear.",
    "نتیجهٔ نظرسنجی کاملاً روشن است."
@@ -1177,7 +1177,7 @@
    "tag": "pronomen",
    "title": "Artikelwörter als Pronomen",
    "en": "Instead of repeating a noun you can use the article word on its own as a pronoun: ein-, kein-, mein- (and welche- in the plural). Nominative and accusative neuter get the ending -s (eins, keins, meins), masculine nominative -er (einer), masculine accusative -en (einen); feminine and plural take -e. In the dative you use the normal article-word endings (einem, einer). In the plural, 'welche' replaces the positive ein- (Hier gibt es welche), and 'keine' is the negative.",
-   "fa": "برای تکرار نکردن اسم، حرف تعریف/ملکی را به‌تنهایی به‌صورت ضمیر به کار می‌بریم: ein-، kein-، mein- (و در جمع welche). در حالت فاعلی و مفعولی خنثی پایان -s می‌گیرد (eins، keins، meins)، در حالت فاعلی مذکر -er (einer) و در مفعولی مذکر -en (einen)؛ مؤنث و جمع با -e. در حالت را (Dativ) همان پایان‌های معمولی (einem، einer) است. در جمع، «welche» جای ein- مثبت را می‌گیرد (Hier gibt es welche) و «keine» منفی است. در فارسی چنین چیزی نیست و فقط می‌گوییم «یکی»، «هیچ‌کدام».",
+   "fa": "برای تکرار نکردن اسم، حرف تعریف یا ملکی را به‌تنهایی به‌حیث ضمیر به کار می‌بریم: ein-، kein-، mein- و در جمع welche. در حالت فاعلی و مفعولی خنثی پایان -s می‌گیرد: eins، keins، meins. در حالت فاعلی مذکر -er می‌گیرد: einer، و در مفعولی مذکر -en: einen. مؤنث و جمع با -e می‌آید. در حالت Dativ همان پایان‌های معمولی را دارد: einem، einer. در جمع، «welche» جای ein- مثبت را می‌گیرد، مثلاً Hier gibt es welche، و «keine» منفی است. در دری چنین چیزی نیست و فقط می‌گوییم «یکی»، «هیچ‌کدام».",
    "table": {
     "head": [
      "",
@@ -1214,22 +1214,22 @@
     [
      "Brauchst du einen Stift? – Nein, ich habe schon *einen*.",
      "Do you need a pen? – No, I already have one.",
-     "قلم لازم داری؟ – نه، خودم یکی دارم."
+     "قلم ضرورت داری؟ – نه، خودم یکی دارم."
     ],
     [
      "Hast du ein Fahrrad? – Nein, leider *keins*.",
      "Do you have a bike? – No, unfortunately none.",
-     "دوچرخه داری؟ – نه، متأسفانه ندارم."
+     "بایسکل داری؟ – نه، متأسفانه ندارم."
     ],
     [
      "Gibt es hier Cafés? – Ja, hier gibt es *welche*.",
      "Are there cafes here? – Yes, there are some here.",
-     "اینجا کافه هست؟ – بله، چندتا هست."
+     "اینجا کافه است؟ – بلی، چند تا است."
     ],
     [
      "Ist das dein Schirm? – Ja, das ist *meiner*.",
      "Is that your umbrella? – Yes, it is mine.",
-     "این چتر توست؟ – بله، مال من است."
+     "این چتر تو است؟ – بلی، از من است."
     ]
    ],
    "tip": "The ending of the pronoun copies the article of the noun it replaces: der -> -er, das -> -s, die -> -e.",
@@ -1240,7 +1240,7 @@
    "tag": "pronomen",
    "title": "irgendein-/-eine/-welche",
    "en": "irgend- makes something indefinite: 'any … at all, some … or other'. As an article word it behaves like ein/eine in the singular (irgendein Café, irgendeine Kneipe) and like 'welche' in the plural (irgendwelche Läden). As a pronoun it stands alone with the endings of the pronouns (irgendeins, irgendeinen, irgendwelche).",
-   "fa": "irgend- چیزی را نامشخص می‌کند: «هر … ، یک … (مهم نیست کدام)». به‌عنوان حرف تعریف در مفرد مثل ein/eine می‌شود (irgendein Café، irgendeine Kneipe) و در جمع مثل welche (irgendwelche Läden). به‌عنوان ضمیر تنها می‌آید و پایان ضمیرها را می‌گیرد (irgendeins، irgendeinen، irgendwelche).",
+   "fa": "irgend- چیزی را نامعلوم می‌سازد: «هر …، یک … (مهم نیست کدام)». به‌حیث حرف تعریف در مفرد مثل ein/eine می‌شود: irgendein Café، irgendeine Kneipe. در جمع مثل welche می‌شود: irgendwelche Läden. به‌حیث ضمیر تنها می‌آید و پایان ضمیرها را می‌گیرد: irgendeins، irgendeinen، irgendwelche.",
    "table": {
     "head": [
      "",
@@ -1282,12 +1282,12 @@
     [
      "Hast du *irgendeine* Idee für heute Abend?",
      "Do you have any idea for this evening?",
-     "برای امشب ایده‌ای داری؟"
+     "برای امشب کدام فکری داری؟"
     ],
     [
      "Gibt es hier *irgendwelche* Läden? – Ja, *irgendwelche* gibt es immer.",
      "Are there any shops here? – Yes, there are always some.",
-     "اینجا مغازه‌ای هست؟ – بله، همیشه یکی دو تا هست."
+     "اینجا دکانی است؟ – بلی، همیشه یکی دو تا است."
     ]
    ],
    "tip": "Singular: irgend + ein/eine. Plural: irgend + welche.",
@@ -1298,7 +1298,7 @@
    "tag": "adjektiv",
    "title": "Adjektive als Nomen",
    "en": "Many adjectives and participles can be used as nouns: der Obdachlose, die Angestellte, der/die Verletzte. They are written with a capital letter but keep the ending of an adjective, which depends on the article and the case: der Angestellte, ein Angestellter, die Angestellten, Angestellte (plural without article). In dictionaries they are listed with der/die.",
-   "fa": "بسیاری از صفت‌ها و اسم‌مفعول‌ها اسم می‌شوند: der Obdachlose، die Angestellte، der/die Verletzte. با حرف بزرگ نوشته می‌شوند ولی پایان صفت را حفظ می‌کنند که به حرف تعریف و حالت دستوری بستگی دارد: der Angestellte، ein Angestellter، die Angestellten، Angestellte (جمع بدون حرف تعریف). در فرهنگ لغت با der/die آمده‌اند.",
+   "fa": "بسیاری از صفت‌ها و اسم‌مفعول‌ها اسم می‌شوند: der Obdachlose، die Angestellte، der/die Verletzte. با حرف بزرگ نوشته می‌شوند، ولی پایان صفت را نگه می‌دارند که به حرف تعریف و حالت دستوری وابسته است: der Angestellte، ein Angestellter، die Angestellten، Angestellte در جمع بدون حرف تعریف. در قاموس با der/die می‌آیند.",
    "table": {
     "head": [
      "",
@@ -1332,7 +1332,7 @@
     [
      "Der *Verletzte* wurde ins Krankenhaus gebracht.",
      "The injured man was taken to hospital.",
-     "مرد مجروح به بیمارستان برده شد."
+     "مرد زخمی به شفاخانه برده شد."
     ],
     [
      "Ich habe gestern einen *Bekannten* getroffen.",
@@ -1342,33 +1342,33 @@
     [
      "Viele *Jugendliche* wünschen sich mehr Angebote.",
      "Many young people wish for more activities.",
-     "بسیاری از جوانان خواهان امکانات بیشتری هستند."
+     "بسیاری از جوانان امکانات بیشتر می‌خواهند."
     ],
     [
      "Die *Angestellten* der Bäckerei beginnen um vier.",
      "The bakery's employees start at four.",
-     "کارکنان نانوایی ساعت چهار شروع می‌کنند."
+     "کارکنان نانوایی ساعت چهار آغاز می‌کنند."
     ]
    ],
    "tip": "Treat them exactly like an adjective in front of a noun that is simply left out (der kranke Mann -> der Kranke).",
-   "tipFa": "با آن‌ها مثل صفتی رفتار کنید که اسمش حذف شده (der kranke Mann ← der Kranke)."
+   "tipFa": "با آن‌ها مثل صفتی رفتار کنید که اسمش حذف شده است: der kranke Mann ← der Kranke."
   },
   {
    "id": "g4",
    "tag": "relativ",
    "title": "Relativsätze mit was und wo",
    "en": "The relative pronoun 'was' refers to a whole clause or to pronouns like alles, etwas, nichts, das, and to superlatives like das Beste: Alles, was ich brauche, gibt es hier. 'wo' refers to places (instead of in dem / in der): Die Stadt, wo ich wohne, ist klein. The verb stands at the end of the relative clause and the clause is separated by commas.",
-   "fa": "ضمیر موصولی «was» به کل یک جمله یا به ضمیرهایی مثل alles، etwas، nichts، das و صفت عالی مثل das Beste برمی‌گردد: Alles, was ich brauche, gibt es hier. «wo» به مکان برمی‌گردد (به‌جای in dem / in der): Die Stadt, wo ich wohne, ist klein. فعل در آخر جملهٔ موصولی می‌آید و با ویرگول جدا می‌شود. در فارسی هر دو با «که» ساخته می‌شوند.",
+   "fa": "ضمیر موصولی «was» به یک جملهٔ کامل یا به ضمیرهایی مثل alles، etwas، nichts، das و صفت عالی مثل das Beste برمی‌گردد: Alles, was ich brauche, gibt es hier. «wo» به مکان برمی‌گردد و به‌جای in dem / in der می‌آید: Die Stadt, wo ich wohne, ist klein. فعل در آخر جملهٔ موصولی می‌آید و با ویرگول جدا می‌شود. در دری هر دو با «که» ساخته می‌شوند.",
    "examples": [
     [
      "Hier gibt es viele Parks, *was* ich toll *finde*.",
      "There are many parks here, which I think is great.",
-     "اینجا پارک‌های زیادی هست که به نظرم عالی است."
+     "اینجا پارک‌های زیاد است که به نظرم بسیار خوب است."
     ],
     [
      "Alles, *was* man zum Leben *braucht*, gibt es hier.",
      "Everything you need to live is here.",
-     "هرچه برای زندگی لازم است اینجا هست."
+     "هرچه برای زندگی ضرور است اینجا است."
     ],
     [
      "Hamburg ist eine Stadt, *wo* ich gern *wohnen würde*.",
@@ -1382,7 +1382,7 @@
     ]
    ],
    "tip": "was after alles / etwas / nichts / das / a whole sentence; wo after a place.",
-   "tipFa": "was بعد از alles / etwas / nichts / das / کل جمله؛ wo بعد از مکان."
+   "tipFa": "was بعد از alles / etwas / nichts / das / جملهٔ کامل؛ wo بعد از مکان."
   }
  ],
  "redemittel": [
@@ -1441,9 +1441,9 @@
    "t": "Leben in der Stadt",
    "h": "Ergänzen Sie die Wörter aus dem Kasten.",
    "en": "Fill in the words from the box.",
-   "fa": "واژه‌ها را از کادر در جای خالی بنویسید.",
+   "fa": "واژه‌ها را از چوکات در جاهای خالی بنویسید.",
    "rule": "Match the word to the context: people on foot are Fußgänger, the speed limit is a Tempo, the noise level is Lärm.",
-   "ruleFa": "واژه را با بافت جمله جور کنید: کسی که پیاده است Fußgänger، سرعت مجاز Tempo و سروصدا Lärm است.",
+   "ruleFa": "واژه را با متن جمله جور کنید: کسی که پیاده است Fußgänger، سرعت مجاز Tempo و سروصدا Lärm است.",
    "type": "gap",
    "bank": true,
    "text": "Auf dem Marktplatz sind viele {Fußgänger} unterwegs. In der Innenstadt ist das {Tempo} der Autos begrenzt. Samstags machen wir oft einen {Stadtbummel} und schauen uns die {Schaufenster} an. In meinem Viertel gibt es viel {Lärm}, weil die Straße so breit ist. Mein Büro ist in einem großen {Bürogebäude}. Wer morgens den {Schmutz} wegmacht, ist das {Reinigungsfahrzeug}."
@@ -1458,7 +1458,7 @@
    "en": "Match the noun phrase with the verb that goes with it.",
    "fa": "گروه اسمی را با فعل مناسب جور کنید.",
    "rule": "Verbs and nouns form fixed partnerships; learn them together (eine Wohnung suchen, ein Haus renovieren).",
-   "ruleFa": "فعل و اسم همنشین ثابتی دارند؛ آن‌ها را با هم یاد بگیرید (eine Wohnung suchen، ein Haus renovieren).",
+   "ruleFa": "فعل و اسم همراه ثابتی دارند؛ آن‌ها را با هم یاد بگیرید: eine Wohnung suchen، ein Haus renovieren.",
    "type": "match",
    "pairs": [
     [
@@ -1496,9 +1496,9 @@
    "t": "Im Rathaus",
    "h": "Wohin gehen Sie? Ordnen Sie jeder Situation das richtige Amt zu. Zwei Ämter bleiben übrig.",
    "en": "Which office do you go to? Match each situation with the right office. Two offices are left over.",
-   "fa": "برای هر وضعیت اداره‌ای مناسب را انتخاب کنید. دو اداره اضافه است.",
+   "fa": "برای هر وضعیت اداره مناسب را انتخاب کنید. دو اداره اضافی است.",
    "rule": "Look for the key noun in each situation (Hund, Umzug, Fahrrad, Kind) and find the matching responsibility on the sign.",
-   "ruleFa": "در هر وضعیت دنبال اسم کلیدی بگردید (Hund، Umzug، Fahrrad، Kind) و مسئولیت متناسب را روی تابلو پیدا کنید.",
+   "ruleFa": "در هر وضعیت دنبال اسم کلیدی بگردید: Hund، Umzug، Fahrrad، Kind؛ و مسئولیت مناسب را روی تخته پیدا کنید.",
    "type": "match",
    "long": true,
    "pairs": [
@@ -1534,7 +1534,7 @@
    "en": "Complete with the correct pronoun.",
    "fa": "ضمیر درست را بنویسید.",
    "rule": "The pronoun copies the article of the noun it replaces: der -> einer/keiner (Nom.), einen/keinen (Akk.); das -> eins/keins; die -> eine; plural positive -> welche.",
-   "ruleFa": "ضمیر از حرف تعریف اسم جایگزین‌شده تقلید می‌کند: der ← einer/keiner (فاعلی)، einen/keinen (مفعولی)؛ das ← eins/keins؛ die ← eine؛ جمع مثبت ← welche.",
+   "ruleFa": "ضمیر از حرف تعریف اسم جایگزین‌شده تقلید می‌کند: der ← einer/keiner در حالت فاعلی، einen/keinen در مفعولی؛ das ← eins/keins؛ die ← eine؛ جمع مثبت ← welche.",
    "type": "gap",
    "lines": true,
    "text": "Ich suche einen Parkplatz. – Hier ist leider {keiner}. (der Parkplatz, Nom., negativ)\nHast du ein Fahrrad? – Nein, ich habe leider {keins}. (das Fahrrad, Akk., negativ)\nIch brauche einen Schlüssel. – Im Flur liegt noch {einer}. (der Schlüssel, Nom.)\nGibt es hier Cafés? – Ja, hier gibt es {welche}. (Plural, positiv)\nIch brauche eine Jacke. – Im Schrank hängt noch {eine}. (die Jacke, Nom.)\nMeine Schwester hat kein Auto, aber ich habe {eins}. (das Auto, Akk.)\nBrauchst du einen Stift? – Danke, ich habe schon {einen}. (der Stift, Akk.)"
@@ -1564,7 +1564,7 @@
    "en": "Choose the correct form of irgend-.",
    "fa": "شکل درست irgend- را انتخاب کنید.",
    "rule": "Singular: irgendein (m., n.), irgendeine (f.); plural: irgendwelche. For a masculine accusative object: irgendeinen.",
-   "ruleFa": "مفرد: irgendein (مذکر، خنثی)، irgendeine (مؤنث)؛ جمع: irgendwelche. برای مفعول مذکر: irgendeinen.",
+   "ruleFa": "مفرد: irgendein برای مذکر و خنثی، irgendeine برای مؤنث؛ جمع: irgendwelche. برای مفعول مذکر: irgendeinen.",
    "type": "choice",
    "lines": true,
    "text": "Kennst du [irgendein*|irgendeine|irgendwelche] gutes Café in der Altstadt?\nGibt es hier [irgendein|irgendeine*|irgendwelche] Apotheke in der Nähe?\nHast du [irgendein|irgendeine|irgendwelche*] Tipps für unseren Wochenendausflug?\nHat jemand [irgendeinen*|irgendeine|irgendwelche] Stift für mich?\nIch suche [irgendein|irgendeine|irgendwelche*] Läden mit günstigen Schuhen.\nWir finden bestimmt [irgendeinen*|irgendeine|irgendein] Parkplatz."
@@ -1577,9 +1577,9 @@
    "t": "Adjektive als Nomen",
    "h": "Ergänzen Sie das Nomen in der richtigen Form.",
    "en": "Complete with the noun in the right form (capital letter!).",
-   "fa": "اسم را به شکل درست بنویسید (با حرف بزرگ!).",
+   "fa": "اسم را به شکل درست بنویسید، با حرف بزرگ!",
    "rule": "Adjective nouns keep the adjective ending: ein Obdachloser (m. Nom.), einer Kranken (f. Dat.), Jugendliche (Pl. without article).",
-   "ruleFa": "اسم‌های برگرفته از صفت پایان صفت را نگه می‌دارند: ein Obdachloser (مذکر فاعلی)، einer Kranken (مؤنث، Dativ)، Jugendliche (جمع بدون حرف تعریف).",
+   "ruleFa": "اسم‌های برگرفته از صفت، پایان صفت را نگه می‌دارند: ein Obdachloser برای مذکر فاعلی، einer Kranken برای مؤنث در حالت Dativ، Jugendliche برای جمع بدون حرف تعریف.",
    "type": "gap",
    "lines": true,
    "text": "Gestern habe ich einen {Bekannten} getroffen. (der Bekannte, Akk.)\nDie {Angestellten} der Bank beginnen um acht Uhr. (die Angestellten, Pl. Nom.)\nEin {Obdachloser} hat mich nach Kleingeld gefragt. (ein Obdachloser, m. Nom.)\nDie Ärztin spricht mit einer {Kranken}. (die Kranke, f. Dat.)\nFür {Jugendliche} gibt es im Zentrum wenig Angebote. (Plural ohne Artikel)\nDer Spielplatz ist nicht nur für Kinder, sondern auch für {Erwachsene}. (Plural ohne Artikel)"
@@ -1594,7 +1594,7 @@
    "en": "Choose the correct relative pronoun.",
    "fa": "ضمیر موصولی درست را انتخاب کنید.",
    "rule": "was after alles, etwas, nichts, das, a superlative or a whole sentence; wo after a place.",
-   "ruleFa": "was بعد از alles، etwas، nichts، das، صفت عالی یا کل جمله؛ wo بعد از مکان.",
+   "ruleFa": "was بعد از alles، etwas، nichts، das، صفت عالی یا جملهٔ کامل؛ wo بعد از مکان.",
    "type": "choice",
    "text": "Alles, [was*|wo|das] ich brauche, finde ich in der Innenstadt. Ich suche eine Stadt, [wo*|was|die] man nachts sicher spazieren gehen kann. Das Beste, [was*|wo|das] ich an Köln mag, ist der Dom. Er hat nichts gesagt, [was*|wo|das] mich interessiert. Wir wohnen in einem Viertel, [wo*|was|dass] viele Studenten leben. Sie hat die Prüfung bestanden, [was*|wo|dass] uns alle freut. Hier ist der Platz, [wo*|was|der] wir uns immer treffen."
   },
@@ -1606,7 +1606,7 @@
    "t": "Relativsätze mit wo",
    "h": "Bilden Sie Sätze mit wo. Ordnen Sie die Wörter.",
    "en": "Build sentences with wo. Put the words in order (the verb goes to the end of the relative clause).",
-   "fa": "با wo جمله بسازید. کلمات را مرتب کنید (فعل در آخر جملهٔ موصولی می‌آید).",
+   "fa": "با wo جمله بسازید. کلمات را مرتب کنید، چون فعل در آخر جملهٔ موصولی می‌آید.",
    "rule": "In the relative clause with wo the finite verb stands at the end: …, wo ich jogge, …",
    "ruleFa": "در جملهٔ موصولی با wo فعل صرف‌شده در آخر می‌آید: …, wo ich jogge, …",
    "type": "build",
@@ -1643,7 +1643,7 @@
    "en": "Match the beginnings with the endings of the sentences.",
    "fa": "ابتدا و انتهای جمله‌ها را جور کنید.",
    "rule": "These phrases let you react to another person's point of view politely and bring in a missing aspect.",
-   "ruleFa": "این عبارت‌ها به شما کمک می‌کنند مؤدبانه به نظر دیگری واکنش نشان دهید و جنبهٔ جامانده را مطرح کنید.",
+   "ruleFa": "این عبارت‌ها به شما کمک می‌کنند که مؤدبانه به نظر دیگری واکنش نشان دهید و جنبهٔ دیگر را مطرح کنید.",
    "type": "match",
    "pairs": [
     [
@@ -1715,9 +1715,9 @@
    "t": "Gegenteile",
    "h": "Finden Sie für die Adjektive ein Gegenteil.",
    "en": "Find the opposite of each adjective.",
-   "fa": "برای هر صفت متضاد را پیدا کنید.",
+   "fa": "برای هر صفت ضد آن را پیدا کنید.",
    "rule": "Learn adjectives in pairs of opposites: laut – leise, sauber – schmutzig.",
-   "ruleFa": "صفت‌ها را جفت‌جفت با متضادشان یاد بگیرید: laut – leise، sauber – schmutzig.",
+   "ruleFa": "صفت‌ها را جفت‌جفت با ضدشان یاد بگیرید: laut – leise، sauber – schmutzig.",
    "type": "match",
    "pairs": [
     [
@@ -1758,9 +1758,9 @@
    "t": "Adverbien mit -einander",
    "h": "Ergänzen Sie die passende Form von -einander.",
    "en": "Complete with the right form of -einander (preposition + einander).",
-   "fa": "شکل درست -einander را بنویسید (حرف اضافه + einander).",
+   "fa": "شکل درست -einander را بنویسید، یعنی حرف اضافه + einander.",
    "rule": "einander = 'each other'. It combines with a preposition: mit + einander = miteinander, an + einander = aneinander.",
-   "ruleFa": "einander یعنی «همدیگر». با حرف اضافه ترکیب می‌شود: mit + einander = miteinander، an + einander = aneinander.",
+   "ruleFa": "einander یعنی «همدیگر». با حرف اضافه یکجا می‌شود: mit + einander = miteinander، an + einander = aneinander.",
    "type": "gap",
    "lines": true,
    "text": "Mara und ihre Eltern sehen sich selten, aber sie denken oft {aneinander}. (an)\nMeine Freundin und ich lachen oft {miteinander}. (mit)\nDie Teller stehen {aufeinander}. (auf)\nIn der Altstadt stehen die Häuser dicht {nebeneinander}. (neben)\nWir wohnen weit {voneinander} entfernt. (von)\nDie Schuhe liegen {durcheinander} auf dem Boden. (durch)"
@@ -1987,7 +1987,7 @@
  "pron": {
   "title": "Aussprache: Texte vorlesen – Satzzeichen helfen",
   "en": "Commas show where to pause when reading aloud. Listen to the sentence and decide how many commas it needs: before dass/weil/wenn, in lists (before the last 'und' there is no comma), and around relative clauses. A comma means a short pause and the voice stays up; a full stop means the voice falls.",
-  "fa": "ویرگول نشان می‌دهد هنگام بلند خواندن کجا مکث کنیم. جمله را بشنوید و تعیین کنید چند ویرگول لازم دارد: قبل از dass/weil/wenn، در فهرست‌ها (قبل از آخرین «und» ویرگول نمی‌آید) و دور جملهٔ موصولی. ویرگول یعنی مکث کوتاه و صدا بالا می‌ماند؛ نقطه یعنی صدا پایین می‌آید.",
+  "fa": "ویرگول نشان می‌دهد که هنگام بلند خواندن کجا توقف کنیم. جمله را بشنوید و تعیین کنید چند ویرگول لازم دارد: قبل از dass/weil/wenn، در فهرست‌ها و دور جملهٔ موصولی. قبل از آخرین «und» ویرگول نمی‌آید. ویرگول یعنی توقف کوتاه و آواز بالا می‌ماند؛ نقطه یعنی آواز پایین می‌آید.",
   "opts": [
    "kein Komma",
    "1 Komma",
@@ -2056,7 +2056,7 @@
  "writing": {
   "task": "Eine Geschäftspartnerin, Frau Weber, besucht mit ihrem Team Ihre Stadt. Schreiben Sie ihr eine formelle E-Mail: Sagen Sie, dass Sie sich freuen, und schlagen Sie ein Programm vor (Stadtrundgang, Museum, Essen).",
   "en": "A business partner, Ms Weber, will visit your city with her team. Write her a formal e-mail: say you are looking forward to it and suggest a programme (city walk, museum, dinner).",
-  "fa": "خانم وبر، شریک تجاری شما، با تیمش به شهر شما می‌آید. برایش یک ایمیل رسمی بنویسید: بگویید خوشحالید و یک برنامه پیشنهاد دهید (گشت شهری، موزه، شام).",
+  "fa": "خانم وبر، شریک تجارتی شما، با تیمش به شهر شما می‌آید. برایش یک ایمیل رسمی بنویسید: به او خوش‌آمد بگویید و یک برنامه پیشنهاد کنید: گشت شهری، موزیم، شام.",
   "min": 60,
   "max": 100,
   "model": "Sehr geehrte Frau Weber,\nbald besuchen Sie uns in Leipzig. Meine Kollegen und ich freuen uns schon darauf, Sie kennenzulernen. Gerne zeigen wir Ihnen einige Sehenswürdigkeiten. Am ersten Tag könnten wir einen Stadtrundgang machen, wo Sie die Altstadt und das Rathaus sehen. Danach besuchen wir ein Museum, was Ihnen bestimmt gefällt. Zum Abendessen kenne ich ein Restaurant, wo es regionale Spezialitäten gibt. Hoffentlich haben Sie Lust bekommen, unsere Stadt zu entdecken. Wir freuen uns, Sie bald hier zu begrüßen.\nMit freundlichen Grüßen\nJonas Meier",
@@ -2091,7 +2091,7 @@
   {
    "task": "Stadt oder Land? Sprechen Sie über Vor- und Nachteile des Lebens in der Stadt und auf dem Land und sagen Sie, wo Sie später leben möchten.",
    "en": "City or country? Talk about the advantages and disadvantages of living in the city and in the country and say where you would like to live later.",
-   "fa": "شهر یا روستا؟ دربارهٔ مزایا و معایب زندگی در شهر و روستا صحبت کنید و بگویید بعداً کجا دوست دارید زندگی کنید.",
+   "fa": "شهر یا روستا؟ دربارهٔ خوبی‌ها و بدی‌های زندگی در شهر و روستا صحبت کنید و بگویید بعداً کجا می‌خواهید زندگی کنید.",
    "redemittel": [
     "Ein Vorteil von … ist, dass …",
     "Ich finde es gut / schlecht, dass …",
@@ -2103,7 +2103,7 @@
   {
    "task": "Diskussion im Stadtrat: Soll die Innenstadt für Autos gesperrt werden? Gehen Sie auf die Standpunkte der anderen ein und vermitteln Sie.",
    "en": "Town council discussion: should the city centre be closed to cars? React to the others' points of view and mediate.",
-   "fa": "بحث در شورای شهر: آیا مرکز شهر باید به روی خودروها بسته شود؟ به نظرهای دیگران واکنش نشان دهید و میانجی‌گری کنید.",
+   "fa": "بحث در شورای شهر: آیا مرکز شهر باید به روی موترها بسته شود؟ به نظرهای دیگران واکنش نشان دهید و میانجی‌گری کنید.",
    "redemittel": [
     "Das ist nur ein Aspekt. Man muss auch daran denken, dass …",
     "Wir dürfen nicht außer Acht lassen, dass …",
@@ -2117,16 +2117,16 @@
   {
    "de": "Hast du ein Fahrrad? – Nein, ich habe leider keins.",
    "en": "Do you have a bike? – No, I don't have one.",
-   "fa": "دوچرخه داری؟ – نه، متأسفانه ندارم.",
-   "note": "German replaces the noun with a pronoun that shows gender and case (keins = kein Fahrrad). Persian simply drops the object or uses 'یکی' (one); there is no pronoun that changes with gender.",
-   "noteFa": "آلمانی اسم را با ضمیری جایگزین می‌کند که جنسیت و حالت را نشان می‌دهد (keins = kein Fahrrad). فارسی مفعول را حذف می‌کند یا از «یکی» استفاده می‌کند و ضمیری با جنسیت متغیر ندارد."
+   "fa": "بایسکل داری؟ – نه، متأسفانه ندارم.",
+   "note": "German replaces the noun with a pronoun that shows gender and case (keins = kein Fahrrad). Dari simply drops the object or uses 'یکی' (one); there is no pronoun that changes with gender.",
+   "noteFa": "آلمانی اسم را با ضمیری عوض می‌کند که جنسیت و حالت را نشان می‌دهد: keins = kein Fahrrad. دری مفعول را حذف می‌کند یا از «یکی» کار می‌گیرد و ضمیری با جنسیت متغیر ندارد."
   },
   {
    "de": "Alles, was man braucht, gibt es hier.",
    "en": "Everything that you need is here.",
-   "fa": "هرچه لازم است اینجا هست.",
-   "note": "German chooses the relative pronoun by what it refers to: was (everything, nothing, a whole clause), wo (a place), der/die/das (a noun). The verb stands at the end. Persian uses one word, که, for all of them, and the verb is also last.",
-   "noteFa": "آلمانی ضمیر موصولی را بر اساس مرجع انتخاب می‌کند: was (همه‌چیز، هیچ، کل جمله)، wo (مکان)، der/die/das (اسم). فعل آخر می‌آید. فارسی برای همه فقط «که» دارد و فعل هم در آخر است."
+   "fa": "هرچه ضرور است اینجا است.",
+   "note": "German chooses the relative pronoun by what it refers to: was (everything, nothing, a whole clause), wo (a place), der/die/das (a noun). The verb stands at the end. Dari uses one word, که, for all of them, and the verb is also last.",
+   "noteFa": "آلمانی ضمیر موصولی را بر اساس مرجع انتخاب می‌کند: was برای همه‌چیز، هیچ و جملهٔ کامل؛ wo برای مکان؛ der/die/das برای اسم. فعل در آخر می‌آید. دری برای همه فقط «که» دارد و فعل هم در آخر است."
   }
  ]
 }

@@ -2,7 +2,7 @@
  "n": 12,
  "title": "Geld regiert die Welt?",
  "titleEn": "Does money rule the world?",
- "titleFa": "آیا پول بر دنیا حکومت می‌کند؟",
+ "titleFa": "آیا پول بر دنیا حکمرانی می‌کند؟",
  "kb": [
   136,
   145
@@ -102,7 +102,7 @@
    "online",
    "Online-Banking",
    "Online banking",
-   "بانکداری اینترنتی"
+   "بانکداری انترنتی"
   ],
   [
    "glob",
@@ -129,20 +129,20 @@
    "die Ausgabe",
    "-n",
    "expense, expenditure",
-   "هزینه، مخارج",
+   "مصرف، مصارف",
    "Die größte Ausgabe im Monat ist die Miete.",
    "The biggest expense per month is the rent.",
-   "بزرگ‌ترین هزینهٔ ماهانه اجاره‌خانه است."
+   "بزرگ‌ترین مصرف ماهانه کرایهٔ خانه است."
   ],
   [
    "geld",
    "die Einnahme",
    "-n",
    "income, takings",
-   "درآمد",
+   "عواید، درآمد",
    "Die Einnahmen der Firma sind dieses Jahr gestiegen.",
    "The company's income has risen this year.",
-   "درآمد شرکت امسال بالا رفته است."
+   "عواید شرکت امسال بلند رفته است."
   ],
   [
    "geld",
@@ -152,17 +152,17 @@
    "پرداخت",
    "Die Zahlung ist bis Ende des Monats fällig.",
    "The payment is due by the end of the month.",
-   "پرداخت تا پایان ماه موعد دارد."
+   "پرداخت تا آخر ماه موعد دارد."
   ],
   [
    "geld",
    "die Schulden (Pl.)",
    "Pl.",
    "debts",
-   "بدهی‌ها",
+   "قرض‌ها",
    "Er hat viele Schulden und kann keine Reise bezahlen.",
    "He has a lot of debts and cannot pay for a trip.",
-   "او بدهی زیادی دارد و نمی‌تواند هزینهٔ سفر را بدهد."
+   "او قرض زیاد دارد و مصرف سفر را پرداخته نمی‌تواند."
   ],
   [
    "geld",
@@ -172,7 +172,7 @@
    "پول نقد",
    "Im Restaurant kann man nur mit Bargeld bezahlen.",
    "In the restaurant you can only pay in cash.",
-   "در این رستوران فقط می‌شود نقدی پرداخت."
+   "در این رستورانت فقط می‌شود نقدی پرداخت."
   ],
   [
    "geld",
@@ -192,17 +192,17 @@
    "سکه",
    "Für den Einkaufswagen brauche ich eine Münze.",
    "I need a coin for the shopping trolley.",
-   "برای چرخ خرید یک سکه لازم دارم."
+   "برای عرابهٔ سودا یک سکه ضرورت دارم."
   ],
   [
    "geld",
    "das Kleingeld",
    "Sg.",
    "small change",
-   "پول خرد",
+   "پول خورد",
    "Hast du Kleingeld für den Parkautomaten?",
    "Do you have small change for the parking meter?",
-   "برای دستگاه پارکینگ پول خرد داری؟"
+   "برای دستگاه پارکینگ پول خورد داری؟"
   ],
   [
    "geld",
@@ -212,7 +212,7 @@
    "مبلغ",
    "Bitte geben Sie den Geldbetrag in Ziffern an.",
    "Please state the amount of money in figures.",
-   "لطفاً مبلغ را به عدد بنویسید."
+   "لطفاً مبلغ را با عدد بنویسید."
   ],
   [
    "geld",
@@ -222,7 +222,7 @@
    "رسید، سند",
    "Bewahren Sie den Beleg bitte bis zum Monatsende auf.",
    "Please keep the receipt until the end of the month.",
-   "لطفاً رسید را تا پایان ماه نگه دارید."
+   "لطفاً رسید را تا آخر ماه نگه دارید."
   ],
   [
    "geld",
@@ -232,17 +232,17 @@
    "کم، اندک",
    "Für das Konto fallen nur geringe Kosten an.",
    "Only low costs arise for the account.",
-   "برای این حساب فقط هزینهٔ اندکی پیش می‌آید."
+   "برای این حساب فقط مصرف اندکی پیش می‌آید."
   ],
   [
    "geld",
    "pauschal",
    "",
    "flat-rate, in general",
-   "مقطوع، کلی",
+   "مقطوع، یکجا",
    "Die Gebühr beträgt pauschal zehn Euro im Monat.",
    "The fee is a flat ten euros per month.",
-   "کارمزد به‌صورت مقطوع ماهی ده یورو است."
+   "کارمزد به‌شکل مقطوع ماهانه ده یورو است."
   ],
   [
    "geld",
@@ -252,17 +252,17 @@
    "ماهانه",
    "Die monatlichen Kosten sind für mich zu hoch.",
    "The monthly costs are too high for me.",
-   "هزینه‌های ماهانه برای من خیلی زیاد است."
+   "مصارف ماهانه برای من بسیار زیاد است."
   ],
   [
    "geld",
    "fällig",
    "",
    "due",
-   "سررسیده، موعد پرداخت",
+   "سررسید، موعد پرداخت",
    "Die Miete ist immer am Ersten fällig.",
    "The rent is always due on the first.",
-   "اجاره‌خانه همیشه اول ماه سررسید می‌شود."
+   "کرایهٔ خانه همیشه اول ماه سررسید می‌شود."
   ],
   [
    "geld",
@@ -272,7 +272,7 @@
    "قسط",
    "Ich zahle das Sofa in zwölf Raten.",
    "I am paying for the sofa in twelve instalments.",
-   "پول مبل را در دوازده قسط می‌پردازم."
+   "پول چوکی را در دوازده قسط می‌پردازم."
   ],
   [
    "geld",
@@ -282,27 +282,27 @@
    "از دست دادن، کوتاهی کردن",
    "Wer eine Zahlung versäumt, muss Gebühren zahlen.",
    "Anyone who misses a payment must pay fees.",
-   "هر که پرداختی را از قلم بیندازد باید جریمه بدهد."
+   "هر که پرداختی را از دست بدهد باید جریمه بدهد."
   ],
   [
    "geld",
    "regieren",
    "regiert, hat regiert",
    "to rule, to govern",
-   "حکومت کردن، فرمان راندن",
+   "حکمرانی کردن، فرمان راندن",
    "Manche Leute glauben, dass Geld die Welt regiert.",
    "Some people believe that money rules the world.",
-   "بعضی‌ها فکر می‌کنند پول بر دنیا حکومت می‌کند."
+   "بعضی‌ها فکر می‌کنند پول بر دنیا حکمرانی می‌کند."
   ],
   [
    "bank",
    "das Bankgeschäft",
    "-e",
    "banking transaction",
-   "عملیات بانکی",
+   "معاملات بانکی",
    "Viele Bankgeschäfte erledige ich heute online.",
    "I do many banking transactions online today.",
-   "بسیاری از کارهای بانکی را امروزه آنلاین انجام می‌دهم."
+   "بسیاری از کارهای بانکی را امروز آنلاین انجام می‌دهم."
   ],
   [
    "bank",
@@ -312,27 +312,27 @@
    "کارمند بانک",
    "Die Bankangestellte erklärt mir die Kosten des Kontos.",
    "The bank employee explains the costs of the account to me.",
-   "کارمند بانک هزینه‌های حساب را برایم توضیح می‌دهد."
+   "کارمند بانک مصارف حساب را برایم توضیح می‌دهد."
   ],
   [
    "bank",
    "die BIC",
    "-s",
    "BIC (bank code)",
-   "کد بیک (کد بانک)",
+   "کد بیک، یعنی کد بانک",
    "Für Auslandsüberweisungen brauchen Sie auch die BIC.",
    "For transfers abroad you also need the BIC.",
-   "برای حوالهٔ خارجی به کد بیک هم نیاز دارید."
+   "برای حوالهٔ خارجی به کد بیک هم ضرورت دارید."
   ],
   [
    "bank",
    "die IBAN",
    "-s",
    "IBAN",
-   "شمارهٔ شبا (آیبان)",
+   "شمارهٔ آیبان",
    "Bitte prüfen Sie die IBAN noch einmal.",
    "Please check the IBAN once more.",
-   "لطفاً شمارهٔ شبا را یک بار دیگر بررسی کنید."
+   "لطفاً شمارهٔ آیبان را یک بار دیگر بررسی کنید."
   ],
   [
    "bank",
@@ -342,7 +342,7 @@
    "افتتاح حساب",
    "Die Kontoeröffnung dauert nur zehn Minuten.",
    "Opening an account takes only ten minutes.",
-   "افتتاح حساب فقط ده دقیقه طول می‌کشد."
+   "افتتاح حساب فقط ده دقیقه را در بر می‌گیرد."
   ],
   [
    "bank",
@@ -352,7 +352,7 @@
    "مشخصات حساب",
    "Geben Sie Ihre Kontodaten niemals am Telefon weiter.",
    "Never give out your account details over the phone.",
-   "مشخصات حسابتان را هرگز پای تلفن به کسی ندهید."
+   "مشخصات حسابتان را هرگز از طریق تیلفون به کسی ندهید."
   ],
   [
    "bank",
@@ -379,30 +379,30 @@
    "der Dauerauftrag",
    "¨-e",
    "standing order",
-   "دستور پرداخت دائمی",
+   "دستور پرداخت دایمی",
    "Die Miete zahle ich per Dauerauftrag.",
    "I pay the rent by standing order.",
-   "اجاره را با دستور پرداخت دائمی می‌دهم."
+   "کرایه را با دستور پرداخت دایمی می‌دهم."
   ],
   [
    "bank",
    "der Kredit",
    "-e",
    "loan, credit",
-   "وام، اعتبار",
+   "قرض، اعتبار",
    "Für das Auto habe ich einen Kredit aufgenommen.",
    "I took out a loan for the car.",
-   "برای ماشین وام گرفتم."
+   "برای موتر قرض گرفتم."
   ],
   [
    "bank",
    "aufnehmen",
    "nimmt auf, nahm auf, hat aufgenommen",
    "to take out (a loan), to take in",
-   "گرفتن (وام)، پذیرفتن",
+   "گرفتن قرض، پذیرفتن",
    "Wir wollen einen Kredit für das Haus aufnehmen.",
    "We want to take out a loan for the house.",
-   "می‌خواهیم برای خانه وام بگیریم."
+   "می‌خواهیم برای خانه قرض بگیریم."
   ],
   [
    "bank",
@@ -412,7 +412,7 @@
    "در مهلت مقرر",
    "Bitte überweisen Sie den Betrag fristgerecht.",
    "Please transfer the amount within the deadline.",
-   "لطفاً مبلغ را در مهلت مقرر واریز کنید."
+   "لطفاً مبلغ را در مهلت مقرر انتقال دهید."
   ],
   [
    "bank",
@@ -422,17 +422,17 @@
    "وابسته، بسته به",
    "Die Zinsen sind von der Höhe des Kredits abhängig.",
    "The interest depends on the size of the loan.",
-   "نرخ سود به مبلغ وام بستگی دارد."
+   "نرخ سود به مبلغ قرض وابسته است."
   ],
   [
    "bank",
    "anfallen",
    "fällt an, fiel an, ist angefallen",
    "to arise, to be incurred",
-   "پیش آمدن (هزینه)، تعلق گرفتن",
+   "پیش آمدن مصرف، تعلق گرفتن",
    "Bei einer Überziehung fallen hohe Gebühren an.",
    "If you overdraw, high fees are incurred.",
-   "در صورت برداشت بیش از موجودی، کارمزد بالایی تعلق می‌گیرد."
+   "در صورت برداشت بیش از موجودی، کارمزد بلند تعلق می‌گیرد."
   ],
   [
    "bank",
@@ -452,17 +452,17 @@
    "ثبت کردن، وارد کردن",
    "Tragen Sie Ihren Namen bitte im Formular ein.",
    "Please enter your name in the form.",
-   "لطفاً نامتان را در فرم بنویسید."
+   "لطفاً نامتان را در فورم بنویسید."
   ],
   [
    "bank",
    "einzahlen",
    "zahlt ein, hat eingezahlt",
    "to pay in, to deposit",
-   "واریز کردن (به حساب)",
+   "به حساب انتقال دادن",
    "Ich möchte hundert Euro auf mein Konto einzahlen.",
    "I would like to pay a hundred euros into my account.",
-   "می‌خواهم صد یورو به حسابم واریز کنم."
+   "می‌خواهم صد یورو به حسابم انتقال بدهم."
   ],
   [
    "bank",
@@ -472,7 +472,7 @@
    "به حساب کسی گذاشتن",
    "Das Geld wird Ihrem Konto morgen gutgeschrieben.",
    "The money will be credited to your account tomorrow.",
-   "پول فردا به حساب شما نشسته می‌شود."
+   "پول فردا به حساب شما گذاشته می‌شود."
   ],
   [
    "bank",
@@ -482,7 +482,7 @@
    "بیش از موجودی برداشت کردن",
    "Am Monatsende habe ich mein Konto oft überzogen.",
    "At the end of the month I often overdrew my account.",
-   "آخر ماه اغلب بیش از موجودی برداشت کرده‌ام."
+   "آخر ماه اکثراً بیش از موجودی برداشت کرده‌ام."
   ],
   [
    "bank",
@@ -509,20 +509,20 @@
    "die Kopie",
    "-n",
    "copy",
-   "کپی، رونوشت",
+   "کاپی، نقل",
    "Bitte schicken Sie eine Kopie Ihres Ausweises mit.",
    "Please send a copy of your ID with it.",
-   "لطفاً یک کپی از کارت شناسایی‌تان هم بفرستید."
+   "لطفاً یک کاپی از تذکره‌تان را هم بفرستید."
   ],
   [
    "online",
    "das Online-Banking",
    "Sg.",
    "online banking",
-   "بانکداری اینترنتی",
+   "بانکداری انترنتی",
    "Mit Online-Banking spare ich viel Zeit.",
    "With online banking I save a lot of time.",
-   "با بانکداری اینترنتی در وقت خیلی صرفه‌جویی می‌کنم."
+   "با بانکداری انترنتی در وقت بسیار صرفه می‌کنم."
   ],
   [
    "online",
@@ -532,24 +532,24 @@
    "نام کاربری",
    "Ihr Benutzername ist Ihre E-Mail-Adresse.",
    "Your username is your email address.",
-   "نام کاربری شما همان نشانی ایمیلتان است."
+   "نام کاربری شما همان آدرس ایمیلتان است."
   ],
   [
    "online",
    "sich einloggen",
    "loggt sich ein, hat sich eingeloggt",
    "to log in",
-   "وارد حساب شدن",
+   "داخل حساب شدن",
    "Ich logge mich jeden Morgen in mein Konto ein.",
    "I log in to my account every morning.",
-   "هر صبح وارد حسابم می‌شوم."
+   "هر صبح داخل حسابم می‌شوم."
   ],
   [
    "online",
    "der Log-in",
    "-s",
    "login",
-   "ورود (به حساب کاربری)",
+   "ورود به حساب کاربری",
    "Nach dem Log-in sehen Sie Ihren Kontostand.",
    "After logging in you see your balance.",
    "بعد از ورود موجودی حسابتان را می‌بینید."
@@ -559,10 +559,10 @@
    "die Fotoüberweisung",
    "-en",
    "photo transfer",
-   "حوالهٔ تصویری (با عکس برگه)",
+   "حوالهٔ تصویری با عکس برگه",
    "Eine Fotoüberweisung ist praktisch: Rechnung fotografieren, fertig.",
    "A photo transfer is handy: photograph the bill, done.",
-   "حوالهٔ تصویری راحت است: از قبض عکس می‌گیرید و تمام."
+   "حوالهٔ تصویری آسان است: از بل عکس می‌گیرید و تمام."
   ],
   [
    "online",
@@ -572,7 +572,7 @@
    "نما، حالت نمایش",
    "Die Ansicht der Webseite können Sie im Menü ändern.",
    "You can change the view of the website in the menu.",
-   "حالت نمایش وب‌سایت را از منو می‌توانید تغییر دهید."
+   "حالت نمایش ویب‌سایت را از منو می‌توانید تغییر دهید."
   ],
   [
    "online",
@@ -602,7 +602,7 @@
    "جهانی",
    "Viele Firmen arbeiten heute global.",
    "Many companies work globally today.",
-   "امروزه بسیاری از شرکت‌ها در سطح جهانی کار می‌کنند."
+   "امروز بسیاری از شرکت‌ها در سطح جهانی کار می‌کنند."
   ],
   [
    "glob",
@@ -612,7 +612,7 @@
    "پیشرو، مترقی",
    "Die Schule hat ein fortschrittliches Konzept.",
    "The school has a progressive concept.",
-   "این مدرسه رویکردی پیشرو دارد."
+   "این مکتب رویکرد پیشرو دارد."
   ],
   [
    "glob",
@@ -632,7 +632,7 @@
    "مصرف‌کننده (زن)",
    "Als Konsumentin achte ich auf faire Löhne.",
    "As a consumer I pay attention to fair wages.",
-   "به‌عنوان مصرف‌کننده به دستمزدهای منصفانه توجه می‌کنم."
+   "به‌حیث مصرف‌کننده به معاش‌های عادلانه توجه می‌کنم."
   ],
   [
    "glob",
@@ -642,7 +642,7 @@
    "مصرف‌کننده (مرد)",
    "Die Verbraucher haben heute eine große Auswahl.",
    "Consumers today have a wide choice.",
-   "مصرف‌کنندگان امروز انتخاب زیادی دارند."
+   "مصرف‌کنندگان امروز انتخاب زیاد دارند."
   ],
   [
    "glob",
@@ -662,27 +662,27 @@
    "بازار جهانی",
    "Auf dem Weltmarkt sind die Preise für Kaffee gestiegen.",
    "On the world market the prices for coffee have risen.",
-   "قیمت قهوه در بازار جهانی بالا رفته است."
+   "قیمت قهوه در بازار جهانی بلند رفته است."
   ],
   [
    "glob",
    "das Produktangebot",
    "-e",
    "range of products",
-   "تنوع کالاها",
+   "تنوع اجناس",
    "Das Produktangebot im Supermarkt ist riesig.",
    "The range of products in the supermarket is huge.",
-   "تنوع کالاها در سوپرمارکت بسیار زیاد است."
+   "تنوع اجناس در سوپرمارکیت بسیار زیاد است."
   ],
   [
    "glob",
    "verlegen",
    "verlegt, hat verlegt",
    "to relocate, to move",
-   "منتقل کردن",
+   "انتقال دادن",
    "Die Firma will die Produktion ins Ausland verlegen.",
    "The company wants to move production abroad.",
-   "شرکت می‌خواهد تولید را به خارج منتقل کند."
+   "شرکت می‌خواهد تولید را به خارج انتقال دهد."
   ],
   [
    "glob",
@@ -699,10 +699,10 @@
    "die Forschung",
    "-en",
    "research",
-   "پژوهش",
+   "تحقیق",
    "Die Forschung zu neuen Medikamenten kostet viel Geld.",
    "Research into new medicines costs a lot of money.",
-   "پژوهش برای داروهای جدید هزینهٔ زیادی دارد."
+   "تحقیق برای دواهای جدید مصرف زیاد دارد."
   ],
   [
    "glob",
@@ -732,17 +732,17 @@
    "بهره بردن (از)",
    "Viele Kunden profitieren von niedrigen Preisen.",
    "Many customers profit from low prices.",
-   "بسیاری از مشتریان از قیمت‌های پایین سود می‌برند."
+   "بسیاری از مشتریان از قیمت‌های پایین بهره می‌برند."
   ],
   [
    "glob",
    "problematisch",
    "",
    "problematic",
-   "مسئله‌ساز، مشکل‌دار",
+   "مشکل‌ساز، مشکل‌دار",
    "Lange Transportwege sind für die Umwelt problematisch.",
    "Long transport routes are problematic for the environment.",
-   "مسیرهای حمل‌ونقل طولانی برای محیط زیست مشکل‌ساز است."
+   "مسیرهای طولانی ترانسپورت برای محیط زیست مشکل‌ساز است."
   ],
   [
    "glob",
@@ -752,7 +752,7 @@
    "موافق، به نفع",
    "Ich bin pro Online-Banking, weil es bequem ist.",
    "I am in favour of online banking because it is convenient.",
-   "من موافق بانکداری اینترنتی‌ام چون راحت است."
+   "من موافق بانکداری انترنتی هستم، چون آسان است."
   ],
   [
    "glob",
@@ -762,14 +762,14 @@
    "مخالف، علیه",
    "Wer ist pro, wer contra Bargeld?",
    "Who is for, who is against cash?",
-   "چه کسی موافق و چه کسی مخالف پول نقد است؟"
+   "کی موافق و کی مخالف پول نقد است؟"
   ],
   [
    "glob",
    "der Pluspunkt",
    "-e",
    "plus point, advantage",
-   "امتیاز مثبت، مزیت",
+   "نقطهٔ مثبت، مزیت",
    "Ein Pluspunkt dieser Bank ist der gute Service.",
    "A plus point of this bank is the good service.",
    "یکی از مزیت‌های این بانک خدمات خوب آن است."
@@ -782,7 +782,7 @@
    "وجدان",
    "Ich habe ein schlechtes Gewissen, weil ich gelogen habe.",
    "I have a guilty conscience because I lied.",
-   "وجدانم ناراحت است چون دروغ گفته‌ام."
+   "وجدانم ناراحت است، چون دروغ گفته‌ام."
   ],
   [
    "gew",
@@ -802,7 +802,7 @@
    "تحمل کردن، پذیرفتن",
    "Betrug kann man nicht tolerieren.",
    "Fraud cannot be tolerated.",
-   "کلاهبرداری را نمی‌شود تحمل کرد."
+   "فریبکاری را نمی‌شود تحمل کرد."
   ],
   [
    "gew",
@@ -812,7 +812,7 @@
    "متوجه شدن",
    "Ich habe zu spät gemerkt, dass mein Portemonnaie fehlt.",
    "I noticed too late that my wallet was missing.",
-   "خیلی دیر متوجه شدم که کیف پولم نیست."
+   "بسیار دیر متوجه شدم که کیف پولم نیست."
   ],
   [
    "gew",
@@ -822,14 +822,14 @@
    "در نظر گرفتن، سنجیدن",
    "Man muss auch bedenken, dass nicht jeder Internet hat.",
    "You also have to consider that not everyone has the internet.",
-   "باید در نظر گرفت که هر کسی اینترنت ندارد."
+   "باید در نظر گرفت که هر کس انترنت ندارد."
   ],
   [
    "gew",
    "betrügen",
    "betrügt, betrog, hat betrogen",
    "to cheat, to deceive",
-   "فریب دادن، کلاهبرداری کردن",
+   "فریب دادن، دغلکاری کردن",
    "Der Mann hat seine Kunden jahrelang betrogen.",
    "The man cheated his customers for years.",
    "آن مرد سال‌ها مشتری‌هایش را فریب داد."
@@ -862,7 +862,7 @@
    "گناه، تقصیر",
    "Es ist nicht meine Schuld, dass der Zug zu spät kommt.",
    "It is not my fault that the train is late.",
-   "تقصیر من نیست که قطار دیر می‌رسد."
+   "تقصیر من نیست که ریل دیر می‌رسد."
   ],
   [
    "gew",
@@ -872,7 +872,7 @@
    "گرفتار شدن، افتادن در",
    "Viele Familien sind durch hohe Kosten in Not geraten.",
    "Many families got into difficulty because of high costs.",
-   "بسیاری از خانواده‌ها به‌خاطر هزینه‌های بالا به تنگنا افتاده‌اند."
+   "بسیاری از خانواده‌ها به‌خاطر مصارف بلند گرفتار شده‌اند."
   ],
   [
    "gew",
@@ -882,7 +882,7 @@
    "قول، وعده",
    "Ein Versprechen soll man halten.",
    "You should keep a promise.",
-   "آدم باید به قولش عمل کند."
+   "آدم باید به قولش وفا کند."
   ],
   [
    "gew",
@@ -902,14 +902,14 @@
    "وضعیت، حالت",
    "Der Zustand des alten Autos ist erstaunlich gut.",
    "The condition of the old car is surprisingly good.",
-   "وضعیت ماشین قدیمی به‌طرز شگفت‌انگیزی خوب است."
+   "وضعیت موتر قدیمی به‌طرز حیرت‌انگیزی خوب است."
   ],
   [
    "andere",
    "ausziehen",
    "zieht aus, zog aus, ist ausgezogen",
    "to move out",
-   "اسباب‌کشی کردن (از جایی)",
+   "از خانه بیرون شدن",
    "Mit 20 will ich von zu Hause ausziehen.",
    "At twenty I want to move out of my parents' home.",
    "می‌خواهم در بیست‌سالگی از خانه بروم."
@@ -922,17 +922,17 @@
    "دور، رفته",
    "Mein Sohn ist schon lange fort von zu Hause.",
    "My son has been away from home for a long time.",
-   "پسرم مدت‌هاست که از خانه دور است."
+   "پسرم مدت‌ها است که از خانه دور است."
   ],
   [
    "andere",
    "drin sein",
    "",
    "to be inside",
-   "توی چیزی بودن",
+   "در چیزی بودن",
    "Im Portemonnaie ist leider kein Geld mehr drin.",
    "Unfortunately there is no money left in the wallet.",
-   "متأسفانه توی کیف پول دیگر پولی نیست."
+   "متأسفانه در کیف پول دیگر پولی نیست."
   ],
   [
    "andere",
@@ -952,7 +952,7 @@
    "اهل جایی بودن، ریشه داشتن",
    "Meine Eltern stammen aus einem kleinen Dorf.",
    "My parents come from a small village.",
-   "پدر و مادرم اهل یک روستای کوچک‌اند."
+   "پدر و مادرم اهل یک قریهٔ کوچک‌اند."
   ],
   [
    "andere",
@@ -962,7 +962,7 @@
    "زنده ماندن، جان سالم به در بردن",
    "Viele kleine Läden überleben die Online-Konkurrenz nicht.",
    "Many small shops do not survive the online competition.",
-   "بسیاری از مغازه‌های کوچک رقابت با فروش آنلاین را تاب نمی‌آورند."
+   "بسیاری از دکان‌های کوچک رقابت با فروش آنلاین را تاب نمی‌آورند."
   ],
   [
    "andere",
@@ -972,7 +972,7 @@
    "جایی، یک جایی",
    "Ich habe mein Handy irgendwo liegen lassen.",
    "I left my phone somewhere.",
-   "گوشی‌ام را یک جایی جا گذاشتم."
+   "موبایلم را یک جایی جا گذاشتم."
   ],
   [
    "andere",
@@ -989,7 +989,7 @@
    "je …, desto/umso …",
    "",
    "the … the …",
-   "هرچه … , همان‌قدر …",
+   "هرچه …، همان‌قدر …",
    "Je mehr ich spare, desto sicherer fühle ich mich.",
    "The more I save, the safer I feel.",
    "هرچه بیشتر پس‌انداز کنم، امن‌تر احساس می‌کنم."
@@ -1002,7 +1002,7 @@
    "جعبه، صندوق",
    "Im Keller stehen drei Kästen Wasser.",
    "There are three crates of water in the cellar.",
-   "در زیرزمین سه جعبه آب هست."
+   "در زیرزمینی سه جعبه آب است."
   ],
   [
    "andere",
@@ -1012,7 +1012,7 @@
    "گردوغبار",
    "Auf dem alten Regal liegt viel Staub.",
    "There is a lot of dust on the old shelf.",
-   "روی قفسهٔ قدیمی گردوغبار زیادی نشسته است."
+   "روی الماری قدیمی گردوغبار زیاد نشسته است."
   ],
   [
    "andere",
@@ -1042,7 +1042,7 @@
    "دعا کردن، نماز خواندن",
    "Meine Oma betet jeden Abend vor dem Schlafen.",
    "My grandma prays every evening before going to sleep.",
-   "مادربزرگم هر شب قبل از خواب دعا می‌کند."
+   "مادرکلانم هر شب قبل از خواب دعا می‌کند."
   ]
  ],
  "families": [
@@ -1128,7 +1128,7 @@
    "tag": "komparativ",
    "title": "Sätze mit je …, desto/umso …",
    "en": "With je …, desto/umso … you express that two things change together (the more … the more …). Both parts contain a comparative. The je-part is a subordinate clause: the finite verb stands at the end. The desto/umso-part is a main clause: after desto/umso + comparative the verb comes directly (position 2), then the subject.",
-   "fa": "با je …, desto/umso … بیان می‌کنیم که دو چیز هم‌زمان تغییر می‌کنند (هرچه … ، همان‌قدر …). هر دو بخش صفت تفضیلی دارند. بخش je جملهٔ وابسته است: فعل صرف‌شده در آخر می‌آید. بخش desto/umso جملهٔ اصلی است: بعد از desto/umso + صفت تفضیلی بلافاصله فعل می‌آید (جایگاه دوم) و بعد فاعل. معادل فارسی: «هرچه … ، (به همان اندازه) …».",
+   "fa": "با je …, desto/umso … بیان می‌کنیم که دو چیز هم‌زمان تغییر می‌کنند: «هرچه … ، همان‌قدر …». هر دو بخش صفت تفضیلی دارند. بخش je جملهٔ وابسته است: فعل صرف‌شده در آخر می‌آید. بخش desto/umso جملهٔ اصلی است: بعد از desto/umso + صفت تفضیلی بلافاصله فعل می‌آید، یعنی در جایگاه دوم، و بعد فاعل. معادل آن در دری: «هرچه … ، به همان اندازه …».",
    "table": {
     "head": [
      "",
@@ -1157,17 +1157,17 @@
     [
      "Je höher der Kredit *ist*, desto höher *sind* die Zinsen.",
      "The higher the loan, the higher the interest.",
-     "هرچه وام بالاتر باشد، سود آن هم بالاتر است."
+     "هرچه قرض بلندتر باشد، سود آن هم بلندتر است."
     ],
     [
      "Je früher man *spart*, umso besser *ist* die Rente.",
      "The earlier you save, the better the pension.",
-     "هرچه زودتر پس‌انداز کنید، مستمری بهتر است."
+     "هرچه زودتر پس‌انداز کنید، تقاعد بهتر است."
     ],
     [
      "Je mehr Leute online *einkaufen*, desto weniger Geschäfte *gibt* es.",
      "The more people shop online, the fewer shops there are.",
-     "هرچه مردم بیشتر آنلاین خرید کنند، مغازه‌ها کمتر می‌شوند."
+     "هرچه مردم بیشتر آنلاین سودا کنند، دکان‌ها کمتر می‌شوند."
     ],
     [
      "Je länger ich *arbeite*, desto müder *werde* ich.",
@@ -1176,14 +1176,14 @@
     ]
    ],
    "tip": "je-clause: verb last. desto-clause: comparative first, then verb, then subject (verb stays in position 2).",
-   "tipFa": "بخش je: فعل در آخر. بخش desto: اول صفت تفضیلی، بعد فعل، بعد فاعل (فعل در جایگاه دوم می‌ماند)."
+   "tipFa": "بخش je: فعل در آخر. بخش desto: اول صفت تفضیلی، بعد فعل، بعد فاعل؛ فعل در جایگاه دوم می‌ماند."
   },
   {
    "id": "g2",
    "tag": "partizip",
    "title": "Partizip II als Adjektiv",
    "en": "Many Partizip II forms can be used like adjectives in front of a noun and then get adjective endings: die gespeicherte PIN, ein ausgefülltes Formular, die übernommenen Daten. With transitive verbs the meaning is passive (die PIN, die gespeichert wurde); with verbs of change that take sein it is active/completed (der gestiegene Preis = der Preis, der gestiegen ist).",
-   "fa": "بسیاری از اسم‌مفعول‌ها (Partizip II) پیش از اسم مثل صفت به کار می‌روند و پایان صفت می‌گیرند: die gespeicherte PIN، ein ausgefülltes Formular، die übernommenen Daten. در فعل‌های متعدی معنای مجهول دارند (die PIN, die gespeichert wurde)؛ در فعل‌های تغییر حالت با sein معنای معلوم و انجام‌شده دارند (der gestiegene Preis = قیمتی که بالا رفته است).",
+   "fa": "بسیاری از اسم‌مفعول‌ها، یعنی Partizip II، پیش از اسم مثل صفت به کار می‌روند و پایان صفت می‌گیرند: die gespeicherte PIN، ein ausgefülltes Formular، die übernommenen Daten. در فعل‌های متعدی معنای مجهول دارند: die PIN, die gespeichert wurde. در فعل‌های تغییر حالت با sein معنای معلوم و انجام‌شده دارند: der gestiegene Preis یعنی قیمتی که بلند رفته است.",
    "table": {
     "head": [
      "Partizip II als Adjektiv",
@@ -1212,17 +1212,17 @@
     [
      "Bitte melden Sie die *gestohlene* Karte sofort.",
      "Please report the stolen card at once.",
-     "لطفاً کارت دزدیده‌شده را فوراً اطلاع دهید."
+     "لطفاً کارت دزدی‌شده را فوراً اطلاع دهید."
     ],
     [
      "Das *ausgefüllte* Formular schicke ich heute ab.",
      "I'll send off the completed form today.",
-     "فرم پرشده را امروز می‌فرستم."
+     "فورم پرشده را امروز می‌فرستم."
     ],
     [
      "Der *überwiesene* Betrag ist schon auf dem Konto.",
      "The transferred amount is already in the account.",
-     "مبلغ واریزشده الان در حساب است."
+     "مبلغ انتقال‌شده حالا در حساب است."
     ],
     [
      "Ich habe das *geprüfte* Angebot *angenommen*.",
@@ -1231,14 +1231,14 @@
     ]
    ],
    "tip": "Form the Partizip II as usual (gemacht, überwiesen), then add the adjective ending: die überwiesene Summe.",
-   "tipFa": "اسم‌مفعول را مثل همیشه بسازید (gemacht، überwiesen) و بعد پایان صفت را اضافه کنید: die überwiesene Summe."
+   "tipFa": "اسم‌مفعول را مثل همیشه بسازید: gemacht، überwiesen؛ و بعد پایان صفت را اضافه کنید: die überwiesene Summe."
   },
   {
    "id": "g3",
    "tag": "partizip",
    "title": "Partizip I als Adjektiv",
    "en": "The Partizip I is formed with the infinitive + d (steigen -> steigend, überzeugen -> überzeugend). Used in front of a noun it gets adjective endings and has an active, ongoing meaning: steigende Preise = Preise, die steigen.",
-   "fa": "Partizip I از مصدر + d ساخته می‌شود (steigen ← steigend، überzeugen ← überzeugend). پیش از اسم پایان صفت می‌گیرد و معنای معلوم و جاری دارد: steigende Preise = قیمت‌هایی که بالا می‌روند. در فارسی معمولاً با جملهٔ موصولی بعد از اسم می‌گوییم («قیمت‌هایی که بالا می‌روند») یا با پسوند «ـنده» («قیمت‌های رو به افزایش»).",
+   "fa": "Partizip I از مصدر + d ساخته می‌شود: steigen ← steigend، überzeugen ← überzeugend. پیش از اسم پایان صفت می‌گیرد و معنای معلوم و جاری دارد: steigende Preise یعنی قیمت‌هایی که بلند می‌روند. در دری معمولاً با جملهٔ موصولی بعد از اسم می‌گوییم: «قیمت‌هایی که بلند می‌روند»، یا با پسوند «ـنده»: «قیمت‌های رو به افزایش».",
    "table": {
     "head": [
      "Partizip I als Adjektiv",
@@ -1277,16 +1277,16 @@
     [
      "Ein *überzeugendes* Argument *fehlt* noch.",
      "A convincing argument is still missing.",
-     "هنوز یک دلیل متقاعدکننده کم است."
+     "هنوز یک دلیل قناعت‌بخش کم است."
     ],
     [
      "Das *klingelnde* Handy *liegt* in der Tasche.",
      "The ringing phone is in the bag.",
-     "گوشی زنگ‌خورنده توی کیف است."
+     "موبایل زنگ‌خورنده در کیف است."
     ]
    ],
    "tip": "Infinitive + d = Partizip I (active, happening now); Partizip II = finished or passive.",
-   "tipFa": "مصدر + d = Partizip I (معلوم، در حال انجام)؛ Partizip II = انجام‌شده یا مجهول."
+   "tipFa": "مصدر + d = Partizip I برای معلوم و در حال انجام؛ Partizip II برای انجام‌شده یا مجهول."
   }
  ],
  "redemittel": [
@@ -1358,7 +1358,7 @@
    "en": "Match each noun phrase with the verb that goes with it.",
    "fa": "هر گروه اسمی را با فعل مناسبش جور کنید.",
    "rule": "Money words come in fixed partnerships: ein Konto eröffnen, einen Kredit aufnehmen, eine Karte sperren.",
-   "ruleFa": "واژه‌های مربوط به پول همنشین ثابت دارند: ein Konto eröffnen، einen Kredit aufnehmen، eine Karte sperren.",
+   "ruleFa": "واژه‌های مربوط به پول همراه ثابت دارند: ein Konto eröffnen، einen Kredit aufnehmen، eine Karte sperren.",
    "type": "match",
    "pairs": [
     [
@@ -1399,9 +1399,9 @@
    "t": "Geld und Rechnungen",
    "h": "Ergänzen Sie die Wörter aus dem Kasten.",
    "en": "Fill in the words from the box.",
-   "fa": "واژه‌ها را از کادر در جای خالی بنویسید.",
+   "fa": "واژه‌ها را از چوکات در جاهای خالی بنویسید.",
    "rule": "Read the definition in each sentence: Einnahmen = money coming in, Ausgaben = money going out, Zinsen = the price of a loan.",
-   "ruleFa": "تعریف را در هر جمله بخوانید: Einnahmen = پولی که می‌آید، Ausgaben = پولی که می‌رود، Zinsen = بهای وام.",
+   "ruleFa": "تعریف را در هر جمله بخوانید: Einnahmen یعنی پولی که می‌آید، Ausgaben یعنی پولی که می‌رود، Zinsen یعنی بهای قرض.",
    "type": "gap",
    "bank": true,
    "text": "Wenn man sich Geld leiht, hat man {Schulden}. Das Geld, das eine Firma bekommt, sind die {Einnahmen}. Das Geld, das sie bezahlt, sind die {Ausgaben}. Für einen Kredit muss man {Zinsen} bezahlen. Wer die Miete nicht rechtzeitig überweist, bekommt eine {Mahnung}. Bei einer Überweisung ins Ausland muss man die {BIC} angeben. Die Miete ist immer am Ersten {fällig}. Für den Einkaufswagen brauche ich eine {Münze}, aber im Portemonnaie habe ich nur große {Scheine}."
@@ -1416,7 +1416,7 @@
    "en": "Which meaning fits? Match the idiom with its meaning.",
    "fa": "معنای مناسب را جور کنید.",
    "rule": "Idioms are not translated word for word: 'Geld wie Heu haben' means to be very rich.",
-   "ruleFa": "اصطلاح‌ها کلمه‌به‌کلمه ترجمه نمی‌شوند: «Geld wie Heu haben» یعنی خیلی پولدار بودن.",
+   "ruleFa": "اصطلاح‌ها کلمه‌به‌کلمه ترجمه نمی‌شوند: «Geld wie Heu haben» یعنی بسیار پولدار بودن.",
    "type": "match",
    "pairs": [
     [
@@ -1455,7 +1455,7 @@
    "en": "Fill in the comparative of the adjective in brackets.",
    "fa": "صفت تفضیلی را بنویسید.",
    "rule": "Both parts of je …, desto … need a comparative: lang -> länger, hoch -> höher, früh -> früher, viel -> mehr, wenig -> weniger.",
-   "ruleFa": "هر دو بخش je …, desto … صفت تفضیلی لازم دارند: lang ← länger، hoch ← höher، früh ← früher، viel ← mehr، wenig ← weniger.",
+   "ruleFa": "هر دو بخش je …, desto … صفت تفضیلی ضرورت دارند: lang ← länger، hoch ← höher، früh ← früher، viel ← mehr، wenig ← weniger.",
    "type": "gap",
    "lines": true,
    "text": "Je {länger} man spart, desto mehr Zinsen bekommt man. (lang)\nJe {höher} der Kredit ist, desto {höher} sind die Zinsen. (hoch · hoch)\nJe {früher} man spart, desto {besser} ist die Rente. (früh · gut)\nJe {mehr} Leute online einkaufen, desto {weniger} Läden gibt es. (viel · wenig)\nJe {größer} die Firma ist, desto {leichter} bekommt sie einen Kredit. (groß · leicht)"
@@ -1503,7 +1503,7 @@
    "t": "Beim Bankgespräch",
    "h": "Ergänzen Sie das Gespräch mit den Wörtern aus dem Kasten.",
    "en": "Complete the bank conversation with the words from the box.",
-   "fa": "گفت‌وگوی بانکی را با واژه‌های کادر کامل کنید.",
+   "fa": "گفت‌وگوی بانکی را با واژه‌های چوکات کامل کنید.",
    "rule": "Typical bank phrases: ein Konto eröffnen, Fragen zu den Konditionen, einen Kredit aufnehmen, monatlich zurückzahlen.",
    "ruleFa": "عبارت‌های رایج بانکی: ein Konto eröffnen، Fragen zu den Konditionen، einen Kredit aufnehmen، monatlich zurückzahlen.",
    "type": "gap",
@@ -1520,9 +1520,9 @@
    "t": "Hinweise der Bank",
    "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
    "en": "Match each text with a headline. Two headlines are left over.",
-   "fa": "برای هر متن تیتر مناسب را انتخاب کنید. دو تیتر اضافه است.",
+   "fa": "برای هر متن سرخط مناسب را انتخاب کنید. دو سرخط اضافی است.",
    "rule": "Find the key idea of each text (new card, secret number, loss, online use) and ignore details.",
-   "ruleFa": "ایدهٔ اصلی هر متن را پیدا کنید (کارت جدید، رمز، گم شدن، استفادهٔ آنلاین) و از جزئیات بگذرید.",
+   "ruleFa": "ایدهٔ اصلی هر متن را پیدا کنید: کارت جدید، رمز، گم شدن، استفادهٔ آنلاین؛ و از جزئیات بگذرید.",
    "type": "match",
    "long": true,
    "pairs": [
@@ -1556,7 +1556,7 @@
    "t": "Partizip II als Adjektiv",
    "h": "Ergänzen Sie das Partizip II in der richtigen Form.",
    "en": "Use the Partizip II of the verb in brackets as an adjective (with the correct ending).",
-   "fa": "اسم‌مفعول فعل داخل پرانتز را با پایان درست به‌صورت صفت بنویسید.",
+   "fa": "اسم‌مفعول فعل داخل قوس را با پایان درست به‌شکل صفت بنویسید.",
    "rule": "Partizip II + adjective ending: gestohlen -> die gestohlene Karte, überwiesen -> der überwiesene Betrag.",
    "ruleFa": "Partizip II + پایان صفت: gestohlen ← die gestohlene Karte، überwiesen ← der überwiesene Betrag.",
    "type": "gap",
@@ -1571,7 +1571,7 @@
    "t": "Partizip I als Adjektiv",
    "h": "Ergänzen Sie das Partizip I in der richtigen Form.",
    "en": "Use the Partizip I (infinitive + d) of the verb in brackets with the correct ending.",
-   "fa": "Partizip I (مصدر + d) فعل داخل پرانتز را با پایان درست بنویسید.",
+   "fa": "Partizip I، یعنی مصدر + d، فعل داخل قوس را با پایان درست بنویسید.",
    "rule": "Partizip I = infinitive + d + adjective ending: steigen -> die steigenden Preise.",
    "ruleFa": "Partizip I = مصدر + d + پایان صفت: steigen ← die steigenden Preise.",
    "type": "gap",
@@ -1586,7 +1586,7 @@
    "t": "Im Homeoffice",
    "h": "Schreiben Sie Sätze. Verwenden Sie das erste Verb als Partizip I.",
    "en": "Write sentences. Use the first verb as a Partizip I in front of the noun.",
-   "fa": "جمله بنویسید. فعل اول را به‌صورت Partizip I پیش از اسم به کار ببرید.",
+   "fa": "جمله بنویسید. فعل اول را به‌شکل Partizip I پیش از اسم به کار ببرید.",
    "rule": "Partizip I stands in front of the noun and takes the article ending: die wartenden Kunden, der steigende Preis.",
    "ruleFa": "Partizip I پیش از اسم می‌آید و پایان حرف تعریف را می‌گیرد: die wartenden Kunden، der steigende Preis.",
    "type": "build",
@@ -1636,7 +1636,7 @@
    "t": "Über Verhalten diskutieren",
    "h": "Ergänzen Sie die Ausdrücke aus dem Kasten.",
    "en": "Complete the opinion phrases with the words from the box.",
-   "fa": "عبارت‌های اظهار نظر را با واژه‌های کادر کامل کنید.",
+   "fa": "عبارت‌های اظهار نظر را با واژه‌های چوکات کامل کنید.",
    "rule": "Fixed phrases: kein Problem damit haben, akzeptieren, in Ordnung finden, okay sein, ablehnen.",
    "ruleFa": "عبارت‌های ثابت: kein Problem damit haben، akzeptieren، in Ordnung finden، okay sein، ablehnen.",
    "type": "gap",
@@ -1652,9 +1652,9 @@
    "t": "Die Geldbörse im Park",
    "h": "Bringen Sie die Geschichte in die richtige Reihenfolge.",
    "en": "Put the story in the correct order.",
-   "fa": "داستان را به ترتیب درست بچینید.",
+   "fa": "قصه را به ترتیب درست بچینید.",
    "rule": "A story follows time: situation, discovery, reaction, decision, result.",
-   "ruleFa": "داستان از ترتیب زمانی پیروی می‌کند: وضعیت، کشف، واکنش، تصمیم، نتیجه.",
+   "ruleFa": "قصه از ترتیب زمانی پیروی می‌کند: وضعیت، کشف، واکنش، تصمیم، نتیجه.",
    "type": "order",
    "items": [
     "An einem schönen Tag im Mai ging Lena im Park spazieren.",
@@ -1674,9 +1674,9 @@
    "t": "Verben mit her- und hin-",
    "h": "Wählen Sie her- oder hin-.",
    "en": "Choose her- or hin-. her- = towards the speaker, hin- = away from the speaker.",
-   "fa": "her- یا hin- را انتخاب کنید. her- = به سمت گوینده، hin- = دور از گوینده.",
+   "fa": "her- یا hin- را انتخاب کنید. her- یعنی به طرف گوینده، hin- یعنی دور از گوینده.",
    "rule": "her- shows movement towards the speaker, hin- shows movement away from the speaker.",
-   "ruleFa": "her- حرکت به سمت گوینده و hin- حرکت دور از گوینده را نشان می‌دهد.",
+   "ruleFa": "her- حرکت به طرف گوینده و hin- حرکت دور از گوینده را نشان می‌دهد.",
    "type": "choice",
    "lines": true,
    "text": "Du stehst unten, ich bin oben im Zimmer und rufe: Komm bitte [herauf*|hinauf]!\nIch stehe unten und kann nicht [heraufkommen|hinaufkommen*], die Haustür ist zu.\nDu bist im Haus und rufst: Komm [herein*|hinein], die Tür ist offen!\nIch stehe vor dem Haus und kann nicht [hereinkommen|hineinkommen*], die Tür ist zu.\nIch bin unten im Keller und rufe nach oben: Bring mir bitte die Kiste [herunter*|hinunter]!"
@@ -1882,7 +1882,7 @@
  "pron": {
   "title": "Aussprache: Wortakzent",
   "en": "Most German words are stressed on the first syllable of the stem. Inseparable prefixes (be-, er-, ver-, ge-) are not stressed: beSCHREIben, erFINden. Separable prefixes are stressed: EINzahlen, MITarbeiten. Words ending in -ion, -ent, -ieren take the stress on that syllable (InformaTION, KonsuMENT, GlobalisIErung). In compounds the first part is stressed: KONtogebühr.",
-  "fa": "در بیشتر واژه‌های آلمانی تکیه روی هجای اول ریشه است. پیشوندهای جدانشدنی (be-، er-، ver-، ge-) تکیه نمی‌گیرند: beSCHREIben، erFINden. پیشوندهای جداشدنی تکیه می‌گیرند: EINzahlen، MITarbeiten. واژه‌های دارای -ion، -ent، -ieren روی همان هجا تکیه می‌گیرند (InformaTION، KonsuMENT، GlobalisIErung). در واژه‌های مرکب جزء اول تکیه دارد: KONtogebühr.",
+  "fa": "در بیشتر واژه‌های آلمانی تکیه روی هجای اول ریشه است. پیشوندهای جدانشدنی، یعنی be-، er-، ver-، ge-، تکیه نمی‌گیرند: beSCHREIben، erFINden. پیشوندهای جداشدنی تکیه می‌گیرند: EINzahlen، MITarbeiten. واژه‌های دارای -ion، -ent، -ieren روی همان هجا تکیه می‌گیرند: InformaTION، KonsuMENT، GlobalisIErung. در واژه‌های مرکب جزء اول تکیه دارد: KONtogebühr.",
   "opts": [
    "1. Silbe",
    "2. Silbe",
@@ -1951,7 +1951,7 @@
  "writing": {
   "task": "Forum: „Soll man das Bargeld abschaffen?“ Schreiben Sie Ihre Meinung mit Argumenten (Pro und Contra). Verwenden Sie je …, desto … und mindestens ein Partizip als Adjektiv.",
   "en": "Forum: “Should cash be abolished?” Write your opinion with arguments (pro and contra). Use je …, desto … and at least one participle as an adjective.",
-  "fa": "انجمن: «آیا باید پول نقد برچیده شود؟» نظر خود را با دلیل (موافق و مخالف) بنویسید. از je …, desto … و دست‌کم یک صفتِ برگرفته از فعل (Partizip) استفاده کنید.",
+  "fa": "محفل بحث: «آیا باید پول نقد برچیده شود؟» نظر خود را با دلیل، هم موافق و هم مخالف، بنویسید. از je …, desto … و دست‌کم یک صفتِ برگرفته از فعل، یعنی Partizip، استفاده کنید.",
   "min": 60,
   "max": 100,
   "model": "Ich finde, man sollte das Bargeld nicht abschaffen. Man muss auch bedenken, dass nicht jeder eine Bankkarte hat. Je älter die Menschen sind, desto seltener nutzen sie Online-Banking. Ein weiterer Pluspunkt von Bargeld ist, dass man bei den Ausgaben den Überblick behält: Das bezahlte Geld sieht man sofort. Ich finde es in Ordnung, wenn man in Geschäften auch mit Karte zahlen kann. Aber die steigenden Gebühren der Banken sind für mich ein großes Problem. Deshalb bleibt Bargeld für mich wichtig.",
@@ -1986,7 +1986,7 @@
   {
    "task": "Rollenspiel in der Bank: Sie möchten ein Konto eröffnen oder einen Kredit aufnehmen. Fragen Sie nach Gebühren und Zinsen. Ihr Partner / Ihre Partnerin ist Bankangestellte/r.",
    "en": "Role play at the bank: you want to open an account or take out a loan. Ask about fees and interest. Your partner is the bank employee.",
-   "fa": "نقش‌آفرینی در بانک: می‌خواهید حساب باز کنید یا وام بگیرید. دربارهٔ کارمزد و سود بپرسید. شریک شما کارمند بانک است.",
+   "fa": "نقش‌آفرینی در بانک: می‌خواهید حساب باز کنید یا قرض بگیرید. دربارهٔ کارمزد و سود بپرسید. شریک شما کارمند بانک است.",
    "redemittel": [
     "Ich möchte gern ein Konto eröffnen.",
     "Wie hoch sind die Gebühren/Zinsen?",
@@ -2012,16 +2012,16 @@
   {
    "de": "Je höher der Kredit ist, desto höher sind die Zinsen.",
    "en": "The higher the loan, the higher the interest.",
-   "fa": "هرچه وام بالاتر باشد، سود آن بالاتر است.",
-   "note": "German: je-clause with the verb at the end; in the desto-clause the verb comes second (desto höher SIND die Zinsen). Persian uses 'هرچه … ، … ' and keeps the verb at the end in both parts.",
-   "noteFa": "آلمانی: بخش je با فعل در آخر؛ در بخش desto فعل در جایگاه دوم می‌آید (desto höher SIND die Zinsen). فارسی با «هرچه … ، …» در هر دو بخش فعل را در آخر نگه می‌دارد."
+   "fa": "هرچه قرض بلندتر باشد، سود آن بلندتر است.",
+   "note": "German: je-clause with the verb at the end; in the desto-clause the verb comes second (desto höher SIND die Zinsen). Dari uses 'هرچه … ، … ' and keeps the verb at the end in both parts.",
+   "noteFa": "آلمانی: بخش je با فعل در آخر؛ در بخش desto فعل در جایگاه دوم می‌آید: desto höher SIND die Zinsen. دری با «هرچه … ، …» در هر دو بخش فعل را در آخر نگه می‌دارد."
   },
   {
    "de": "Die steigenden Preise machen mir Sorgen.",
    "en": "The rising prices worry me.",
-   "fa": "قیمت‌هایی که بالا می‌روند مرا نگران می‌کنند.",
-   "note": "German puts the participle in front of the noun with an adjective ending (die steigenden Preise). Persian puts the description after the noun, either with a relative clause ('قیمت‌هایی که بالا می‌روند') or with an ezafe adjective ('قیمت‌های رو به افزایش').",
-   "noteFa": "آلمانی اسم‌فاعل/مفعول را پیش از اسم با پایان صفت می‌آورد (die steigenden Preise). فارسی توصیف را بعد از اسم می‌گذارد، یا با جملهٔ موصولی («قیمت‌هایی که بالا می‌روند») یا با صفت اضافی («قیمت‌های رو به افزایش»)."
+   "fa": "قیمت‌هایی که بلند می‌روند مرا نگران می‌کنند.",
+   "note": "German puts the participle in front of the noun with an adjective ending (die steigenden Preise). Dari puts the description after the noun, either with a relative clause ('قیمت‌هایی که بالا می‌روند') or with an ezafe adjective ('قیمت‌های رو به افزایش').",
+   "noteFa": "آلمانی اسم‌فاعل یا اسم‌مفعول را پیش از اسم با پایان صفت می‌آورد: die steigenden Preise. دری توصیف را بعد از اسم می‌گذارد، یا با جملهٔ موصولی: «قیمت‌هایی که بلند می‌روند»، یا با صفت اضافی: «قیمت‌های رو به افزایش»."
   }
  ]
 }

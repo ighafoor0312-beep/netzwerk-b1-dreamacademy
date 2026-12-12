@@ -121,13 +121,13 @@
    "geschaeft",
    "Geschäftsideen",
    "Business ideas",
-   "ایده‌های کسب‌وکار"
+   "ایده‌های تجارتی"
   ],
   [
    "wetter",
    "Wetter",
    "Weather",
-   "آب‌وهوا"
+   "آب و هوا"
   ],
   [
    "andere",
@@ -142,17 +142,17 @@
    "die Gegend",
    "-en",
    "area, region (rural area)",
-   "منطقه، ناحیه (ناحیهٔ روستایی)",
+   "ساحه، ناحیه (ناحیهٔ دهاتی)",
    "In dieser Gegend gibt es viele Felder und Wälder.",
    "There are many fields and forests in this area.",
-   "در این منطقه مزارع و جنگل‌های زیادی هست."
+   "در این ساحه زمین‌های زراعتی و جنگل‌های زیادی وجود دارد."
   ],
   [
    "land",
    "der Vorort",
    "-e",
    "suburb",
-   "حومه، شهرک اطراف شهر",
+   "حومه، ناحیهٔ اطراف شهر",
    "Wir wohnen in einem ruhigen Vorort von Köln.",
    "We live in a quiet suburb of Cologne.",
    "ما در یکی از حومه‌های آرام کلن زندگی می‌کنیم."
@@ -162,20 +162,20 @@
    "die Region",
    "-en",
    "region",
-   "منطقه، ناحیه",
+   "ساحه، ناحیه",
    "Diese Region ist für ihren Käse bekannt.",
    "This region is known for its cheese.",
-   "این منطقه به پنیرش معروف است."
+   "این ساحه به پنیرش مشهور است."
   ],
   [
    "land",
    "regional",
    "",
    "regional, local",
-   "منطقه‌ای، محلی",
+   "ساحوی، محلی",
    "Ich kaufe am liebsten regionale Produkte.",
    "I prefer to buy regional products.",
-   "من ترجیح می‌دهم محصولات محلی بخرم."
+   "من ترجیح می‌دهم اجناس محلی بخرم."
   ],
   [
    "land",
@@ -185,14 +185,14 @@
    "اروپایی",
    "Europäische Länder wollen gemeinsam weniger Müll produzieren.",
    "European countries want to produce less waste together.",
-   "کشورهای اروپایی می‌خواهند با هم زبالهٔ کمتری تولید کنند."
+   "کشورهای اروپایی می‌خواهند با هم کثافات کمتر تولید کنند."
   ],
   [
    "land",
    "die Herkunft",
    "¨-e",
    "origin",
-   "منشأ، خاستگاه",
+   "منشأ، مبدأ",
    "Auf der Verpackung steht die Herkunft des Obstes.",
    "The origin of the fruit is printed on the packaging.",
    "روی بسته‌بندی منشأ میوه نوشته شده است."
@@ -202,10 +202,10 @@
    "die Bevölkerung",
    "-en",
    "population",
-   "جمعیت، مردم",
+   "نفوس، مردم",
    "Die Bevölkerung in der Stadt wächst jedes Jahr.",
    "The population of the city grows every year.",
-   "جمعیت شهر هر سال بیشتر می‌شود."
+   "نفوس شهر هر سال بیشتر می‌شود."
   ],
   [
    "land",
@@ -215,7 +215,7 @@
    "شهروند (مرد)",
    "Jeder Bürger kann bei der Aktion mitmachen.",
    "Every citizen can take part in the campaign.",
-   "هر شهروندی می‌تواند در این اقدام شرکت کند."
+   "هر شهروند می‌تواند در این اقدام اشتراک کند."
   ],
   [
    "land",
@@ -225,7 +225,7 @@
    "شهروند (زن)",
    "Die Bürgerin beschwert sich über den Lärm der Autos.",
    "The citizen complains about the noise of the cars.",
-   "این شهروند از سر و صدای ماشین‌ها شکایت می‌کند."
+   "این شهروند از سر و صدای موترها شکایت می‌کند."
   ],
   [
    "umwelt",
@@ -242,10 +242,10 @@
    "das Trinkwasser",
    "Sg.",
    "drinking water",
-   "آب آشامیدنی",
+   "آب نوشیدنی",
    "In vielen Ländern ist sauberes Trinkwasser knapp.",
    "In many countries clean drinking water is scarce.",
-   "در بسیاری از کشورها آب آشامیدنی تمیز کم است."
+   "در بسیاری از کشورها آب نوشیدنی پاک کم است."
   ],
   [
    "umwelt",
@@ -255,7 +255,7 @@
    "زیست‌محیطی، اکولوژیک",
    "Wir kaufen ökologische Lebensmittel direkt beim Bauern.",
    "We buy ecological food directly from the farmer.",
-   "ما مواد غذایی اکولوژیک را مستقیم از کشاورز می‌خریم."
+   "ما مواد غذایی اکولوژیک را مستقیم از دهقان می‌خریم."
   ],
   [
    "umwelt",
@@ -272,10 +272,10 @@
    "die Ernte",
    "-n",
    "harvest",
-   "برداشت محصول",
+   "حاصلات",
    "Die Ernte war in diesem Jahr besonders gut.",
    "The harvest was especially good this year.",
-   "برداشت محصول امسال به‌ویژه خوب بود."
+   "حاصلات امسال به‌ویژه خوب بود."
   ],
   [
    "umwelt",
@@ -285,7 +285,7 @@
    "گاو",
    "Die Rinder stehen im Sommer auf der Weide.",
    "The cattle stand in the pasture in summer.",
-   "گاوها تابستان در چراگاه هستند."
+   "گاوها در تابستان در چراگاه هستند."
   ],
   [
    "umwelt",
@@ -315,7 +315,7 @@
    "آلوده کردن",
    "Autos und Fabriken verschmutzen die Luft.",
    "Cars and factories pollute the air.",
-   "ماشین‌ها و کارخانه‌ها هوا را آلوده می‌کنند."
+   "موترها و فابریکه‌ها هوا را آلوده می‌کنند."
   ],
   [
    "probl",
@@ -325,14 +325,14 @@
    "دشواری، مشکل",
    "Die größte Schwierigkeit ist der viele Plastikmüll.",
    "The biggest difficulty is the huge amount of plastic waste.",
-   "بزرگ‌ترین مشکل زبالهٔ پلاستیکی فراوان است."
+   "بزرگ‌ترین مشکل، کثافات پلاستیکی زیاد است."
   ],
   [
    "probl",
    "das Klima",
    "Sg.",
    "climate",
-   "اقلیم، آب‌وهوا",
+   "اقلیم، آب و هوا",
    "Das Klima verändert sich auf der ganzen Welt.",
    "The climate is changing all over the world.",
    "اقلیم در سراسر جهان در حال تغییر است."
@@ -345,44 +345,44 @@
    "تغییر اقلیم",
    "Der Klimawandel macht den Sommer immer heißer.",
    "Climate change makes the summer hotter and hotter.",
-   "تغییر اقلیم تابستان را هرچه گرم‌تر می‌کند."
+   "تغییر اقلیم تابستان را روز به روز گرم‌تر می‌کند."
   ],
   [
    "probl",
    "entstehen",
    "entsteht, entstand, ist entstanden",
    "to arise, to come into being",
-   "به وجود آمدن، پدید آمدن",
+   "به وجود آمدن، پیدا شدن",
    "Beim Autofahren entstehen viele Abgase.",
    "Driving produces a lot of exhaust fumes.",
-   "هنگام رانندگی گازهای خروجی زیادی به وجود می‌آید."
+   "در وقت دریوری گازهای خروجی زیادی به وجود می‌آید."
   ],
   [
    "probl",
    "der Abfall",
    "¨-e",
    "waste, rubbish",
-   "زباله، پسماند",
+   "کثافات، پسماند",
    "Den Abfall trennen wir zu Hause in vier Tonnen.",
    "At home we sort our waste into four bins.",
-   "ما در خانه زباله را در چهار سطل تفکیک می‌کنیم."
+   "ما در خانه کثافات را در چهار سطل جدا می‌کنیم."
   ],
   [
    "probl",
    "der Mülleimer",
    "-",
    "rubbish bin",
-   "سطل زباله",
+   "سطل کثافات",
    "Der Mülleimer in der Küche ist schon wieder voll.",
    "The bin in the kitchen is full again.",
-   "سطل زبالهٔ آشپزخانه دوباره پر شده است."
+   "سطل کثافات آشپزخانه دوباره پر شده است."
   ],
   [
    "probl",
    "der Kunststoff",
    "-e",
    "plastic, synthetic material",
-   "پلاستیک، ماده مصنوعی",
+   "پلاستیک، مادهٔ مصنوعی",
    "Viele Spielsachen bestehen aus Kunststoff.",
    "Many toys are made of plastic.",
    "بسیاری از اسباب‌بازی‌ها از پلاستیک ساخته شده‌اند."
@@ -392,7 +392,7 @@
    "landen",
    "",
    "to end up, to land",
-   "سر درآوردن، فرود آمدن",
+   "رسیدن، افتادن",
    "Zu viel Plastik landet im Meer.",
    "Too much plastic ends up in the sea.",
    "پلاستیک زیادی به دریا می‌رسد."
@@ -402,7 +402,7 @@
    "die Tonne",
    "-n",
    "bin, tonne",
-   "سطل بزرگ زباله، تُن",
+   "سطل بزرگ کثافات، تُن",
    "Die gelbe Tonne wird am Dienstag geleert.",
    "The yellow bin is emptied on Tuesday.",
    "سطل زرد روز سه‌شنبه خالی می‌شود."
@@ -415,7 +415,7 @@
    "گاز خروجی (اگزوز)",
    "Moderne Autos haben weniger schädliche Abgase.",
    "Modern cars have less harmful exhaust fumes.",
-   "ماشین‌های مدرن گازهای خروجی کمتر زیان‌آوری دارند."
+   "موترهای مدرن گازهای خروجی کمتر زیان‌آور دارند."
   ],
   [
    "probl",
@@ -425,7 +425,7 @@
    "آسیب رساندن",
    "Zu viel Lärm schadet der Gesundheit.",
    "Too much noise is bad for your health.",
-   "سر و صدای زیاد به سلامتی آسیب می‌زند."
+   "سر و صدای زیاد به صحت آسیب می‌رساند."
   ],
   [
    "probl",
@@ -435,7 +435,7 @@
    "زیان‌آور",
    "Manche Putzmittel sind schädlich für Fische.",
    "Some cleaning products are harmful to fish.",
-   "بعضی مواد شوینده برای ماهی‌ها زیان‌آورند."
+   "بعضی مواد پاک‌کننده برای ماهی‌ها زیان‌آورند."
   ],
   [
    "probl",
@@ -455,14 +455,14 @@
    "مصرف برق",
    "Mit LED-Lampen sinkt der Stromverbrauch deutlich.",
    "With LED lamps electricity consumption drops clearly.",
-   "با لامپ‌های ال‌ای‌دی مصرف برق به‌وضوح کاهش می‌یابد."
+   "با لامپ‌های ال‌ای‌دی مصرف برق به‌وضوح کم می‌شود."
   ],
   [
    "probl",
    "verschwenden",
    "",
    "to waste",
-   "هدر دادن، به هدر دادن",
+   "هدر دادن، ضایع کردن",
    "Wir sollten kein Wasser verschwenden.",
    "We shouldn't waste water.",
    "ما نباید آب را هدر بدهیم."
@@ -472,7 +472,7 @@
    "liegen (bei + D.)",
    "liegt, lag, hat gelegen",
    "to be at (a value)",
-   "بودن (در حد یک مقدار)",
+   "بودن (به اندازهٔ یک مقدار)",
    "Der Preis liegt bei etwa zwanzig Euro.",
    "The price is around twenty euros.",
    "قیمت حدود بیست یورو است."
@@ -485,7 +485,7 @@
    "نابود کردن، تخریب کردن",
    "Der Sturm hat viele Bäume im Park zerstört.",
    "The storm destroyed many trees in the park.",
-   "طوفان درختان زیادی را در پارک نابود کرد."
+   "طوفان درخت‌های زیادی را در پارک نابود کرد."
   ],
   [
    "schutz",
@@ -505,24 +505,24 @@
    "گزینهٔ جایگزین",
    "Der Bus ist eine gute Alternative zum Auto.",
    "The bus is a good alternative to the car.",
-   "اتوبوس جایگزین خوبی برای ماشین است."
+   "بس برای موتر جایگزین خوبی است."
   ],
   [
    "schutz",
    "das Pfand",
    "Sg.",
    "deposit",
-   "ودیعه (پول بطری برگشتی)",
+   "ودیعه (پول بوتل برگشتی)",
    "Auf Mehrwegflaschen zahlt man Pfand.",
    "You pay a deposit on reusable bottles.",
-   "روی بطری‌های چندبارمصرف ودیعه پرداخت می‌شود."
+   "برای بوتل‌های چندبارمصرف ودیعه پرداخته می‌شود."
   ],
   [
    "schutz",
    "verlangen",
    "",
    "to demand, to charge",
-   "درخواست کردن، طلب کردن",
+   "طلب کردن، گرفتن",
    "Der Supermarkt verlangt zehn Cent für eine Plastiktüte.",
    "The supermarket charges ten cents for a plastic bag.",
    "سوپرمارکت برای یک کیسهٔ پلاستیکی ده سنت می‌گیرد."
@@ -552,10 +552,10 @@
    "berechnen",
    "",
    "to calculate",
-   "محاسبه کردن",
+   "حساب کردن",
    "Im Internet kann man seinen CO2-Fußabdruck berechnen.",
    "On the internet you can calculate your carbon footprint.",
-   "در اینترنت می‌توان ردپای کربن خود را محاسبه کرد."
+   "در انترنت می‌توان ردپای کاربن خود را حساب کرد."
   ],
   [
    "schutz",
@@ -565,7 +565,7 @@
    "رکورد",
    "Im Sommer gab es einen Rekord bei der Hitze.",
    "In summer there was a record for heat.",
-   "تابستان رکوردی در گرما ثبت شد."
+   "در تابستان رکورد گرما ثبت شد."
   ],
   [
    "schutz",
@@ -575,17 +575,17 @@
    "نتیجه",
    "Das Resultat der Messung hat alle überrascht.",
    "The result of the measurement surprised everyone.",
-   "نتیجهٔ اندازه‌گیری همه را غافلگیر کرد."
+   "نتیجهٔ اندازه‌گیری همه را حیران کرد."
   ],
   [
    "eng",
    "die Aktion",
    "-en",
    "campaign, action",
-   "اقدام، کمپین",
+   "اقدام، کمپاین",
    "Bei der Aktion sammeln Kinder Müll im Park.",
    "In the campaign children collect rubbish in the park.",
-   "در این کمپین بچه‌ها در پارک زباله جمع می‌کنند."
+   "در این کمپاین بچه‌ها در پارک کثافات جمع می‌کنند."
   ],
   [
    "eng",
@@ -595,7 +595,7 @@
    "مخالف آن، علیه آن",
    "Ich bin dagegen, dass man den Wald abholzt.",
    "I am against cutting down the forest.",
-   "من مخالفم که جنگل را قطع کنند."
+   "من مخالف قطع کردن جنگل هستم."
   ],
   [
    "eng",
@@ -612,10 +612,10 @@
    "sich anschließen",
    "schließt sich an, schloss sich an, hat sich angeschlossen",
    "to join",
-   "پیوستن، ملحق شدن",
+   "پیوستن",
    "Ich möchte mich der Gruppe gern anschließen.",
    "I would like to join the group.",
-   "من دوست دارم به این گروه ملحق شوم."
+   "من دوست دارم به این گروه بپیوندم."
   ],
   [
    "eng",
@@ -632,10 +632,10 @@
    "sich beteiligen (an + D.)",
    "",
    "to take part (in)",
-   "شرکت کردن (در)",
+   "اشتراک کردن (در)",
    "Hast du dich an der Putzaktion beteiligt?",
    "Did you take part in the clean-up campaign?",
-   "آیا تو در اقدام پاکسازی شرکت کردی؟"
+   "آیا تو در اقدام پاکسازی اشتراک کردی؟"
   ],
   [
    "eng",
@@ -645,7 +645,7 @@
    "نجات دادن",
    "Mit dem Projekt wollen wir die Bienen retten.",
    "With the project we want to save the bees.",
-   "با این پروژه می‌خواهیم زنبورها را نجات دهیم."
+   "با این پروژه می‌خواهیم زنبورهای عسل را نجات بدهیم."
   ],
   [
    "eng",
@@ -655,14 +655,14 @@
    "محافظت کردن (در برابر)",
    "Wälder schützen uns vor Hitze und Staub.",
    "Forests protect us from heat and dust.",
-   "جنگل‌ها ما را از گرما و گرد و غبار محافظت می‌کنند."
+   "جنگل‌ها ما را از گرما و گرد و خاک محافظت می‌کنند."
   ],
   [
    "eng",
    "aufhalten",
    "hält auf, hielt auf, hat aufgehalten",
    "to stop, to hold back",
-   "متوقف کردن، جلوی چیزی را گرفتن",
+   "متوقف کردن، جلو چیزی را گرفتن",
    "Man kann den Klimawandel nicht mehr ganz aufhalten.",
    "Climate change can no longer be stopped completely.",
    "دیگر نمی‌توان تغییر اقلیم را کاملاً متوقف کرد."
@@ -675,7 +675,7 @@
    "متوقف کردن",
    "Die Bürger wollen den Bau der neuen Straße stoppen.",
    "The citizens want to stop the building of the new road.",
-   "شهروندان می‌خواهند ساخت جادهٔ جدید را متوقف کنند."
+   "شهروندان می‌خواهند ساخت سرک جدید را متوقف کنند."
   ],
   [
    "eng",
@@ -685,17 +685,17 @@
    "برداشتن (از زمین)",
    "Bitte heben Sie Ihren Müll auf und werfen Sie ihn weg.",
    "Please pick up your rubbish and throw it away.",
-   "لطفاً زبالهٔ خود را بردارید و دور بیندازید."
+   "لطفاً کثافات خود را بردارید و دور بیندازید."
   ],
   [
    "eng",
    "aufklären",
    "",
    "to inform, to educate",
-   "آگاه کردن، روشن کردن",
+   "آگاه ساختن",
    "Die Schule klärt die Kinder über Mülltrennung auf.",
    "The school educates the children about waste separation.",
-   "مدرسه بچه‌ها را دربارهٔ تفکیک زباله آگاه می‌کند."
+   "مکتب بچه‌ها را دربارهٔ جدا کردن کثافات آگاه می‌سازد."
   ],
   [
    "eng",
@@ -705,7 +705,7 @@
    "پرهیز کردن، اجتناب کردن",
    "Wer Verpackungen vermeidet, spart Geld und Müll.",
    "Whoever avoids packaging saves money and waste.",
-   "کسی که از بسته‌بندی پرهیز کند، پول و زباله را کم می‌کند."
+   "کسی که از بسته‌بندی پرهیز کند، پول و کثافات را کم می‌کند."
   ],
   [
    "eng",
@@ -715,7 +715,7 @@
    "مشاهده کردن",
    "Im Park beobachten wir Vögel und Insekten.",
    "In the park we watch birds and insects.",
-   "در پارک پرندگان و حشرات را مشاهده می‌کنیم."
+   "در پارک پرنده‌ها و حشرات را مشاهده می‌کنیم."
   ],
   [
    "eng",
@@ -725,7 +725,7 @@
    "کاشتن",
    "Am Samstag pflanzen wir zwanzig neue Bäume.",
    "On Saturday we plant twenty new trees.",
-   "شنبه بیست درخت جدید می‌کاریم."
+   "روز شنبه بیست درخت جدید می‌کاریم."
   ],
   [
    "geschaeft",
@@ -745,17 +745,17 @@
    "پیشرفت",
    "Der technische Fortschritt kann auch der Umwelt helfen.",
    "Technical progress can also help the environment.",
-   "پیشرفت فنی می‌تواند به محیط زیست هم کمک کند."
+   "پیشرفت تخنیکی می‌تواند به محیط زیست هم کمک کند."
   ],
   [
    "geschaeft",
    "die Marke",
    "-n",
    "brand",
-   "مارک، برند",
+   "مارک",
    "Diese Marke verwendet nur recyceltes Material.",
    "This brand uses only recycled material.",
-   "این برند فقط از مواد بازیافتی استفاده می‌کند."
+   "این مارک فقط از مواد بازیافتی استفاده می‌کند."
   ],
   [
    "geschaeft",
@@ -765,7 +765,7 @@
    "نیاز، تقاضا",
    "Der Bedarf an Solarstrom steigt jedes Jahr.",
    "The demand for solar power rises every year.",
-   "نیاز به برق خورشیدی هر سال بیشتر می‌شود."
+   "نیاز به برق آفتابی هر سال بیشتر می‌شود."
   ],
   [
    "geschaeft",
@@ -775,7 +775,7 @@
    "تحویل دادن، تأمین کردن",
    "Der Bauer liefert uns jede Woche frisches Gemüse.",
    "The farmer delivers fresh vegetables to us every week.",
-   "کشاورز هر هفته سبزی تازه برای ما می‌آورد."
+   "دهقان هر هفته سبزی تازه برای ما می‌آورد."
   ],
   [
    "geschaeft",
@@ -785,7 +785,7 @@
    "ترویج کردن، تشویق کردن",
    "Die Regierung fördert den Kauf von Elektroautos.",
    "The government promotes the purchase of electric cars.",
-   "دولت خرید ماشین‌های برقی را تشویق می‌کند."
+   "دولت خرید موترهای برقی را تشویق می‌کند."
   ],
   [
    "geschaeft",
@@ -795,17 +795,17 @@
    "مصرف کردن",
    "Alte Kühlschränke verbrauchen viel Strom.",
    "Old fridges use a lot of electricity.",
-   "یخچال‌های قدیمی برق زیادی مصرف می‌کنند."
+   "یخچال‌های کهنه برق زیادی مصرف می‌کنند."
   ],
   [
    "geschaeft",
    "verleihen",
    "verleiht, verlieh, hat verliehen",
    "to lend out, to rent out",
-   "قرض دادن، کرایه دادن",
+   "به امانت دادن",
    "In der Bibliothek verleiht man auch Werkzeug.",
    "At the library they also lend out tools.",
-   "در کتابخانه ابزار هم به امانت می‌دهند."
+   "در کتابخانه وسایل را هم به امانت می‌دهند."
   ],
   [
    "geschaeft",
@@ -825,17 +825,17 @@
    "ماندگار، قابل نگهداری",
    "H-Milch ist viele Wochen haltbar.",
    "UHT milk keeps for many weeks.",
-   "شیر پرچرب استریل چند هفته ماندگار است."
+   "شیر پرچرب استریل چند هفته می‌ماند."
   ],
   [
    "wetter",
    "der Blitz",
    "-e",
    "lightning",
-   "رعد و برق، صاعقه",
+   "رعد و برق، برق آسمانی",
    "Der Blitz hat in einen Baum eingeschlagen.",
    "Lightning struck a tree.",
-   "صاعقه به یک درخت خورد."
+   "برق آسمانی به یک درخت خورد."
   ],
   [
    "wetter",
@@ -872,10 +872,10 @@
    "hageln",
    "",
    "to hail",
-   "تگرگ آمدن",
+   "تگرگ باریدن",
    "Gestern hat es so stark gehagelt, dass die Ernte kaputt ist.",
    "Yesterday it hailed so heavily that the harvest is ruined.",
-   "دیروز آن‌قدر تگرگ آمد که محصول خراب شد."
+   "دیروز آن‌قدر تگرگ بارید که حاصلات خراب شد."
   ],
   [
    "wetter",
@@ -905,7 +905,7 @@
    "شدید، افراطی",
    "Extreme Hitze wird in Europa immer häufiger.",
    "Extreme heat is becoming more and more frequent in Europe.",
-   "گرمای شدید در اروپا هرچه بیشتر می‌شود."
+   "گرمای شدید در اروپا روز به روز بیشتر می‌شود."
   ],
   [
    "wetter",
@@ -915,27 +915,27 @@
    "مه‌آلود",
    "Am Morgen ist es oft neblig und kühl.",
    "In the morning it is often foggy and cool.",
-   "صبح‌ها اغلب مه‌آلود و خنک است."
+   "صبح‌ها اغلب مه‌آلود و سرد است."
   ],
   [
    "wetter",
    "feucht",
    "",
    "damp, humid",
-   "مرطوب، نمناک",
+   "مرطوب، نم‌دار",
    "Im Keller ist es feucht und kalt.",
    "It is damp and cold in the cellar.",
-   "زیرزمین نمناک و سرد است."
+   "زیرزمین نم‌دار و سرد است."
   ],
   [
    "wetter",
    "die Wettervorhersage",
    "-n",
    "weather forecast",
-   "پیش‌بینی هوا",
+   "پیش‌بینی وضع هوا",
    "Laut Wettervorhersage regnet es morgen den ganzen Tag.",
    "According to the weather forecast it rains all day tomorrow.",
-   "طبق پیش‌بینی هوا فردا تمام روز باران می‌آید."
+   "طبق پیش‌بینی وضع هوا فردا تمام روز باران می‌بارد."
   ],
   [
    "andere",
@@ -945,7 +945,7 @@
    "فقط، به‌تنهایی",
    "Allein die Herstellung des Handys verbraucht viel Wasser.",
    "The production of the phone alone uses a lot of water.",
-   "فقط تولید این گوشی آب زیادی مصرف می‌کند."
+   "فقط تولید این موبایل آب زیادی مصرف می‌کند."
   ],
   [
    "andere",
@@ -955,14 +955,14 @@
    "تا اینکه، برای اینکه",
    "Wir trennen den Müll, damit man vieles wiederverwenden kann.",
    "We separate the waste so that much of it can be reused.",
-   "ما زباله را تفکیک می‌کنیم تا بتوان خیلی چیزها را دوباره استفاده کرد."
+   "ما کثافات را جدا می‌کنیم تا بتوان بسیاری چیزها را دوباره استفاده کرد."
   ],
   [
    "andere",
    "um … zu",
    "",
    "in order to",
-   "برای اینکه، به منظور",
+   "به منظور، برای اینکه",
    "Ich nehme eine Tasche mit, um Plastik zu sparen.",
    "I bring a bag in order to save plastic.",
    "من کیسه‌ای با خودم می‌برم تا پلاستیک صرفه‌جویی کنم."
@@ -972,10 +972,10 @@
    "allerdings",
    "",
    "however, though",
-   "البته، با این حال",
+   "البته، با وجود این",
    "Das Elektroauto ist gut, allerdings noch ziemlich teuer.",
    "The electric car is good, but still quite expensive.",
-   "ماشین برقی خوب است، البته هنوز نسبتاً گران است."
+   "موتر برقی خوب است، البته هنوز نسبتاً گران است."
   ],
   [
    "andere",
@@ -985,17 +985,17 @@
    "دیدگاه، نظر",
    "Meiner Ansicht nach sollte Fleisch teurer werden.",
    "In my view meat should become more expensive.",
-   "به نظر من باید گوشت گران‌تر شود."
+   "به نظر من گوشت باید گران‌تر شود."
   ],
   [
    "andere",
    "der Durchschnitt",
    "Sg.",
    "average",
-   "میانگین",
+   "اوسط",
    "Im Durchschnitt verbraucht ein Haushalt 3.000 Kilowattstunden.",
    "On average a household uses 3,000 kilowatt hours.",
-   "به‌طور میانگین یک خانوار ۳۰۰۰ کیلووات‌ساعت مصرف می‌کند."
+   "به‌طور اوسط یک خانواده ۳۰۰۰ کیلووات‌ساعت مصرف می‌کند."
   ],
   [
    "andere",
@@ -1005,7 +1005,7 @@
    "دیدگاه، موضع",
    "Ich stehe auf dem Standpunkt, dass Bahnfahren billiger sein muss.",
    "My view is that train travel must be cheaper.",
-   "من بر این عقیده‌ام که قطار باید ارزان‌تر باشد."
+   "من این عقیده را دارم که ریل باید ارزان‌تر باشد."
   ],
   [
    "andere",
@@ -1022,20 +1022,20 @@
    "unterscheiden",
    "unterscheidet, unterschied, hat unterschieden",
    "to distinguish, to differentiate",
-   "تمایز قائل شدن، فرق گذاشتن",
+   "فرق گذاشتن",
    "Kannst du Bio-Eier von normalen Eiern unterscheiden?",
    "Can you tell organic eggs from normal eggs?",
-   "آیا می‌توانی تخم‌مرغ ارگانیک را از تخم‌مرغ معمولی تشخیص بدهی؟"
+   "آیا می‌توانی تخم ارگانیک را از تخم معمولی فرق کنی؟"
   ],
   [
    "andere",
    "die Steckdose",
    "-n",
    "socket",
-   "پریز برق",
+   "سوکت برق",
    "Zieh das Ladekabel bitte aus der Steckdose.",
    "Please pull the charging cable out of the socket.",
-   "لطفاً کابل شارژ را از پریز بکش."
+   "لطفاً کیبل شارژ را از سوکت بکش."
   ],
   [
    "andere",
@@ -1055,7 +1055,7 @@
    "الکترونیکی",
    "Elektronische Geräte gehören nicht in den Hausmüll.",
    "Electronic devices don't belong in household waste.",
-   "دستگاه‌های الکترونیکی جایشان در زبالهٔ خانگی نیست."
+   "وسایل الکترونیکی جایشان در کثافات خانگی نیست."
   ],
   [
    "andere",
@@ -1065,17 +1065,17 @@
    "نشانه، علامت",
    "Das Zeichen auf der Flasche zeigt, dass sie Pfand hat.",
    "The symbol on the bottle shows that it has a deposit.",
-   "علامت روی بطری نشان می‌دهد که ودیعه دارد."
+   "علامت روی بوتل نشان می‌دهد که ودیعه دارد."
   ],
   [
    "andere",
    "dienen (als + N.)",
    "",
    "to serve (as)",
-   "به عنوان چیزی خدمت کردن، کاربرد داشتن",
+   "به حیث چیزی استفاده شدن",
    "Alte Gläser dienen bei uns als Blumenvasen.",
    "Old jars serve as flower vases for us.",
-   "شیشه‌های قدیمی در خانهٔ ما به عنوان گلدان استفاده می‌شوند."
+   "بوتل‌های کهنه در خانهٔ ما به حیث گلدان استفاده می‌شوند."
   ],
   [
    "andere",
@@ -1085,14 +1085,14 @@
    "چرخاندن",
    "Dreh bitte die Heizung etwas herunter.",
    "Please turn the heating down a little.",
-   "لطفاً شوفاژ را کمی پایین بیاور."
+   "لطفاً بخاری را کمی پایین بیاور."
   ],
   [
    "andere",
    "extra",
    "",
    "extra, especially",
-   "اضافه، مخصوص",
+   "اضافی، مخصوص",
    "Für die Tüte muss man extra bezahlen.",
    "You have to pay extra for the bag.",
    "برای کیسه باید جداگانه پول داد."
@@ -1105,7 +1105,7 @@
    "مورد، حالت",
    "In diesem Fall ist Mehrweg die bessere Wahl.",
    "In this case reusable is the better choice.",
-   "در این مورد بطری چندبارمصرف انتخاب بهتری است."
+   "در این مورد بوتل چندبارمصرف انتخاب بهتری است."
   ],
   [
    "andere",
@@ -1115,7 +1115,7 @@
    "سرعت",
    "Bei hoher Geschwindigkeit verbraucht das Auto mehr Benzin.",
    "At high speed the car uses more petrol.",
-   "با سرعت زیاد ماشین بنزین بیشتری مصرف می‌کند."
+   "با سرعت زیاد موتر تیل بیشتری مصرف می‌کند."
   ],
   [
    "andere",
@@ -1145,17 +1145,17 @@
    "انتخاب درست کردن",
    "Beim Einkaufen kann man die richtige Wahl treffen.",
    "When shopping you can make the right choice.",
-   "هنگام خرید می‌توان انتخاب درست را کرد."
+   "وقت خرید می‌توان انتخاب درست کرد."
   ],
   [
    "andere",
    "umsonst",
    "",
    "free of charge, in vain",
-   "رایگان، بیهوده",
+   "مفت، بیهوده",
    "In der Tauschbörse bekommt man Kleidung umsonst.",
    "At the swap market you get clothes for free.",
-   "در بازار تعویض لباس را رایگان می‌گیرند."
+   "در بازار تبادلهٔ کالا مفت است."
   ],
   [
    "andere",
@@ -1165,7 +1165,7 @@
    "کاملاً، به کلی",
    "Der Müllberg ist völlig außer Kontrolle geraten.",
    "The mountain of rubbish has got completely out of control.",
-   "کوه زباله کاملاً از کنترل خارج شده است."
+   "کوه کثافات کاملاً از کنترول بیرون شده است."
   ],
   [
    "andere",
@@ -1195,7 +1195,7 @@
    "هر زمان، در هر لحظه",
    "Du kannst jederzeit bei der Aktion mitmachen.",
    "You can join the campaign at any time.",
-   "تو هر زمان می‌توانی در این اقدام شرکت کنی."
+   "تو هر وقت می‌توانی در این اقدام اشتراک کنی."
   ],
   [
    "andere",
@@ -1281,7 +1281,7 @@
    "tag": "komparativ",
    "title": "Komparativ und Superlativ vor Nomen",
    "en": "When a comparative or superlative stands before a noun, it is declined like a normal adjective: it gets the ending that fits article, gender, case and number. The superlative also gets the ending -st- / -est- (die beste Wahl). mehr and weniger never take an ending.",
-   "fa": "وقتی صفت تفضیلی یا عالی قبل از اسم می‌آید، مثل هر صفت دیگری صرف می‌شود: پسوند آن به حرف تعریف، جنسیت، حالت دستوری و مفرد/جمع بستگی دارد (مثلاً eine bessere Wahl). صفت عالی پسوند st- می‌گیرد (die beste Wahl). mehr و weniger هرگز پسوند نمی‌گیرند. در فارسی صفت قبل از اسم تغییر نمی‌کند، اما در آلمانی باید پسوند را بنویسید.",
+   "fa": "وقتی صفت تفضیلی یا عالی قبل از اسم می‌آید، مثل هر صفت دیگر صرف می‌شود. پسوند آن به حرف تعریف، جنسیت، حالت دستوری و مفرد یا جمع بستگی دارد. مثال: eine bessere Wahl. صفت عالی پسوند st- می‌گیرد. مثال: die beste Wahl. کلمه‌های mehr و weniger هرگز پسوند نمی‌گیرند. در دری صفت قبل از اسم تغییر نمی‌کند، اما در آلمانی باید پسوند را بنویسید.",
    "table": {
     "head": [
      "",
@@ -1320,7 +1320,7 @@
     [
      "Ich *suche* ein sparsameres Auto.",
      "I am looking for a more economical car.",
-     "من دنبال یک ماشین کم‌مصرف‌تر می‌گردم."
+     "من دنبال یک موتر کم‌مصرف‌تر می‌گردم."
     ],
     [
      "Das *ist* die beste Lösung für unsere Stadt.",
@@ -1335,18 +1335,18 @@
     [
      "Wir *haben* weniger Müll als früher *produziert*.",
      "We produced less waste than before.",
-     "ما نسبت به گذشته زبالهٔ کمتری تولید کردیم."
+     "ما نسبت به گذشته کثافات کمتر تولید کردیم."
     ]
    ],
    "tip": "Stem + -er / -st, then the normal adjective ending: ein besser-es Gerät, das best-e Gerät.",
-   "tipFa": "ریشه + er یا st، بعد پسوند معمول صفت: ein besseres Gerät، das beste Gerät."
+   "tipFa": "ریشه + er یا st، بعد پسوند معمول صفت. مثال: ein besseres Gerät, das beste Gerät."
   },
   {
    "id": "g2",
    "tag": "final",
    "title": "Nebensatz mit damit und um … zu (Finalsatz)",
    "en": "A final clause names the goal of an action. With damit the clause has its own subject and the verb goes to the end. With um … zu there is no subject; the verb stays in the infinitive with zu. Use um … zu only if both clauses have the same subject, otherwise only damit is possible.",
-   "fa": "جملهٔ هدف (Finalsatz) هدف یک کار را می‌گوید. با damit جمله فاعل خودش را دارد و فعل به آخر می‌رود. با um … zu فاعل ندارد و فعل به صورت مصدر با zu می‌آید. اگر فاعل دو جمله یکی باشد می‌توانید هر دو را به کار ببرید؛ اگر فاعل‌ها فرق دارند فقط damit درست است. معادل فارسی هر دو معمولاً «تا / برای اینکه» است.",
+   "fa": "جملهٔ هدف یعنی Finalsatz. این جمله هدف یک کار را می‌گوید. با damit جمله فاعل خودش را دارد و فعل به آخر می‌رود. با um … zu فاعل ندارد و فعل به شکل مصدر با zu می‌آید. اگر فاعل هر دو جمله یکی باشد، می‌توانید هر دو را به کار ببرید. اگر فاعل‌ها فرق دارند، فقط damit درست است. در دری هر دو معمولاً با «تا» یا «برای اینکه» ترجمه می‌شوند.",
    "table": {
     "head": [
      "",
@@ -1375,7 +1375,7 @@
     [
      "Die Stadt *baut* Radwege, damit mehr Leute Rad *fahren*.",
      "The city builds cycle paths so that more people cycle.",
-     "شهر مسیر دوچرخه می‌سازد تا افراد بیشتری دوچرخه‌سواری کنند."
+     "شهر سرک بایسکل می‌سازد تا افراد بیشتری بایسکل‌سواری کنند."
     ],
     [
      "Ich *nehme* eine Tasche *mit*, um Plastik zu *sparen*.",
@@ -1385,7 +1385,7 @@
     [
      "Wir *trennen* den Müll, damit man vieles wieder *verwenden* kann.",
      "We separate the waste so that a lot can be reused.",
-     "ما زباله را تفکیک می‌کنیم تا بتوان خیلی چیزها را دوباره استفاده کرد."
+     "ما کثافات را جدا می‌کنیم تا بتوان بسیاری چیزها را دوباره استفاده کرد."
     ],
     [
      "Er *lernt* Deutsch, um in Berlin zu *arbeiten*.",
@@ -1445,9 +1445,9 @@
    "t": "Umweltwörter",
    "h": "Ergänzen Sie die Wörter aus dem Kasten.",
    "en": "Fill in the words from the box.",
-   "fa": "واژه‌ها را از کادر در جای خالی بنویسید.",
+   "fa": "کلمه‌ها را از چوکات در جای خالی بنویسید.",
    "rule": "Learn each word with its definition: nouns keep their article, so think of the whole phrase (der Abfall = what you throw away).",
-   "ruleFa": "هر واژه را با تعریفش یاد بگیرید و اسم‌ها را همراه artikel حفظ کنید (der Abfall = چیزی که دور می‌ریزیم).",
+   "ruleFa": "هر کلمه را با تعریفش یاد بگیرید و اسم‌ها را با artikel حفظ کنید. مثال: der Abfall = چیزی که دور می‌اندازیم.",
    "type": "gap",
    "bank": true,
    "lines": true,
@@ -1461,9 +1461,9 @@
    "t": "Aktion im Park",
    "h": "Welches Wort passt? Wählen Sie.",
    "en": "Choose the word that fits.",
-   "fa": "واژهٔ مناسب را انتخاب کنید.",
+   "fa": "کلمهٔ مناسب را انتخاب کنید.",
    "rule": "Check which verb fits the object and the grammar: sich engagieren, sich anschließen (+ D.), schützen (+ A.), vermeiden (+ A.).",
-   "ruleFa": "ببینید کدام فعل با مفعول و ساختار جمله می‌خواند: sich engagieren، sich anschließen، schützen، vermeiden.",
+   "ruleFa": "ببینید کدام فعل با مفعول و ساختار جمله می‌خواند: sich engagieren, sich anschließen, schützen, vermeiden.",
    "type": "choice",
    "text": "In unserer Region [engagieren*|beobachten|verlangen] sich viele Menschen für den Umweltschutz. Jedes Frühjahr [pflanzen*|verleihen|zerstören] wir Bäume am Fluss. Das hilft, das Klima zu [schützen*|schaden|verbrauchen]. Wer sich der Gruppe [anschließen*|aufklären|messen] möchte, kann jederzeit kommen. Wir wollen Plastik [vermeiden*|verteilen|landen], denn zu viel Müll [landet*|liefert|zählt] im Meer. Die Aktion wird von der Stadt [unterstützt*|gehagelt|gedonnert]."
   },
@@ -1475,9 +1475,9 @@
    "t": "Start-up mit Ideen",
    "h": "Ergänzen Sie den Text.",
    "en": "Complete the text with the words from the box.",
-   "fa": "متن را با واژه‌های کادر کامل کنید.",
+   "fa": "متن را با کلمه‌های چوکات کامل کنید.",
    "rule": "Use the form that fits the sentence: infinitive after a modal verb (wollen … gründen), noun after an article.",
-   "ruleFa": "شکل مناسب جمله را بنویسید: مصدر بعد از فعل وجهی (wollen … gründen) و اسم بعد از حرف تعریف.",
+   "ruleFa": "شکل مناسب جمله را بنویسید. بعد از فعل وجهی مصدر می‌آید، مثل wollen … gründen. بعد از حرف تعریف اسم می‌آید.",
    "type": "gap",
    "bank": true,
    "text": "Zwei Studenten wollen ein Start-up {gründen}. Sie holen Obst vom Bauern, das nicht mehr schön aussieht, aber noch {haltbar} ist. Ein Fahrer {liefert} das Obst jede Woche an Restaurants. So gibt es weniger {Verschwendung} von Lebensmitteln. Der {Bedarf} ist groß, denn viele Menschen wollen etwas für die Umwelt tun. Mit einer eigenen {Marke} wollen die beiden bald bekannt werden."
@@ -1490,9 +1490,9 @@
    "t": "Das Wetter",
    "h": "Ergänzen Sie die Wetterwörter.",
    "en": "Fill in the weather words from the box.",
-   "fa": "واژه‌های آب‌وهوا را در جای خالی بنویسید.",
+   "fa": "کلمه‌های آب و هوا را در جای خالی بنویسید.",
    "rule": "First lightning (der Blitz), then thunder (donnern). Weather verbs are impersonal: es blitzt, es donnert, es hagelt.",
-   "ruleFa": "افعال آب‌وهوا بی‌شخص‌اند: es blitzt، es donnert، es hagelt. اول برق (der Blitz)، بعد رعد.",
+   "ruleFa": "فعل‌های آب و هوا بی‌شخص‌اند: es blitzt, es donnert, es hagelt. اول برق، بعد رعد.",
    "type": "gap",
    "bank": true,
    "lines": true,
@@ -1507,9 +1507,9 @@
    "t": "Aktionen für Mensch und Natur",
    "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
    "en": "Match each text to a headline. Two headlines are left over.",
-   "fa": "برای هر متن تیتر مناسب را انتخاب کنید. دو تیتر اضافه است.",
+   "fa": "برای هر متن عنوان مناسب را انتخاب کنید. دو عنوان اضافی است.",
    "rule": "Look for the key idea of each text (what do the people do and why?), not for single matching words.",
-   "ruleFa": "به دنبال ایدهٔ اصلی هر متن باشید (مردم چه می‌کنند و چرا؟) نه فقط واژه‌های مشابه.",
+   "ruleFa": "به دنبال ایدهٔ اصلی هر متن باشید. مردم چه می‌کنند و چرا؟ فقط به کلمه‌های مشابه نگاه نکنید.",
    "type": "match",
    "long": true,
    "pairs": [
@@ -1545,7 +1545,7 @@
    "en": "Choose the correct form.",
    "fa": "شکل درست را انتخاب کنید.",
    "rule": "Comparative or superlative before a noun takes the adjective ending. Superlative: always with the definite article (die beste Wahl), never with ein-.",
-   "ruleFa": "صفت تفضیلی/عالی قبل از اسم پسند صفت می‌گیرد. صفت عالی معمولاً با حرف تعریف معین می‌آید.",
+   "ruleFa": "صفت تفضیلی یا عالی قبل از اسم پسوند صفت می‌گیرد. صفت عالی معمولاً با حرف تعریف معین می‌آید.",
    "type": "choice",
    "lines": true,
    "text": "Für kurze Strecken ist das Fahrrad die [umweltfreundlichste*|umweltfreundlichsten|umweltfreundlichster] Alternative.\nIch suche ein [sparsameres*|sparsamer|sparsamerer] Auto.\nDas war der [heißeste*|heißesten|heißer] Sommer seit Jahren.\nEine [bessere*|besser|beste] Idee hatte ich leider nicht.\nIm Bio-Laden bekommt man die [frischesten*|frischeste|frischer] Eier.\nUnsere Nachbarn haben ein [kleineres*|kleiner|kleinerem] Haus als wir."
@@ -1560,7 +1560,7 @@
    "en": "Fill in the adjective as a comparative or superlative with the right ending.",
    "fa": "صفت را به شکل تفضیلی یا عالی با پسوند درست بنویسید.",
    "rule": "Adjective in brackets + -er / -st + case ending. mehr and weniger stay without an ending.",
-   "ruleFa": "صفت داخل پرانتز + er یا st + پسوند حالت. mehr و weniger پسوند نمی‌گیرند.",
+   "ruleFa": "صفت داخل قوس + er یا st + پسوند حالت. mehr و weniger پسوند نمی‌گیرند.",
    "type": "gap",
    "lines": true,
    "text": "Wir kaufen lieber ein {sparsameres} Gerät. (sparsam)\nDas ist die {beste} Lösung für unsere Stadt. (gut)\nIch suche eine {günstigere} Alternative zum Auto. (günstig)\nIm Winter verbrauchen wir {mehr} Strom als im Sommer. (viel)\nDas war der {schlimmste} Sturm des Jahres. (schlimm)\nEr hat {weniger} Abfall als seine Nachbarn. (wenig)"
@@ -1624,9 +1624,9 @@
    "t": "Leserbriefe: Mehrwegbecher",
    "h": "Lesen Sie die Leserbriefe. Sind die Aussagen richtig oder falsch?",
    "en": "Read the letters to the editor. Are the statements true or false?",
-   "fa": "نامه‌ها را بخوانید. جمله‌ها درست‌اند یا نادرست؟",
+   "fa": "نامه‌ها را بخوانید. جمله‌ها درست‌اند یا غلط؟",
    "rule": "Read each statement and find the exact place in the text. Watch for words like „nur“, „aber“, „wenn“: they often change the meaning.",
-   "ruleFa": "هر جمله را با بخش مربوط در متن تطبیق دهید. به واژه‌هایی مثل nur، aber و wenn توجه کنید؛ معنی را عوض می‌کنند.",
+   "ruleFa": "هر جمله را با بخش مربوط در متن مقایسه کنید. به کلمه‌هایی مثل nur, aber و wenn توجه کنید. آنها معنی را تغییر می‌دهند.",
    "type": "choice",
    "lines": true,
    "text": "Petra: Ich finde Mehrwegbecher super. Man muss nur etwas Pfand zahlen und der Müllberg wird kleiner. Warum sollte man dagegen sein?\nTom: Für mich ist das nichts. Ich habe morgens keine Zeit, den Becher zurückzubringen. Papierbecher sind einfacher.\nSibel: Ich bin dafür, aber nur, wenn alle Cafés mitmachen. Sonst bringt es nichts.\n1. Petra ist gegen Mehrwegbecher. [richtig|falsch*]\n2. Tom nennt Zeitmangel als Grund. [richtig*|falsch]\n3. Tom findet Papierbecher einfacher. [richtig*|falsch]\n4. Sibel ist grundsätzlich dagegen. [richtig|falsch*]\n5. Sibel möchte, dass viele Cafés mitmachen. [richtig*|falsch]"
@@ -1660,9 +1660,9 @@
    "t": "Meinung äußern",
    "h": "Welches Wort passt in das Redemittel?",
    "en": "Which word completes the phrase?",
-   "fa": "کدام واژه عبارت را کامل می‌کند؟",
+   "fa": "کدام کلمه عبارت را کامل می‌کند؟",
    "rule": "Fixed phrases: meiner Meinung nach, überzeugt sein, auf dem Standpunkt stehen, recht haben, jemandem widersprechen.",
-   "ruleFa": "عبارت‌های ثابت: meiner Meinung nach، überzeugt sein، auf dem Standpunkt stehen، recht haben، jemandem widersprechen.",
+   "ruleFa": "عبارت‌های ثابت: meiner Meinung nach, überzeugt sein, auf dem Standpunkt stehen, recht haben, jemandem widersprechen.",
    "type": "choice",
    "lines": true,
    "text": "Meiner Meinung [nach*|von|zu] sollte man weniger Fleisch essen.\nIch bin davon [überzeugt*|überzeugen|überzeugend], dass Bio besser ist.\nIch stehe auf dem [Standpunkt*|Gedanken|Meinen], dass Bahnfahren billiger sein muss.\nDa hast du völlig [recht*|richtig|wahr].\nDa muss ich dir leider [widersprechen*|gefallen|fragen].\nDieser Ansicht bin ich [auch*|nur|gar]."
@@ -1675,9 +1675,9 @@
    "t": "Nomen mit -ung",
    "h": "Bilden Sie aus dem Verb ein Nomen auf -ung.",
    "en": "Form a noun with -ung from the verb in brackets.",
-   "fa": "از فعل داخل پرانتز اسمی با پسوند -ung بسازید.",
+   "fa": "از فعل داخل قوس اسمی با پسوند -ung بسازید.",
    "rule": "Verb stem + -ung gives a feminine noun (die Rettung). Verbs on -eln/-ern: sammeln -> die Sammlung (the -e- falls away).",
-   "ruleFa": "ریشهٔ فعل + ung اسم مؤنث (die) می‌سازد. در فعل‌های -eln: sammeln ← die Sammlung (e حذف می‌شود).",
+   "ruleFa": "ریشهٔ فعل + ung اسم مؤنث با die می‌سازد. در فعل‌های -eln حرف e حذف می‌شود: sammeln ← die Sammlung.",
    "type": "gap",
    "lines": true,
    "text": "Die {Verschmutzung} der Flüsse ist gefährlich für die Fische. (verschmutzen)\nDie {Planung} für die Putzaktion dauert zwei Wochen. (planen)\nNach der {Veränderung} des Klimas gibt es mehr Stürme. (verändern)\nIn der {Sammlung} der Museums liegen alte Postkarten. (sammeln)\nDie {Erfahrung} zeigt, dass kleine Aktionen viel bewirken. (erfahren)\nDie {Rettung} der Bienen ist uns wichtig. (retten)"
@@ -1862,7 +1862,7 @@
  "pron": {
   "title": "Aussprache: lange Sätze sprechen – zuerst die Wortbetonung",
   "en": "Long sentences are easier when every long word has the right stress. Listen: on which syllable is the main stress? Then say a long sentence in word groups and stress only one word per group.",
-  "fa": "برای خواندن جمله‌های بلند اول باید تکیهٔ هر واژهٔ بلند را درست بگذارید. گوش کنید: تکیهٔ اصلی روی کدام هجاست؟ سپس جملهٔ بلند را در گروه‌های کوچک بخوانید و در هر گروه فقط یک واژه را قوی‌تر بگویید.",
+  "fa": "برای خواندن جمله‌های بلند اول باید تکیهٔ هر کلمهٔ بلند را درست بگذارید. گوش کنید: تکیهٔ اصلی روی کدام هجاست؟ سپس جملهٔ بلند را در گروه‌های کوچک بخوانید و در هر گروه فقط یک کلمه را قوی‌تر بگویید.",
   "opts": [
    "1. Silbe",
    "2. Silbe",
@@ -1930,7 +1930,7 @@
  "writing": {
   "task": "Die Stadt überlegt, Plastiktüten in allen Geschäften zu verbieten. Schreiben Sie einen Kommentar für die Online-Zeitung (ca. 80 Wörter): Nennen Sie Ihre Meinung, geben Sie mindestens zwei Gründe an und sagen Sie, was Sie selbst tun.",
   "en": "The city is thinking about banning plastic bags in all shops. Write a comment for the online newspaper (about 80 words): give your opinion, give at least two reasons and say what you do yourself.",
-  "fa": "شهر می‌خواهد کیسه‌های پلاستیکی را در همهٔ فروشگاه‌ها ممنوع کند. برای روزنامهٔ آنلاین نظری بنویسید (حدود ۸۰ کلمه): نظرتان را بگویید، دست‌کم دو دلیل بیاورید و بگویید خودتان چه می‌کنید.",
+  "fa": "شهر می‌خواهد کیسه‌های پلاستیکی را در همهٔ دکان‌ها ممنوع کند. برای روزنامهٔ آنلاین نظری بنویسید (حدود ۸۰ کلمه). نظرتان را بگویید، دست‌کم دو دلیل بیاورید و بگویید خودتان چه می‌کنید.",
   "min": 60,
   "max": 100,
   "model": "Ich bin der Meinung, dass die Stadt Plastiktüten verbieten sollte. Meiner Meinung nach ist die Stofftasche die bessere Alternative, weil man sie jahrelang benutzen kann. Viele Geschäfte verlangen schon Geld für Tüten, damit die Kunden weniger davon kaufen. Außerdem landet zu viel Plastik im Meer. Ein Verbot ist vielleicht nicht die einfachste Lösung, aber es ist die günstigste Maßnahme. Ich nehme immer einen Beutel mit, um Müll zu vermeiden. Darum stehe ich auf dem Standpunkt, dass alle mitmachen sollten.",
@@ -1961,7 +1961,7 @@
   {
    "task": "Stellen Sie eine Umweltaktion vor, die Sie kennen oder erfinden (z. B. Putzaktion, Baumpflanzen, Repair-Café). Sagen Sie: Was ist das Ziel? Wer macht mit? Wie finden Sie die Aktion?",
    "en": "Present an environmental campaign that you know or invent. What is the goal? Who takes part? What do you think of it?",
-   "fa": "یک اقدام زیست‌محیطی را که می‌شناسید یا خودتان می‌سازید معرفی کنید. هدف چیست؟ چه کسانی شرکت می‌کنند؟ نظرتان دربارهٔ آن چیست؟",
+   "fa": "یک اقدام زیست‌محیطی را که می‌شناسید یا خودتان می‌سازید معرفی کنید. هدف چیست؟ چه کسانی در آن شرکت می‌کنند؟ نظرتان دربارهٔ آن چیست؟",
    "redemittel": [
     "Ich habe schon von … gehört.",
     "Bei der Aktion geht es um …",
@@ -1974,7 +1974,7 @@
   {
    "task": "Diskutieren Sie: Soll es in der Innenstadt ein Autoverbot geben? Nennen Sie Ihre Meinung und reagieren Sie auf ein Gegenargument.",
    "en": "Discuss: should cars be banned in the city centre? Give your opinion and react to a counter-argument.",
-   "fa": "بحث کنید: آیا باید ورود ماشین به مرکز شهر ممنوع شود؟ نظرتان را بگویید و به یک استدلال مخالف پاسخ دهید.",
+   "fa": "بحث کنید: آیا باید داخل شدن موتر به مرکز شهر ممنوع شود؟ نظرتان را بگویید و به یک دلیل مخالف جواب بدهید.",
    "redemittel": [
     "Ich bin der Meinung, dass …",
     "Da hast du völlig recht.",
@@ -1989,16 +1989,16 @@
   {
    "de": "Ich nehme eine Tasche mit, damit ich weniger Plastik brauche.",
    "en": "I bring a bag so that I need less plastic.",
-   "fa": "من یک کیسه با خودم می‌برم تا پلاستیک کمتری لازم داشته باشم.",
+   "fa": "من یک کیسه با خود می‌برم تا پلاستیک کمتر لازم داشته باشم.",
    "note": "In German, damit starts a subordinate clause and the conjugated verb moves to the end. Persian uses „تا“ plus the subjunctive; the verb is also near the end, but the German rule is strict. With the same subject German can also use um … zu + infinitive.",
-   "noteFa": "در آلمانی damit جملهٔ پیرو می‌سازد و فعل صرف‌شده حتماً به آخر می‌رود. در فارسی «تا» + وجه التزامی می‌آید. اگر فاعل یکسان باشد در آلمانی می‌توان um … zu + مصدر هم گفت (Ich nehme eine Tasche mit, um Plastik zu sparen)."
+   "noteFa": "در آلمانی damit جملهٔ پیرو می‌سازد و فعل صرف‌شده حتماً به آخر می‌رود. در دری «تا» + وجه التزامی می‌آید. اگر فاعل یکسان باشد، در آلمانی می‌توان um … zu + مصدر هم گفت. مثال: Ich nehme eine Tasche mit, um Plastik zu sparen."
   },
   {
    "de": "Das ist ein besseres Gerät als das alte.",
    "en": "That is a better device than the old one.",
-   "fa": "این دستگاهی بهتر از دستگاه قدیمی است.",
+   "fa": "این دستگاه بهتر از دستگاه کهنه است.",
    "note": "In German the comparative before a noun gets an adjective ending (ein bess-eres Gerät). In Persian the adjective follows the noun and does not change. Comparison is made with „als“, in Persian with „از“.",
-   "noteFa": "در آلمانی صفت تفضیلی قبل از اسم پسوند می‌گیرد (ein besseres Gerät) و باید پسوند را با حرف تعریف و جنسیت تطبیق دهید. در فارسی صفت بعد از اسم می‌آید و تغییر نمی‌کند. مقایسه در آلمانی با als و در فارسی با «از» است."
+   "noteFa": "در آلمانی صفت تفضیلی قبل از اسم پسوند می‌گیرد، مثل ein besseres Gerät. باید پسوند را با حرف تعریف و جنسیت تطبیق دهید. در دری صفت بعد از اسم می‌آید و تغییر نمی‌کند. مقایسه در آلمانی با als و در دری با «از» است."
   }
  ]
 }

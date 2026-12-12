@@ -139,7 +139,7 @@
    "جمع، اجتماع، همبستگی",
    "In einer Gemeinschaft hilft man sich gegenseitig.",
    "In a community people help one another.",
-   "در یک جمع، افراد به هم کمک می‌کنند."
+   "در یک جمع، مردم به یکدیگر کمک می‌کنند."
   ],
   [
    "mit",
@@ -149,7 +149,7 @@
    "جامعه",
    "Unsere Gesellschaft wird immer bunter.",
    "Our society is becoming more and more diverse.",
-   "جامعهٔ ما روزبه‌روز رنگارنگ‌تر می‌شود."
+   "جامعهٔ ما روز به روز رنگارنگ‌تر می‌شود."
   ],
   [
    "mit",
@@ -179,7 +179,7 @@
    "احترام",
    "Man sollte älteren Menschen mit Respekt begegnen.",
    "One should treat older people with respect.",
-   "باید با سالمندان با احترام رفتار کرد."
+   "با کهن‌سالان باید با احترام رفتار کرد."
   ],
   [
    "mit",
@@ -219,7 +219,7 @@
    "همبستگی",
    "Nach dem Hochwasser gab es viel Solidarität.",
    "After the flood there was a lot of solidarity.",
-   "بعد از سیل همبستگی زیادی دیده شد."
+   "بعد از سیلاب همبستگی زیادی دیده شد."
   ],
   [
    "mit",
@@ -229,7 +229,7 @@
    "عدالت",
    "Kinder haben ein starkes Gefühl für Gerechtigkeit.",
    "Children have a strong sense of justice.",
-   "بچه‌ها حس قوی‌ای نسبت به عدالت دارند."
+   "کودکان حس قوی‌ای نسبت به عدالت دارند."
   ],
   [
    "mit",
@@ -259,7 +259,7 @@
    "شجاعت مدنی",
    "Zivilcourage zeigt, wer bei Streit nicht wegsieht.",
    "Anyone who doesn't look away during a fight shows moral courage.",
-   "کسی که هنگام دعوا نگاهش را برنمی‌گرداند، شجاعت مدنی دارد."
+   "کسی که هنگام جنجال نگاهش را برنمی‌گرداند، شجاعت مدنی دارد."
   ],
   [
    "mit",
@@ -269,7 +269,7 @@
    "امنیت، ایمنی",
    "Die Sicherheit der Kinder steht an erster Stelle.",
    "The children's safety comes first.",
-   "امنیت بچه‌ها در اولویت است."
+   "امنیت کودکان در اولویت است."
   ],
   [
    "mit",
@@ -279,7 +279,7 @@
    "تربیت",
    "Die Erziehung der Kinder ist Aufgabe aller.",
    "Bringing up children is everybody's task.",
-   "تربیت بچه‌ها وظیفهٔ همه است."
+   "تربیت کودکان وظیفهٔ همه است."
   ],
   [
    "mit",
@@ -289,7 +289,7 @@
    "حق؛ قانون",
    "Jeder Mensch hat das Recht auf Bildung.",
    "Everyone has the right to education.",
-   "هر انسانی حق تحصیل دارد."
+   "هر انسان حق تحصیل دارد."
   ],
   [
    "mit",
@@ -299,7 +299,7 @@
    "تنظیم کردن، سامان دادن",
    "Das Gesetz regelt das Zusammenleben im Haus.",
    "The law regulates living together in the building.",
-   "قانون زندگی مشترک در ساختمان را تنظیم می‌کند."
+   "قانون، زندگی مشترک در ساختمان را تنظیم می‌کند."
   ],
   [
    "mit",
@@ -319,7 +319,7 @@
    "پیش‌داوری",
    "Gegen Vorurteile hilft nur Information.",
    "Only information helps against prejudice.",
-   "تنها اطلاعات در برابر پیش‌داوری کمک می‌کند."
+   "تنها آگاهی در برابر پیش‌داوری کمک می‌کند."
   ],
   [
    "mit",
@@ -329,14 +329,14 @@
    "مدارا، تساهل",
    "Toleranz bedeutet, andere Meinungen auszuhalten.",
    "Tolerance means putting up with other opinions.",
-   "مدارا یعنی تحمل نظرهای دیگران."
+   "مدارا یعنی تحمل نظر دیگران."
   ],
   [
    "eng",
    "ehrenamtlich",
    "",
    "voluntary, unpaid",
-   "داوطلبانه (بدون دستمزد)",
+   "داوطلبانه (بدون معاش)",
    "Sie arbeitet ehrenamtlich im Tierheim.",
    "She works voluntarily in the animal shelter.",
    "او داوطلبانه در پناهگاه حیوانات کار می‌کند."
@@ -349,27 +349,27 @@
    "آمادگی برای کمک",
    "Die Hilfsbereitschaft der Nachbarn war riesig.",
    "The neighbours' willingness to help was huge.",
-   "آمادگی همسایه‌ها برای کمک عظیم بود."
+   "آمادگی همسایه‌ها برای کمک بسیار زیاد بود."
   ],
   [
    "eng",
    "die Nachhilfe",
    "Sg.",
    "private tutoring",
-   "کلاس تقویتی، تدریس خصوصی",
+   "کورس تقویتی، درس خصوصی",
    "Meine Tochter bekommt Nachhilfe in Mathe.",
    "My daughter gets tutoring in maths.",
-   "دخترم در ریاضی کلاس تقویتی می‌رود."
+   "دخترم برای ریاضی به کورس تقویتی می‌رود."
   ],
   [
    "eng",
    "bewältigen",
    "",
    "to cope with, to manage",
-   "از پس چیزی برآمدن، از عهده برآمدن",
+   "از عهدهٔ چیزی برآمدن",
    "Gemeinsam bewältigen wir diese Aufgabe leichter.",
    "Together we manage this task more easily.",
-   "با هم راحت‌تر از پس این کار برمی‌آییم."
+   "با هم از عهدهٔ این کار آسان‌تر برمی‌آییم."
   ],
   [
    "eng",
@@ -379,7 +379,7 @@
    "زحمت، تلاش",
    "Danke für deine Mühe!",
    "Thank you for your effort!",
-   "بابت زحمتت ممنون!"
+   "از زحمتت تشکر!"
   ],
   [
    "eng",
@@ -389,24 +389,24 @@
    "طرح، قصد",
    "Das Vorhaben der Schüler wird von der Stadt unterstützt.",
    "The pupils' project is supported by the city.",
-   "طرح دانش‌آموزان از طرف شهر حمایت می‌شود."
+   "طرح شاگردان از طرف شهر حمایت می‌شود."
   ],
   [
    "eng",
    "der Pate",
    "-n",
    "godfather; mentor",
-   "پدرخوانده؛ سرپرست حمایتی",
+   "سرپرست حمایتی (مرد)",
    "Als Pate besucht er jede Woche ein Kind.",
    "As a mentor he visits a child every week.",
-   "او به عنوان سرپرست حمایتی هر هفته به دیدار یک کودک می‌رود."
+   "او به‌عنوان سرپرست حمایتی هر هفته به دیدن یک کودک می‌رود."
   ],
   [
    "eng",
    "die Patin",
    "-nen",
    "godmother; mentor (female)",
-   "مادرخوانده؛ سرپرست حمایتی (زن)",
+   "سرپرست حمایتی (زن)",
    "Meine Patin liest mit mir jeden Dienstag.",
    "My mentor reads with me every Tuesday.",
    "سرپرست حمایتی‌ام هر سه‌شنبه با من کتاب می‌خواند."
@@ -419,17 +419,17 @@
    "سرپرستی حمایتی",
    "Die Patenschaft dauert mindestens ein Jahr.",
    "The mentorship lasts at least a year.",
-   "این سرپرستی دست‌کم یک سال طول می‌کشد."
+   "این سرپرستی دست‌کم یک سال دوام می‌کند."
   ],
   [
    "eng",
    "die Not",
    "¨-e",
    "need, distress",
-   "نیاز، سختی، تنگدستی",
+   "نیاز، سختی، بی‌چارگی",
    "In der Not helfen sich Freunde.",
    "Friends help each other in times of need.",
-   "دوستان در سختی به هم کمک می‌کنند."
+   "دوستان در روز سختی به هم کمک می‌کنند."
   ],
   [
    "eng",
@@ -446,10 +446,10 @@
    "die Berufsfeuerwehr",
    "-en",
    "professional fire brigade",
-   "آتش‌نشانی حرفه‌ای",
+   "اطفائیهٔ حرفه‌ای",
    "In großen Städten gibt es eine Berufsfeuerwehr.",
    "Big cities have a professional fire brigade.",
-   "در شهرهای بزرگ آتش‌نشانی حرفه‌ای وجود دارد."
+   "در شهرهای بزرگ اطفائیهٔ حرفه‌ای وجود دارد."
   ],
   [
    "eng",
@@ -459,17 +459,17 @@
    "کمک‌های اولیه",
    "Jeder sollte einen Erste-Hilfe-Kurs machen.",
    "Everyone should take a first-aid course.",
-   "هر کسی باید یک دورهٔ کمک‌های اولیه بگذراند."
+   "هر کس باید یک دورهٔ کمک‌های اولیه را بگذراند."
   ],
   [
    "eng",
    "spenden",
    "",
    "to donate",
-   "اهدا کردن، کمک مالی کردن",
+   "بخشیدن، کمک مالی کردن",
    "Viele Menschen spenden Geld für das Projekt.",
    "Many people donate money for the project.",
-   "بسیاری از مردم برای این طرح پول اهدا می‌کنند."
+   "بسیاری از مردم برای این طرح پول می‌بخشند."
   ],
   [
    "beh",
@@ -489,37 +489,37 @@
    "حق، استحقاق",
    "Er hat Anspruch auf dreißig Tage Urlaub.",
    "He is entitled to thirty days of leave.",
-   "او حق دارد سی روز مرخصی بگیرد."
+   "او حق دارد سی روز رخصتی بگیرد."
   ],
   [
    "beh",
    "die Vorschrift",
    "-en",
    "regulation, rule",
-   "مقررات، دستورالعمل",
+   "مقررات، رهنمود",
    "Diese Vorschrift gilt für alle Mitarbeiter.",
    "This regulation applies to all employees.",
-   "این مقررات برای همهٔ کارکنان معتبر است."
+   "این مقررات برای همهٔ کارمندان معتبر است."
   ],
   [
    "beh",
    "ab|melden",
    "",
    "to deregister, to cancel",
-   "ثبت‌نام/اقامت را لغو کردن",
+   "ثبت اقامت را لغو کردن",
    "Wer umzieht, muss sich beim Amt abmelden.",
    "Anyone who moves has to deregister at the office.",
-   "کسی که اسباب‌کشی می‌کند باید در اداره اقامتش را لغو کند."
+   "کسی که خانه تبدیل می‌کند باید اقامتش را در اداره لغو کند."
   ],
   [
    "beh",
    "zu|lassen",
    "lässt zu, ließ zu, hat zugelassen",
    "to admit, to permit",
-   "اجازه دادن، پذیرفتن",
+   "اجازه دادن، قبول کردن",
    "Das Amt lässt neue Vereine nur mit Satzung zu.",
    "The office only admits new clubs with a constitution.",
-   "اداره انجمن‌های جدید را فقط با اساس‌نامه می‌پذیرد."
+   "اداره انجمن‌های جدید را فقط با اساس‌نامه قبول می‌کند."
   ],
   [
    "beh",
@@ -549,7 +549,7 @@
    "تصمیم گرفتن",
    "Der Gemeinderat trifft heute eine wichtige Entscheidung.",
    "The local council makes an important decision today.",
-   "شورای شهر امروز تصمیم مهمی می‌گیرد."
+   "شورای شهر امروز یک تصمیم مهم می‌گیرد."
   ],
   [
    "beh",
@@ -559,24 +559,24 @@
    "اداره کار",
    "Auf dem Arbeitsamt bekommt man Hilfe bei der Jobsuche.",
    "At the employment office you get help looking for a job.",
-   "در اداره کار برای پیدا کردن شغل کمک می‌گیرید."
+   "در اداره کار برای پیدا کردن کار کمک می‌گیرید."
   ],
   [
    "beh",
    "die Arbeitsstelle",
    "-n",
    "job, position",
-   "محل کار، موقعیت شغلی",
+   "جای کار، موقعیت شغلی",
    "Sie hat eine neue Arbeitsstelle bei der Stadt gefunden.",
    "She has found a new job with the city.",
-   "او یک شغل جدید در شهرداری پیدا کرده است."
+   "او در شاروالی یک کار جدید پیدا کرده است."
   ],
   [
    "beh",
    "ein|nehmen",
    "nimmt ein, nahm ein, hat eingenommen",
    "to take in (money)",
-   "درآمد کسب کردن، دریافت کردن (پول)",
+   "درآمد کسب کردن، گرفتن (پول)",
    "Der Verein nimmt beim Fest viel Geld ein.",
    "The club takes in a lot of money at the fair.",
    "انجمن در جشن پول زیادی به دست می‌آورد."
@@ -589,7 +589,7 @@
    "تأمین مالی کردن",
    "Die Stadt finanziert das Projekt mit.",
    "The city co-finances the project.",
-   "شهر بخشی از هزینهٔ طرح را تأمین می‌کند."
+   "شهر بخشی از مصارف طرح را تأمین می‌کند."
   ],
   [
    "beh",
@@ -599,7 +599,7 @@
    "خدمات",
    "Die Stadt bietet viele Dienstleistungen für Bürger an.",
    "The city offers many services for citizens.",
-   "شهر خدمات زیادی برای شهروندان ارائه می‌دهد."
+   "شهر برای باشندگان خدمات زیادی ارائه می‌دهد."
   ],
   [
    "pol",
@@ -619,7 +619,7 @@
    "رأی‌گیری کردن، رأی دادن",
    "Die Bürger stimmen über den neuen Spielplatz ab.",
    "The citizens vote on the new playground.",
-   "شهروندان دربارهٔ زمین بازی جدید رأی می‌دهند."
+   "باشندگان دربارهٔ زمین بازی جدید رأی می‌دهند."
   ],
   [
    "pol",
@@ -636,20 +636,20 @@
    "der/die Abgeordnete",
    "-n",
    "member of parliament",
-   "نمایندهٔ مجلس",
+   "وکیل پارلمان",
    "Die Abgeordnete besucht heute unsere Schule.",
    "The member of parliament is visiting our school today.",
-   "نمایندهٔ مجلس امروز از مدرسهٔ ما بازدید می‌کند."
+   "وکیل پارلمان امروز از مکتب ما دیدن می‌کند."
   ],
   [
    "pol",
    "die Regierung",
    "-en",
    "government",
-   "دولت",
+   "حکومت",
    "Die Regierung plant ein neues Gesetz.",
    "The government is planning a new law.",
-   "دولت قانون جدیدی را برنامه‌ریزی می‌کند."
+   "حکومت یک قانون جدید را برنامه‌ریزی می‌کند."
   ],
   [
    "pol",
@@ -679,7 +679,7 @@
    "وزیر (مرد)",
    "Der Minister beantwortet Fragen der Journalisten.",
    "The minister answers journalists' questions.",
-   "وزیر به سؤال‌های خبرنگاران پاسخ می‌دهد."
+   "وزیر به پرسش‌های خبرنگاران پاسخ می‌دهد."
   ],
   [
    "pol",
@@ -699,7 +699,7 @@
    "نامزد (مرد)",
    "Der Kandidat stellt sich den Bürgern vor.",
    "The candidate introduces himself to the citizens.",
-   "نامزد خودش را به شهروندان معرفی می‌کند."
+   "نامزد خودش را به باشندگان معرفی می‌کند."
   ],
   [
    "pol",
@@ -709,17 +709,17 @@
    "نامزد (زن)",
    "Die Kandidatin verspricht mehr Kitaplätze.",
    "The candidate promises more nursery places.",
-   "نامزد وعدهٔ مهدکودک‌های بیشتر می‌دهد."
+   "نامزد وعدهٔ کودکستان‌های بیشتر را می‌دهد."
   ],
   [
    "pol",
    "die Bürgerversammlung",
    "-en",
    "town meeting, residents' meeting",
-   "نشست شهروندان",
+   "نشست باشندگان",
    "Bei der Bürgerversammlung wurde laut diskutiert.",
    "There was loud discussion at the residents' meeting.",
-   "در نشست شهروندان با صدای بلند بحث شد."
+   "در نشست باشندگان با صدای بلند بحث شد."
   ],
   [
    "pol",
@@ -759,7 +759,7 @@
    "نمایندگی",
    "Die Vertretung der Schüler trifft sich monatlich.",
    "The pupils' representative body meets monthly.",
-   "نمایندگی دانش‌آموزان هر ماه جلسه دارد."
+   "شورای شاگردان هر ماه جلسه دارد."
   ],
   [
    "pol",
@@ -779,7 +779,7 @@
    "برآورده کردن، ایفا کردن",
    "Der Verein erfüllt eine wichtige Aufgabe im Viertel.",
    "The club fulfils an important role in the district.",
-   "این انجمن در محله نقش مهمی ایفا می‌کند."
+   "این انجمن در ناحیه نقش مهمی ایفا می‌کند."
   ],
   [
    "pol",
@@ -799,7 +799,7 @@
    "امضا کردن",
    "Die Minister unterzeichnen das Abkommen.",
    "The ministers sign the agreement.",
-   "وزیران موافقت‌نامه را امضا می‌کنند."
+   "وزیران توافق‌نامه را امضا می‌کنند."
   ],
   [
    "pol",
@@ -829,7 +829,7 @@
    "جنگ",
    "Viele Menschen verlassen wegen des Krieges ihr Land.",
    "Many people leave their country because of the war.",
-   "بسیاری از مردم به خاطر جنگ کشورشان را ترک می‌کنند."
+   "بسیاری از مردم به سبب جنگ کشورشان را ترک می‌کنند."
   ],
   [
    "mig",
@@ -859,7 +859,7 @@
    "مهاجر (مرد)",
    "Der Migrant lernt abends Deutsch.",
    "The migrant learns German in the evenings.",
-   "مهاجر شب‌ها آلمانی می‌آموزد."
+   "مهاجر شب‌ها آلمانی یاد می‌گیرد."
   ],
   [
    "mig",
@@ -869,27 +869,27 @@
    "مهاجر (زن)",
    "Die Migrantin arbeitet jetzt als Krankenschwester.",
    "The migrant now works as a nurse.",
-   "این زن مهاجر حالا پرستار است."
+   "این زن مهاجر حالا نرس است."
   ],
   [
    "leb",
    "die Apfelsine",
    "-n",
    "orange",
-   "پرتقال",
+   "مالته",
    "Zum Frühstück trinke ich Apfelsinensaft.",
    "I drink orange juice for breakfast.",
-   "برای صبحانه آب پرتقال می‌نوشم."
+   "برای ناشتا آب مالته می‌نوشم."
   ],
   [
    "leb",
    "die Orange",
    "-n",
    "orange",
-   "پرتقال",
+   "مالته",
    "Eine Orange hat viel Vitamin C.",
    "An orange has a lot of vitamin C.",
-   "پرتقال ویتامین C زیادی دارد."
+   "مالته ویتامین C زیادی دارد."
   ],
   [
    "leb",
@@ -916,10 +916,10 @@
    "die Zwetschge/Zwetschke",
    "-n",
    "plum (damson)",
-   "آلوی بنفش (قرمز-بنفش)",
+   "آلوبخارای بنفش (سرخ‌بنفش)",
    "Im September backt Oma Zwetschgenkuchen.",
    "In September grandma bakes plum cake.",
-   "مادربزرگ شهریور کیک آلو می‌پزد."
+   "مادربزرگ در ماه سنبله کیک آلوبخارا می‌پزد."
   ],
   [
    "leb",
@@ -969,7 +969,7 @@
    "مارگارین",
    "Statt Butter nehme ich Margarine.",
    "I use margarine instead of butter.",
-   "به جای کره مارگارین استفاده می‌کنم."
+   "به‌جای کره مارگارین استفاده می‌کنم."
   ],
   [
    "leb",
@@ -989,7 +989,7 @@
    "شیر پرچرب",
    "Für den Pudding braucht man Vollmilch.",
    "You need full-fat milk for the pudding.",
-   "برای پودینگ به شیر پرچرب نیاز است."
+   "برای پودینگ شیر پرچرب لازم است."
   ],
   [
    "leb",
@@ -999,7 +999,7 @@
    "کوارک (پنیر تازهٔ نرم)",
    "Zum Frühstück esse ich Quark mit Obst.",
    "For breakfast I eat quark with fruit.",
-   "برای صبحانه کوارک با میوه می‌خورم."
+   "برای ناشتا کوارک با میوه می‌خورم."
   ],
   [
    "leb",
@@ -1019,7 +1019,7 @@
    "پودینگ",
    "Die Kinder lieben Pudding mit Vanille.",
    "The children love vanilla pudding.",
-   "بچه‌ها پودینگ وانیلی را دوست دارند."
+   "کودکان پودینگ وانیلی را دوست دارند."
   ],
   [
    "leb",
@@ -1029,7 +1029,7 @@
    "گوشت چرخ‌کرده",
    "Für die Soße brauche ich 500 Gramm Hackfleisch.",
    "For the sauce I need 500 grams of minced meat.",
-   "برای سس ۵۰۰ گرم گوشت چرخ‌کرده لازم دارم."
+   "برای سس ۵۰۰ گرام گوشت چرخ‌کرده لازم دارم."
   ],
   [
    "leb",
@@ -1049,7 +1049,7 @@
    "کچاپ",
    "Die Pommes esse ich nur mit Ketchup.",
    "I only eat chips with ketchup.",
-   "سیب‌زمینی سرخ‌کرده را فقط با کچاپ می‌خورم."
+   "کچالوی سرخ‌شده را فقط با کچاپ می‌خورم."
   ],
   [
    "leb",
@@ -1066,30 +1066,30 @@
    "das Gewürz",
    "-e",
    "spice",
-   "ادویه",
+   "مصالحه",
    "Im Schrank stehen viele Gewürze.",
    "There are many spices in the cupboard.",
-   "در کمد ادویه‌های زیادی هست."
+   "در الماری مصالحهٔ زیادی هست."
   ],
   [
    "leb",
    "würzen",
    "",
    "to season",
-   "ادویه زدن، چاشنی زدن",
+   "مصالحه زدن، چاشنی زدن",
    "Er würzt die Suppe mit Pfeffer.",
    "He seasons the soup with pepper.",
-   "او به سوپ فلفل می‌زند."
+   "او به شوربا مرچ سیاه می‌زند."
   ],
   [
    "leb",
    "die Lieferung",
    "-en",
    "delivery",
-   "تحویل، محموله",
+   "تحویل، بار",
    "Die Lieferung für die Tafel kommt am Montag.",
    "The delivery for the food bank arrives on Monday.",
-   "محمولهٔ بانک غذا دوشنبه می‌رسد."
+   "بار بانک غذا روز دوشنبه می‌رسد."
   ],
   [
    "andere",
@@ -1099,7 +1099,7 @@
    "ابتدا، نخست",
    "Zunächst begrüßt die Leiterin alle Gäste.",
    "First, the director welcomes all the guests.",
-   "ابتدا مسئول جلسه به همهٔ مهمانان خوشامد می‌گوید."
+   "اول، مسئول جلسه به همهٔ مهمانان خوش‌آمد می‌گوید."
   ],
   [
    "andere",
@@ -1109,7 +1109,7 @@
    "در طول، در جریان",
    "Im Lauf des Abends wurde es lauter.",
    "In the course of the evening it got louder.",
-   "در طول شب سروصدا بیشتر شد."
+   "در جریان شب سروصدا بیشتر شد."
   ],
   [
    "andere",
@@ -1129,7 +1129,7 @@
    "چیز، شیء",
    "Diese Dinge brauche ich nicht mehr.",
    "I don't need these things any more.",
-   "دیگر به این چیزها نیازی ندارم."
+   "دیگر این چیزها را لازم ندارم."
   ],
   [
    "andere",
@@ -1139,7 +1139,7 @@
    "ترک کردن",
    "Viele Menschen verlassen ihre Heimat wegen der Not.",
    "Many people leave their homeland because of hardship.",
-   "بسیاری از مردم به خاطر سختی وطنشان را ترک می‌کنند."
+   "بسیاری از مردم به سبب سختی وطن‌شان را ترک می‌کنند."
   ],
   [
    "andere",
@@ -1149,7 +1149,7 @@
    "سخنرانی",
    "Nach dem Vortrag gibt es Zeit für Fragen.",
    "After the talk there is time for questions.",
-   "بعد از سخنرانی زمان پرسش هست."
+   "بعد از سخنرانی وقت پرسش هست."
   ],
   [
    "andere",
@@ -1179,14 +1179,14 @@
    "جسمانی، بدنی",
    "Die Arbeit im Pflegeheim ist körperlich anstrengend.",
    "Work in the care home is physically demanding.",
-   "کار در خانهٔ سالمندان از نظر جسمی خسته‌کننده است."
+   "کار در سرای سالخوردگان از نظر جسمی خسته‌کننده است."
   ],
   [
    "andere",
    "blind",
    "",
    "blind",
-   "نابینا، کور",
+   "نابینا",
    "Ein Hund hilft dem blinden Mann im Alltag.",
    "A dog helps the blind man in everyday life.",
    "یک سگ در زندگی روزمره به مرد نابینا کمک می‌کند."
@@ -1196,10 +1196,10 @@
    "der Humor",
    "Sg.",
    "humour",
-   "شوخ‌طبعی",
+   "خوش‌طبعی",
    "Ohne Humor wäre der Alltag langweilig.",
    "Without humour everyday life would be boring.",
-   "بدون شوخ‌طبعی زندگی روزمره کسل‌کننده می‌شد."
+   "بدون خوش‌طبعی زندگی روزمره بی‌مزه می‌بود."
   ],
   [
    "andere",
@@ -1209,7 +1209,7 @@
    "انتخاب، گزینش",
    "Bei den Projekten fiel mir die Auswahl schwer.",
    "I found it hard to choose among the projects.",
-   "انتخاب بین طرح‌ها برایم سخت بود."
+   "انتخاب بین طرح‌ها برایم مشکل بود."
   ],
   [
    "andere",
@@ -1226,20 +1226,20 @@
    "entsorgen",
    "",
    "to dispose of",
-   "دفع کردن (زباله)",
+   "دور انداختن (کثافات)",
    "Alte Batterien müssen richtig entsorgt werden.",
    "Old batteries have to be disposed of properly.",
-   "باتری‌های کهنه باید درست دفع شوند."
+   "بیتری‌های کهنه باید درست دور انداخته شوند."
   ],
   [
    "andere",
    "erscheinen",
    "erscheint, erschien, ist erschienen",
    "to appear; to be published",
-   "ظاهر شدن؛ منتشر شدن",
+   "ظاهر شدن؛ نشر شدن",
    "Der Artikel erscheint morgen in der Zeitung.",
    "The article appears in the newspaper tomorrow.",
-   "مقاله فردا در روزنامه منتشر می‌شود."
+   "مقاله فردا در روزنامه نشر می‌شود."
   ],
   [
    "andere",
@@ -1259,7 +1259,7 @@
    "منطقه، ناحیه",
    "In dieser Zone darf man nicht parken.",
    "You may not park in this zone.",
-   "در این ناحیه نباید پارک کرد."
+   "در این ناحیه پارک کردن ممنوع است."
   ]
  ],
  "families": [
@@ -1336,7 +1336,7 @@
    "tag": "passiv",
    "title": "Passiv Präsens",
    "en": "The passive focuses on the action, not on the doer. It is formed with werden + Partizip II. The object of the active sentence becomes the subject (Nominativ); the doer, if mentioned at all, appears with „von“ + Dativ.",
-   "fa": "در جملهٔ مجهول، عمل مهم است نه فاعل. مجهول با werden + Partizip II ساخته می‌شود. مفعول جملهٔ معلوم، فاعل (Nominativ) می‌شود و اگر لازم باشد انجام‌دهنده با von + Dativ می‌آید. فارسی هم «شدن» دارد: «غذا توزیع می‌شود».",
+   "fa": "در جملهٔ مجهول، عمل مهم است نه فاعل. مجهول با werden + Partizip II ساخته می‌شود. مفعول جملهٔ معلوم، فاعل (Nominativ) می‌شود و اگر لازم باشد، انجام‌دهنده با von + Dativ می‌آید. در دری هم «شدن» داریم: «غذا توزیع می‌شود».",
    "table": {
     "head": [
      "Aktiv",
@@ -1357,12 +1357,12 @@
     [
      "Die Feuerwehr *wird* sofort *alarmiert*.",
      "The fire brigade is alarmed immediately.",
-     "آتش‌نشانی فوراً خبر می‌شود."
+     "اطفائیه فوراً خبر داده می‌شود."
     ],
     [
      "Die Kinder *werden* von Paten *betreut*.",
      "The children are looked after by mentors.",
-     "بچه‌ها توسط سرپرستان حمایتی سرپرستی می‌شوند."
+     "کودکان توسط سرپرستان حمایتی سرپرستی می‌شوند."
     ],
     [
      "Im Bundestag *werden* neue Gesetze *beschlossen*.",
@@ -1371,7 +1371,7 @@
     ]
    ],
    "tip": "werden in position 2, Partizip II at the end – like a frame.",
-   "tipFa": "werden در جایگاه دوم و Partizip II آخر جمله، مثل یک قاب."
+   "tipFa": "werden در جایگاه دوم و Partizip II در آخر جمله، مثل یک چوکات."
   },
   {
    "id": "g2",
@@ -1419,14 +1419,14 @@
     ]
    ],
    "tip": "Perfekt passive ends in „worden“ – the short form.",
-   "tipFa": "مجهول ماضی نقلی به worden (شکل کوتاه) ختم می‌شود."
+   "tipFa": "مجهول ماضی نقلی با worden (شکل کوتاه) ختم می‌شود."
   },
   {
    "id": "g3",
    "tag": "passiv",
    "title": "Passiv mit Modalverb",
    "en": "Modal verb (conjugated) + Partizip II + werden (infinitive) at the end. The modal verb takes position 2.",
-   "fa": "فعل وجهی (صرف‌شده) در جایگاه دوم، و در پایان Partizip II + werden (مصدر). مثل «باید انجام شود» در فارسی.",
+   "fa": "فعل وجهی (صرف‌شده) در جایگاه دوم می‌آید و در آخر Partizip II + werden (مصدر). مثل «باید انجام شود» در دری.",
    "table": {
     "head": [
      "Aktiv",
@@ -1447,7 +1447,7 @@
     [
      "Das Formular *muss* bis Freitag abgegeben *werden*.",
      "The form must be handed in by Friday.",
-     "فرم باید تا جمعه تحویل داده شود."
+     "فورم باید تا روز جمعه تحویل داده شود."
     ],
     [
      "Hier *darf* nicht geraucht *werden*.",
@@ -1461,7 +1461,7 @@
     ]
    ],
    "tip": "Modal verb 2nd place, then … Partizip II + werden at the end.",
-   "tipFa": "فعل وجهی در جایگاه دوم و Partizip II + werden آخر جمله."
+   "tipFa": "فعل وجهی در جایگاه دوم و Partizip II + werden در آخر جمله."
   }
  ],
  "redemittel": [
@@ -1513,9 +1513,9 @@
    "t": "Werte in der Gesellschaft",
    "h": "Ergänzen Sie die Wörter aus dem Kasten.",
    "en": "Fill in the words from the box.",
-   "fa": "واژه‌ها را از کادر در جای خالی بنویسید.",
+   "fa": "واژه‌ها را از چوکات در جاهای خالی بنویسید.",
    "rule": "Match each definition in brackets to the noun.",
-   "ruleFa": "هر تعریف داخل پرانتز را با اسم مناسب تطبیق دهید.",
+   "ruleFa": "هر تعریف داخل قوس را با اسم مناسب جور کنید.",
    "type": "gap",
    "bank": true,
    "lines": true,
@@ -1531,7 +1531,7 @@
    "en": "Choose the word that fits.",
    "fa": "واژهٔ مناسب را انتخاب کنید.",
    "rule": "Use the context of the e-mail to choose the correct noun or verb.",
-   "ruleFa": "با کمک بافت ایمیل واژهٔ درست را انتخاب کنید.",
+   "ruleFa": "با کمک متن ایمیل واژهٔ درست را انتخاب کنید.",
    "type": "choice",
    "text": "Liebe Sara, seit Monaten engagiere ich mich [ehrenamtlich*|ehrlich] in einem Verein für [bedürftige*|zuverlässige] Familien. Wir [spenden*|erscheinen] Kleidung und Essen. Ich bin auch [Patin*|Pate] für ein achtjähriges Mädchen, mit dem ich jede Woche lerne. Das ist [Nachhilfe*|Dienstleistung] und macht viel Spaß. Der Verein wird von der Stadt [finanziert*|abgemeldet]. Hast du Lust, einmal mitzukommen? Deine Anna"
   },
@@ -1586,7 +1586,7 @@
    "t": "Soziales Engagement",
    "h": "Ergänzen Sie das passende Wort in der richtigen Form.",
    "en": "Fill in the word in brackets in the correct form.",
-   "fa": "واژهٔ داخل پرانتز را به شکل درست بنویسید.",
+   "fa": "واژهٔ داخل قوس را به شکل درست بنویسید.",
    "rule": "Check person, tense and article before writing the word.",
    "ruleFa": "پیش از نوشتن، شخص، زمان و حرف تعریف را بررسی کنید.",
    "type": "gap",
@@ -1618,7 +1618,7 @@
    "en": "Turn the active sentences into the passive (present).",
    "fa": "جمله‌های معلوم را به مجهول (زمان حال) تبدیل کنید.",
    "rule": "The accusative object becomes the subject; „von + Dativ“ names the doer if needed.",
-   "ruleFa": "مفعول Akkusativ فاعل می‌شود؛ در صورت لزوم انجام‌دهنده با von + Dativ می‌آید.",
+   "ruleFa": "مفعول Akkusativ فاعل می‌شود؛ در صورت ضرورت انجام‌دهنده با von + Dativ می‌آید.",
    "type": "build",
    "items": [
     [
@@ -1698,7 +1698,7 @@
    "en": "Turn the sentences into the passive with a modal verb.",
    "fa": "جمله‌ها را به مجهول با فعل وجهی تبدیل کنید.",
    "rule": "Modal verb + Partizip II + werden at the end.",
-   "ruleFa": "فعل وجهی + Partizip II + werden در پایان.",
+   "ruleFa": "فعل وجهی + Partizip II + werden در آخر.",
    "type": "build",
    "items": [
     [
@@ -1732,9 +1732,9 @@
    "t": "Engagement in der Stadt",
    "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
    "en": "Match each text to a headline. Two headlines are left over.",
-   "fa": "برای هر متن تیتر مناسب را انتخاب کنید. دو تیتر اضافه است.",
+   "fa": "برای هر متن عنوان مناسب را انتخاب کنید. دو عنوان اضافی است.",
    "rule": "Find the main idea of each text.",
-   "ruleFa": "ایدهٔ اصلی هر متن را پیدا کنید.",
+   "ruleFa": "فکر اصلی هر متن را پیدا کنید.",
    "type": "match",
    "long": true,
    "pairs": [
@@ -1769,7 +1769,7 @@
    "t": "Bürgerversammlung in Lindenau",
    "h": "Lesen Sie den Text und die Aussagen. Richtig oder falsch?",
    "en": "Read the text and decide: true (richtig) or false (falsch)?",
-   "fa": "متن و جمله‌ها را بخوانید. درست یا غلط؟",
+   "fa": "متن و جمله‌ها را بخوانید. درست یا نادرست؟",
    "rule": "Compare each statement with the text; watch for passives that say who does what.",
    "ruleFa": "هر جمله را با متن مقایسه کنید؛ به جمله‌های مجهول که می‌گویند چه کسی چه کاری می‌کند توجه کنید.",
    "type": "choice",
@@ -1784,7 +1784,7 @@
    "t": "Eine Präsentation halten",
    "h": "Bringen Sie die Präsentation in die richtige Reihenfolge.",
    "en": "Put the parts of the presentation in the right order.",
-   "fa": "بخش‌های سخنرانی را به ترتیب درست بچینید.",
+   "fa": "بخش‌های سخنرانی را به ترتیب درست بگذارید.",
    "rule": "A presentation has an introduction, a main part with examples and a conclusion.",
    "ruleFa": "یک ارائه مقدمه، بخش اصلی با مثال و نتیجه‌گیری دارد.",
    "type": "order",
@@ -1960,7 +1960,7 @@
  "pron": {
   "title": "Aussprache: Wortakzent in Politikwörtern (Kontrast in oder-Fragen)",
   "en": "In questions with „oder“ the contrasted words carry the stress (Tee oder Kaffee?). To train this, first find the stressed syllable of important words: many are stressed on the 2nd or 3rd syllable. Choose the stressed syllable.",
-  "fa": "در پرسش‌های «oder» روی واژه‌های متضاد تکیه می‌گذاریم (Tee oder Kaffee?). برای تمرین ابتدا هجای تکیه‌دار واژه‌های مهم را پیدا کنید؛ بسیاری از آن‌ها روی هجای دوم یا سوم تکیه دارند. هجای تکیه‌دار را انتخاب کنید.",
+  "fa": "در پرسش‌های «oder» روی واژه‌های متضاد تکیه می‌کنیم (Tee oder Kaffee?). برای تمرین اول هجای تکیه‌دار واژه‌های مهم را پیدا کنید؛ بسیاری از آن‌ها روی هجای دوم یا سوم تکیه دارند. هجای تکیه‌دار را انتخاب کنید.",
   "opts": [
    "1. Silbe",
    "2. Silbe",
@@ -2029,7 +2029,7 @@
  "writing": {
   "task": "Ein Freund fragt, ob Sie bei einem sozialen Projekt in Ihrer Stadt mithelfen möchten. Schreiben Sie eine E-Mail (60–100 Wörter): Welches Projekt wählen Sie und warum? Beschreiben Sie auch, was dort gemacht wird (Passiv).",
   "en": "A friend asks whether you want to help with a social project in your town. Write an e-mail (60–100 words): which project do you choose and why? Also describe what is done there (passive).",
-  "fa": "یکی از دوستانتان می‌پرسد آیا می‌خواهید در یک طرح اجتماعی شهرتان همکاری کنید. یک ایمیل (۶۰ تا ۱۰۰ کلمه) بنویسید: کدام طرح را انتخاب می‌کنید و چرا؟ همچنین توضیح دهید آنجا چه کارهایی انجام می‌شود (مجهول).",
+  "fa": "یکی از دوستان شما می‌پرسد که آیا می‌خواهید در یک طرح اجتماعی شهرتان همکاری کنید. یک ایمیل (۶۰ تا ۱۰۰ کلمه) بنویسید: کدام طرح را انتخاب می‌کنید و چرا؟ همچنین توضیح دهید که آنجا چه کارهایی انجام می‌شود (مجهول).",
   "min": 60,
   "max": 100,
   "model": "Lieber Tom, danke für deine Nachricht! Ich würde gern bei der Lernhilfe mithelfen, weil ich gern mit Kindern arbeite. Dort werden Schüler nachmittags beim Lernen unterstützt, und die Hausaufgaben werden gemeinsam besprochen. Das Projekt wurde vor drei Jahren von Eltern gegründet und wird von der Stadt finanziert. Die Idee spricht mich am meisten an, da Bildung die Zukunft sichert. Neue Helfer müssen vorher nicht angemeldet werden. Kommst du am Mittwoch mit? Viele Grüße, Ali",
@@ -2060,7 +2060,7 @@
   {
    "task": "Zwei soziale Projekte stehen zur Wahl: „Lernhilfe für Schüler“ oder „Umwelt reinigen“. Wählen Sie eines aus und begründen Sie Ihre Wahl.",
    "en": "Two social projects are on offer: tutoring for pupils or cleaning up the environment. Choose one and give reasons.",
-   "fa": "دو طرح اجتماعی برای انتخاب وجود دارد: کمک آموزشی به دانش‌آموزان یا پاک‌سازی محیط‌زیست. یکی را انتخاب کنید و دلیل بیاورید.",
+   "fa": "دو طرح اجتماعی برای انتخاب وجود دارد: کمک آموزشی به شاگردان یا پاک‌کاری محیط زیست. یکی را انتخاب کنید و دلیل بیاورید.",
    "redemittel": [
     "Ich würde gern bei … mithelfen, weil …",
     "… spricht mich am meisten an, da …",
@@ -2071,7 +2071,7 @@
   {
    "task": "Halten Sie eine kurze Präsentation (1 Minute) über ein Projekt oder eine Institution in Ihrer Stadt. Sagen Sie, was dort gemacht wird (Passiv).",
    "en": "Give a short presentation (1 minute) about a project or institution in your town. Say what is done there (passive).",
-   "fa": "یک ارائهٔ کوتاه (یک دقیقه) دربارهٔ یک طرح یا نهاد در شهرتان ارائه کنید. بگویید آنجا چه کارهایی انجام می‌شود (مجهول).",
+   "fa": "یک ارائهٔ کوتاه (یک دقیقه) دربارهٔ یک طرح یا نهاد در شهرتان ارائه کنید. بگویید که آنجا چه کارهایی انجام می‌شود (مجهول).",
    "redemittel": [
     "Ich halte heute eine Präsentation zum Thema …",
     "Zu meinem ersten Punkt: …",
@@ -2087,14 +2087,14 @@
    "en": "The festival is organised by the city.",
    "fa": "جشن توسط شهر برگزار می‌شود.",
    "note": "German builds the passive with werden + Partizip II at the end; the doer is introduced by von + dative. Persian uses a compound verb with „شدن“ and „توسط/از طرف“.",
-   "noteFa": "در آلمانی مجهول با werden + Partizip II ساخته می‌شود و انجام‌دهنده با von + Dativ می‌آید. در فارسی از فعل مرکب با «شدن» و «توسط/از طرف» استفاده می‌شود."
+   "noteFa": "در آلمانی مجهول با werden + Partizip II ساخته می‌شود و انجام‌دهنده با von + Dativ می‌آید. در دری از فعل مرکب با «شدن» و «توسط/از طرف» استفاده می‌شود."
   },
   {
    "de": "Das Formular muss bis Freitag abgegeben werden.",
    "en": "The form must be handed in by Friday.",
-   "fa": "فرم باید تا جمعه تحویل داده شود.",
+   "fa": "فورم باید تا روز جمعه تحویل داده شود.",
    "note": "With a modal verb, German puts the modal in position 2 and Partizip II + werden at the end. Persian places „باید“ before the passive verb phrase.",
-   "noteFa": "در آلمانی فعل وجهی در جایگاه دوم و Partizip II + werden آخر جمله است. در فارسی «باید» پیش از فعل مجهول می‌آید."
+   "noteFa": "در آلمانی فعل وجهی در جایگاه دوم و Partizip II + werden در آخر جمله است. در دری «باید» پیش از فعل مجهول می‌آید."
   }
  ]
 }

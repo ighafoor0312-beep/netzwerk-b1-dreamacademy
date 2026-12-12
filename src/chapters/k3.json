@@ -147,7 +147,7 @@
    "عادی، آشنا",
    "Nach dem Umzug war alles anders als gewohnt.",
    "After the move everything was different from what I was used to.",
-   "بعد از اسباب‌کشی همه‌چیز با آنچه عادت داشتم فرق داشت."
+   "بعد از نقل مکان همه چیز با آنچه عادت داشتم فرق داشت."
   ],
   [
    "ver",
@@ -157,7 +157,7 @@
    "بیرون",
    "Ich wollte einfach raus aus dem Alltag.",
    "I simply wanted to get out of my daily routine.",
-   "فقط می‌خواستم از روزمرگی بیرون بیایم."
+   "فقط می‌خواستم از زندگی روزمره بیرون شوم."
   ],
   [
    "ver",
@@ -204,30 +204,30 @@
    "die Rückkehr",
    "Sg.",
    "return",
-   "بازگشت",
+   "برگشت",
    "Nach seiner Rückkehr fand er schnell eine Arbeit.",
    "After his return he quickly found a job.",
-   "بعد از بازگشتش زود کار پیدا کرد."
+   "بعد از برگشتش زود کار پیدا کرد."
   ],
   [
    "ver",
    "verschwinden",
    "verschwindet, verschwand, ist verschwunden",
    "to disappear",
-   "ناپدید شدن",
+   "از بین رفتن",
    "Viele kleine Geschäfte sind aus unserer Straße verschwunden.",
    "Many small shops have disappeared from our street.",
-   "بسیاری از مغازه‌های کوچک از خیابان ما ناپدید شده‌اند."
+   "بسیاری از دکان‌های کوچک از سرک ما از بین رفته‌اند."
   ],
   [
    "ver",
    "verursachen",
    "verursacht, hat verursacht",
    "to cause",
-   "باعث شدن، ایجاد کردن",
+   "سبب شدن، ایجاد کردن",
    "Der Sturm hat große Schäden verursacht.",
    "The storm caused great damage.",
-   "طوفان خسارت‌های بزرگی به بار آورد."
+   "طوفان خسارهٔ زیادی وارد کرد."
   ],
   [
    "ver",
@@ -257,7 +257,7 @@
    "تضاد",
    "Im Gegensatz zu früher arbeiten viele von zu Hause.",
    "In contrast to the past, many people work from home.",
-   "برخلاف گذشته، خیلی‌ها از خانه کار می‌کنند."
+   "برخلاف گذشته، بسیاری از خانه کار می‌کنند."
   ],
   [
    "ver",
@@ -267,7 +267,7 @@
    "حداقلی ↔ ریشه‌ای",
    "Mein Leben hat sich radikal verändert, nicht nur minimal.",
    "My life has changed radically, not just minimally.",
-   "زندگی من به‌طور ریشه‌ای تغییر کرده است، نه فقط اندکی."
+   "زندگی من به‌طور بنیادی تغییر کرده است، نه فقط کمی."
   ],
   [
    "zeit",
@@ -307,7 +307,7 @@
    "از آن زمان",
    "Er ist umgezogen und seitdem sehen wir uns selten.",
    "He moved away and we have rarely seen each other since.",
-   "او اسباب‌کشی کرد و از آن زمان کم همدیگر را می‌بینیم."
+   "او نقل مکان کرد و از آن زمان کم همدیگر را می‌بینیم."
   ],
   [
    "zeit",
@@ -317,7 +317,7 @@
    "یک‌شبه، ناگهان",
    "Von einem Tag auf den anderen war alles anders.",
    "From one day to the next everything was different.",
-   "یک‌شبه همه‌چیز عوض شد."
+   "یک‌شبه همه چیز عوض شد."
   ],
   [
    "zeit",
@@ -327,7 +327,7 @@
    "سال‌ها",
    "Sie hat jahrelang im Ausland gelebt.",
    "She lived abroad for years.",
-   "او سال‌ها در خارج از کشور زندگی کرد."
+   "او سال‌ها بیرون از کشور زندگی کرد."
   ],
   [
    "arb",
@@ -357,7 +357,7 @@
    "کارکنان",
    "Das Personal im Hotel war sehr freundlich.",
    "The staff at the hotel was very friendly.",
-   "کارکنان هتل خیلی مهربان بودند."
+   "کارکنان هوتل بسیار مهربان بودند."
   ],
   [
    "arb",
@@ -367,7 +367,7 @@
    "کار دستی",
    "Diese Taschen sind echte Handarbeit.",
    "These bags are real handmade work.",
-   "این کیف‌ها کار دست واقعی هستند."
+   "این کیف‌ها واقعاً دست‌ساز هستند."
   ],
   [
    "arb",
@@ -377,7 +377,7 @@
    "شرط، شرایط",
    "Die Arbeitsbedingungen sind heute viel besser.",
    "Working conditions are much better today.",
-   "شرایط کاری امروز خیلی بهتر است."
+   "شرایط کاری امروز بسیار بهتر است."
   ],
   [
    "arb",
@@ -387,17 +387,17 @@
    "رقابت",
    "Die Konkurrenz zwischen den Firmen ist groß.",
    "The competition between the companies is fierce.",
-   "رقابت بین شرکت‌ها زیاد است."
+   "رقابت میان شرکت‌ها زیاد است."
   ],
   [
    "arb",
    "die Schulbildung",
    "Sg.",
    "school education",
-   "تحصیلات مدرسه‌ای",
+   "تحصیلات مکتبی",
    "Ohne gute Schulbildung ist der Start ins Berufsleben schwer.",
    "Without a good school education, starting a career is hard.",
-   "بدون تحصیلات مدرسه‌ای خوب شروع زندگی کاری سخت است."
+   "بدون تحصیلات مکتبی خوب، شروع زندگی کاری سخت است."
   ],
   [
    "arb",
@@ -407,14 +407,14 @@
    "انضباط",
    "Für Leistungssport braucht man viel Disziplin.",
    "Competitive sport requires a lot of discipline.",
-   "برای ورزش حرفه‌ای انضباط زیادی لازم است."
+   "برای ورزش حرفه‌ای انضباط زیاد لازم است."
   ],
   [
    "arb",
    "tolerant",
    "",
    "tolerant",
-   "بردبار، مدارا‌کننده",
+   "بردبار، با تحمل",
    "Unser Chef ist tolerant und hört allen zu.",
    "Our boss is tolerant and listens to everyone.",
    "رئیس ما بردبار است و به همه گوش می‌دهد."
@@ -427,7 +427,7 @@
    "مجازات، جریمه",
    "Für das Parken im Halteverbot bekam er eine Strafe.",
    "He got a fine for parking in a no-stopping zone.",
-   "برای پارک در محل ممنوع جریمه شد."
+   "به خاطر پارک در جای ممنوع جریمه شد."
   ],
   [
    "sport",
@@ -437,7 +437,7 @@
    "آمادگی جسمانی",
    "Auf meine Fitness achte ich seit dem Umzug mehr.",
    "I have paid more attention to my fitness since the move.",
-   "از زمان اسباب‌کشی بیشتر مراقب آمادگی جسمانی‌ام هستم."
+   "از وقت نقل مکان بیشتر مراقب آمادگی جسمانی‌ام هستم."
   ],
   [
    "sport",
@@ -477,7 +477,7 @@
    "-برابر، -بار",
    "Sie ist fünffache Weltmeisterin im Schwimmen.",
    "She is a five-time world champion in swimming.",
-   "او پنج‌بار قهرمان جهان در شنا است."
+   "او پنج بار قهرمان جهان در شنا است."
   ],
   [
    "sport",
@@ -487,17 +487,17 @@
    "رخ دادن",
    "Der Unfall ereignete sich am frühen Morgen.",
    "The accident happened early in the morning.",
-   "تصادف صبح زود رخ داد."
+   "حادثه صبح زود رخ داد."
   ],
   [
    "sport",
    "stürzen",
    "ist gestürzt",
    "to fall, to crash",
-   "سقوط کردن، زمین خوردن",
+   "افتیدن، سقوط کردن",
    "Beim Skifahren ist sie schwer gestürzt.",
    "She fell badly while skiing.",
-   "هنگام اسکی بد زمین خورد."
+   "هنگام اسکی‌بازی بد افتید."
   ],
   [
    "sport",
@@ -507,7 +507,7 @@
    "ستون فقرات",
    "Nach dem Sturz tat ihm die Wirbelsäule weh.",
    "After the fall his spine hurt.",
-   "بعد از سقوط ستون فقراتش درد می‌کرد."
+   "بعد از افتیدن ستون فقراتش درد می‌کرد."
   ],
   [
    "sport",
@@ -517,7 +517,7 @@
    "به پایین",
    "Die Straße führt steil abwärts ins Tal.",
    "The road leads steeply downhill into the valley.",
-   "جاده شیب‌دار به سمت دره پایین می‌رود."
+   "سرک شیب‌دار به طرف دره پایین می‌رود."
   ],
   [
    "sport",
@@ -537,7 +537,7 @@
    "شجاعت",
    "Ihre Geschichte macht vielen Menschen Mut.",
    "Her story encourages many people.",
-   "داستان او به خیلی‌ها دل و جرئت می‌دهد."
+   "داستان او به بسیاری جرئت می‌دهد."
   ],
   [
    "beruf",
@@ -627,7 +627,7 @@
    "تغذیه کردن",
    "Seit dem Unfall ernährt er sich sehr bewusst.",
    "Since the accident he has eaten very consciously.",
-   "از زمان تصادف خیلی آگاهانه تغذیه می‌کند."
+   "از وقت حادثه بسیار آگاهانه تغذیه می‌کند."
   ],
   [
    "ernaehr",
@@ -657,7 +657,7 @@
    "ماده غذایی",
    "Frische Nahrungsmittel kaufe ich auf dem Markt.",
    "I buy fresh foodstuffs at the market.",
-   "مواد غذایی تازه را از بازار می‌خرم."
+   "مواد غذایی تازه را از بازار سودا می‌کنم."
   ],
   [
    "ernaehr",
@@ -667,7 +667,7 @@
    "غذا",
    "In diesem Restaurant gibt es viele regionale Speisen.",
    "This restaurant has many regional dishes.",
-   "در این رستوران غذاهای منطقه‌ای زیادی هست."
+   "در این رستوران غذاهای محلی زیادی وجود دارد."
   ],
   [
    "ernaehr",
@@ -677,7 +677,7 @@
    "میوه",
    "Zum Frühstück esse ich gern frische Früchte.",
    "For breakfast I like to eat fresh fruit.",
-   "برای صبحانه دوست دارم میوهٔ تازه بخورم."
+   "برای ناشتا دوست دارم میوهٔ تازه بخورم."
   ],
   [
    "ernaehr",
@@ -687,7 +687,7 @@
    "هویج",
    "Zur Suppe gehören Kartoffeln und Karotten.",
    "Potatoes and carrots belong in the soup.",
-   "سیب‌زمینی و هویج جزو سوپ هستند."
+   "کچالو و زردک جزو شوربا هستند."
   ],
   [
    "ernaehr",
@@ -697,7 +697,7 @@
    "ویتامین",
    "Orangen enthalten viele Vitamine.",
    "Oranges contain many vitamins.",
-   "پرتقال ویتامین‌های زیادی دارد."
+   "مالته ویتامین‌های زیادی دارد."
   ],
   [
    "ernaehr",
@@ -717,7 +717,7 @@
    "ارگانیک",
    "Wir kaufen nur biologisch angebautes Gemüse.",
    "We only buy organically grown vegetables.",
-   "ما فقط سبزی ارگانیک می‌خریم."
+   "ما فقط سبزی ارگانیک سودا می‌کنیم."
   ],
   [
    "ernaehr",
@@ -744,20 +744,20 @@
    "der Reisepass",
    "¨-e",
    "passport",
-   "گذرنامه",
+   "پاسپورت",
    "Vergiss deinen Reisepass bitte nicht!",
    "Please don't forget your passport!",
-   "لطفاً گذرنامه‌ات را فراموش نکن!"
+   "لطفاً پاسپورتت را فراموش نکن!"
   ],
   [
    "doku",
    "das Visum",
    "Visa",
    "visa",
-   "ویزا",
+   "ویزه",
    "Für die Reise brauche ich ein Visum.",
    "I need a visa for the trip.",
-   "برای این سفر ویزا لازم دارم."
+   "برای این سفر ویزه لازم دارم."
   ],
   [
    "doku",
@@ -767,7 +767,7 @@
    "عبور کردن",
    "Wir überqueren die Grenze bei Salzburg.",
    "We cross the border near Salzburg.",
-   "ما از مرز نزدیک سالزبورگ عبور می‌کنیم."
+   "ما از سرحد نزدیک سالزبورگ عبور می‌کنیم."
   ],
   [
    "doku",
@@ -787,7 +787,7 @@
    "کنسولگری",
    "Das Konsulat stellt neue Pässe aus.",
    "The consulate issues new passports.",
-   "کنسولگری گذرنامهٔ جدید صادر می‌کند."
+   "کنسولگری پاسپورت جدید صادر می‌کند."
   ],
   [
    "doku",
@@ -797,7 +797,7 @@
    "گمرک",
    "Am Zoll musste er seinen Koffer öffnen.",
    "At customs he had to open his suitcase.",
-   "در گمرک مجبور شد چمدانش را باز کند."
+   "در گمرک مجبور شد بکسش را باز کند."
   ],
   [
    "bez",
@@ -847,7 +847,7 @@
    "رفتار، ادب",
    "Sein Benehmen beim Essen war sehr höflich.",
    "His behaviour at the meal was very polite.",
-   "رفتارش سر غذا بسیار مؤدبانه بود."
+   "رفتارش سر دسترخوان بسیار مؤدبانه بود."
   ],
   [
    "bez",
@@ -967,7 +967,7 @@
    "جا، بخش؛ درس",
    "Das Handy liegt im vorderen Fach der Tasche.",
    "The phone is in the front compartment of the bag.",
-   "گوشی در جیب جلوی کیف است."
+   "موبایل در جیب جلوی کیف است."
   ],
   [
    "andere",
@@ -987,7 +987,7 @@
    "ردیف؛ نوبت",
    "Bitte kommen Sie der Reihe nach herein.",
    "Please come in one after the other.",
-   "لطفاً به ترتیب نوبت وارد شوید."
+   "لطفاً به ترتیب نوبت داخل شوید."
   ],
   [
    "andere",
@@ -997,7 +997,7 @@
    "آسانسور",
    "Der Lift ist leider schon wieder kaputt.",
    "Unfortunately the lift is broken again.",
-   "آسانسور متأسفانه دوباره خراب است."
+   "لفت متأسفانه دوباره خراب است."
   ],
   [
    "andere",
@@ -1017,7 +1017,7 @@
    "تصادفی",
    "Ich habe ihn zufällig am Bahnhof getroffen.",
    "I met him by chance at the station.",
-   "او را تصادفی در ایستگاه دیدم."
+   "او را تصادفاً در ایستگاه دیدم."
   ],
   [
    "andere",
@@ -1027,7 +1027,7 @@
    "شنبه",
    "Am Sonnabend schlafen wir endlich einmal aus.",
    "On Saturday we finally sleep in.",
-   "شنبه بالاخره یک بار تا دیروقت می‌خوابیم."
+   "شنبه بالاخره یک بار تا دیر وقت می‌خوابیم."
   ],
   [
    "andere",
@@ -1037,7 +1037,7 @@
    "نگاه کردن",
    "Wollen wir heute Abend einen Film gucken?",
    "Shall we watch a film tonight?",
-   "امشب یک فیلم ببینیم؟"
+   "امشب یک فلم ببینیم؟"
   ],
   [
    "andere",
@@ -1057,7 +1057,7 @@
    "تهیه کردن",
    "Wir erstellen zusammen eine Liste für das Fest.",
    "Together we are drawing up a list for the party.",
-   "با هم یک فهرست برای جشن تهیه می‌کنیم."
+   "با هم یک فهرست برای مهمانی تهیه می‌کنیم."
   ],
   [
    "andere",
@@ -1077,7 +1077,7 @@
    "انتخاب کردن",
    "Such dir bitte ein Geschenk für Oma aus!",
    "Please pick a present for Grandma!",
-   "لطفاً یک هدیه برای مادربزرگ انتخاب کن!"
+   "لطفاً یک تحفه برای مادرکلان انتخاب کن!"
   ],
   [
    "andere",
@@ -1097,7 +1097,7 @@
    "عمل کردن (جراحی)",
    "Der Arzt hat den Patienten gestern operiert.",
    "The doctor operated on the patient yesterday.",
-   "پزشک دیروز بیمار را عمل کرد."
+   "داکتر دیروز مریض را عمل کرد."
   ],
   [
    "andere",
@@ -1117,7 +1117,7 @@
    "نسبتاً",
    "Die Miete ist relativ günstig.",
    "The rent is relatively cheap.",
-   "اجاره نسبتاً ارزان است."
+   "کرایه نسبتاً ارزان است."
   ],
   [
    "andere",
@@ -1137,7 +1137,7 @@
    "ضعیف",
    "Nach der Krankheit war er noch ein bisschen schwach.",
    "After the illness he was still a bit weak.",
-   "بعد از بیماری هنوز کمی ضعیف بود."
+   "بعد از مریضی هنوز کمی ضعیف بود."
   ],
   [
    "andere",
@@ -1244,7 +1244,7 @@
    "tag": "praeteritum",
    "title": "Präteritum: Formen",
    "en": "The simple past is formed differently for regular and irregular verbs. Regular verbs add -te plus the personal ending to the stem (arbeiten: arbeitete; with -et- after d/t). Irregular verbs change the stem vowel (sehen: sah) and take no ending for ich and er/es/sie. Separable verbs put the prefix at the end of the clause (er probierte es aus). Mixed verbs change the stem and add -te (denken: dachte, wissen: wusste, bringen: brachte).",
-   "fa": "گذشتهٔ ساده (Präteritum) برای افعال باقاعده و بی‌قاعده فرق دارد. افعال باقاعده به ریشه -te و سپس شناسه می‌گیرند (arbeiten: arbeitete؛ بعد از d/t به صورت -ete). افعال بی‌قاعده مصوت ریشه را عوض می‌کنند (sehen: sah) و برای ich و er/es/sie شناسه ندارند. در افعال جداشدنی پیشوند آخر جمله می‌رود (er probierte es aus). افعال مختلط هم ریشه را عوض می‌کنند و هم -te می‌گیرند (denken: dachte، wissen: wusste، bringen: brachte).",
+   "fa": "Präteritum برای افعال باقاعده و بی‌قاعده فرق دارد. افعال باقاعده به ریشه -te و بعد شناسه می‌گیرند، مثل arbeiten – arbeitete. بعد از d/t به شکل -ete می‌آید. افعال بی‌قاعده مصوت ریشه را تغییر می‌دهند، مثل sehen – sah، و برای ich و er/es/sie شناسه ندارند. در افعال جداشدنی پیشوند در آخر جمله می‌آید: er probierte es aus. افعال مختلط هم ریشه را تغییر می‌دهند و هم -te می‌گیرند: denken – dachte، wissen – wusste، bringen – brachte.",
    "table": {
     "head": [
      "",
@@ -1302,17 +1302,17 @@
     [
      "Früher *arbeitete* mein Vater in einer Fabrik.",
      "My father used to work in a factory.",
-     "پدرم قبلاً در یک کارخانه کار می‌کرد."
+     "پدرم پیشتر در یک فابریکه کار می‌کرد."
     ],
     [
      "Wir *sahen* den Unfall von unserem Fenster aus.",
      "We saw the accident from our window.",
-     "ما تصادف را از پنجرهٔ خانه‌مان دیدیم."
+     "ما حادثه را از کلکین خانه‌مان دیدیم."
     ],
     [
      "Sie *probierte* das neue Rezept gleich *aus*.",
      "She tried out the new recipe right away.",
-     "او همان لحظه دستور پخت جدید را امتحان کرد."
+     "او همان لحظه طرز پخت جدید را امتحان کرد."
     ],
     [
      "Als Kind *hatte* ich keine Angst vor Hunden.",
@@ -1321,14 +1321,14 @@
     ]
    ],
    "tip": "Learn irregular verbs as a trio: sehen – sah – hat gesehen. Regular verbs ending in -d/-t get an extra e: arbeitete, badete.",
-   "tipFa": "افعال بی‌قاعده را همیشه سه‌تایی یاد بگیرید: sehen – sah – hat gesehen. افعالی که به d/t ختم می‌شوند e اضافه می‌گیرند: arbeitete، badete."
+   "tipFa": "افعال بی‌قاعده را همیشه سه‌تایی یاد بگیرید: sehen – sah – hat gesehen. افعالی که به d/t ختم می‌شوند e می‌گیرند: arbeitete، badete."
   },
   {
    "id": "g2",
    "tag": "praeteritum",
    "title": "Perfekt oder Präteritum? Über Vergangenes berichten",
    "en": "In conversation and personal texts such as e-mails we mostly use the Perfekt. In newspaper articles, reports and literary texts the Präteritum is common. Sein, haben and the modal verbs are used in the Präteritum almost always, even when speaking. A narrative often starts with the Perfekt and continues in the Präteritum.",
-   "fa": "در مکالمه و متن‌های شخصی مثل ایمیل بیشتر از Perfekt استفاده می‌کنیم. در روزنامه، گزارش و متن‌های ادبی Präteritum رایج است. افعال sein، haben و وجهی‌ها تقریباً همیشه حتی در گفتار به صورت Präteritum می‌آیند. در فارسی هر دو شکل با «گذشتهٔ ساده» یا «گذشتهٔ نقلی» بیان می‌شود، اما در آلمانی انتخاب میان این دو به سبک و موقعیت بستگی دارد.",
+   "fa": "در گفت‌وگو و متن‌های شخصی مثل ایمیل بیشتر Perfekt به کار می‌رود. در روزنامه، گزارش و متن‌های ادبی Präteritum رایج است. افعال sein، haben و افعال وجهی تقریباً همیشه حتی در گفتار به شکل Präteritum می‌آیند. در دری هر دو شکل را با «گذشتهٔ ساده» یا «گذشتهٔ نقلی» می‌گوییم، اما در آلمانی انتخاب میان این دو به سبک و موقعیت بستگی دارد.",
    "examples": [
     [
      "Ich *bin* gestern ins Kino *gegangen*.",
@@ -1348,18 +1348,18 @@
     [
      "Nach dem Unfall *konnte* sie nicht mehr laufen.",
      "After the accident she could no longer walk.",
-     "بعد از تصادف دیگر نمی‌توانست راه برود."
+     "بعد از حادثه دیگر نمی‌توانست راه برود."
     ]
    ],
    "tip": "Speaking: Perfekt (ich habe gemacht). Writing a report or story: Präteritum (er machte). Exception: war, hatte, konnte … even in speech.",
-   "tipFa": "گفتار: Perfekt (ich habe gemacht). نوشتن گزارش یا داستان: Präteritum (er machte). استثنا: war، hatte، konnte … حتی در گفتار."
+   "tipFa": "گفتار: Perfekt، مثل ich habe gemacht. نوشتن گزارش یا داستان: Präteritum، مثل er machte. استثنا: war، hatte، konnte … حتی در گفتار."
   },
   {
    "id": "g3",
    "tag": "temporal",
    "title": "Zeitangaben: Präpositionen mit Dativ und Genitiv",
    "en": "Many time expressions use a preposition. The prepositions ab, an, bis zu, in, nach, seit and vor take the dative (seit einem Jahr, nach der Arbeit). Während, innerhalb and außerhalb take the genitive (während des Urlaubs, innerhalb einer Stunde). Note: seit = still going on, vor = finished in the past.",
-   "fa": "بسیاری از قیدهای زمان با حرف اضافه می‌آیند. حروف اضافهٔ ab، an، bis zu، in، nach، seit و vor با Dativ می‌آیند (seit einem Jahr، nach der Arbeit). حروف während، innerhalb و außerhalb با Genitiv می‌آیند (während des Urlaubs، innerhalb einer Stunde). نکته: seit یعنی هنوز ادامه دارد، vor یعنی در گذشته تمام شده است. مثل فارسی «از … تا …» یا «در طول …».",
+   "fa": "بسیاری از قیدهای زمان با حرف اضافه می‌آیند. حروف اضافهٔ ab، an، bis zu، in، nach، seit و vor با Dativ می‌آیند: seit einem Jahr، nach der Arbeit. حروف während، innerhalb و außerhalb با Genitiv می‌آیند: während des Urlaubs، innerhalb einer Stunde. نکته: seit یعنی هنوز ادامه دارد، vor یعنی در گذشته تمام شده است. در دری مثل «از … تا …» یا «در جریان …».",
    "table": {
     "head": [
      "Kasus",
@@ -1393,16 +1393,16 @@
     [
      "*Während* des Films *hat* er geschlafen.",
      "He slept during the film.",
-     "در طول فیلم خوابید."
+     "در جریان فلم خوابید."
     ],
     [
      "Wir *melden* uns innerhalb einer Woche *zurück*.",
      "We will get back to you within a week.",
-     "ظرف یک هفته به شما پاسخ می‌دهیم."
+     "ظرف یک هفته به شما جواب می‌دهیم."
     ]
    ],
    "tip": "seit + Present = still true now (Ich wohne seit drei Jahren hier). vor + Past = ago (Ich zog vor drei Jahren hierher).",
-   "tipFa": "seit + زمان حال = هنوز ادامه دارد. vor + زمان گذشته = «پیش» (ich zog vor drei Jahren hierher)."
+   "tipFa": "seit + زمان حال = هنوز ادامه دارد. vor + زمان گذشته = «پیش»: ich zog vor drei Jahren hierher."
   }
  ],
  "redemittel": [
@@ -1460,9 +1460,9 @@
    "t": "Früher und heute",
    "h": "Ergänzen Sie die Wörter aus dem Kasten.",
    "en": "Fill in the words from the box.",
-   "fa": "کلمات را از کادر در جاهای خالی بنویسید.",
+   "fa": "کلمات را از چوکات در جاهای خالی بنویسید.",
    "rule": "Choose the noun that fits the meaning of the sentence; nouns keep their capital letter.",
-   "ruleFa": "اسمی را انتخاب کنید که با معنی جمله جور است؛ اسم‌ها با حرف بزرگ نوشته می‌شوند.",
+   "ruleFa": "اسمی را انتخاب کنید که با معنی جمله مطابقت دارد؛ اسم‌ها با حرف بزرگ نوشته می‌شوند.",
    "type": "gap",
    "bank": true,
    "lines": true,
@@ -1520,7 +1520,7 @@
    "en": "Which verb fits? Choose.",
    "fa": "کدام فعل مناسب است؟ انتخاب کنید.",
    "rule": "Verbs form fixed combinations with nouns and prepositions (führen zu, sich ereignen, sich einsetzen für).",
-   "ruleFa": "افعال با اسم‌ها و حروف اضافه ترکیب‌های ثابت می‌سازند (führen zu، sich ereignen، sich einsetzen für).",
+   "ruleFa": "افعال با اسم‌ها و حروف اضافه ترکیب‌های ثابت می‌سازند: führen zu، sich ereignen، sich einsetzen für.",
    "type": "choice",
    "lines": true,
    "text": "Die neuen Maschinen [verursachen*|ehren|kämpfen] viel Lärm im Betrieb.\nNach der Krise [verschwanden*|erstellten|operierten] viele kleine Läden aus der Stadt.\nDiese Entscheidung [führt*|gewöhnt|beginnt] zu großen Veränderungen im Alltag.\nTrotz der Schmerzen wollte er nie [aufgeben*|aufwachen|aufhalten].\nBeim Skifahren ist er schwer [gestürzt*|gekämpft|geehrt].\nDer Unfall [ereignete*|stürzte|verhielt] sich gestern Morgen."
@@ -1533,9 +1533,9 @@
    "t": "Gutes Benehmen",
    "h": "Ergänzen Sie die Verben im Präteritum oder Perfekt.",
    "en": "Complete the sentences with the verbs in the form shown in brackets.",
-   "fa": "جمله‌ها را با فعل‌ها به شکلی که در پرانتز آمده کامل کنید.",
+   "fa": "جمله‌ها را با فعل‌ها به شکلی که در قوس آمده کامل کنید.",
    "rule": "Use the form given: the Perfekt needs haben + participle; separable verbs add ge between prefix and stem (aufgehalten).",
-   "ruleFa": "شکل داده‌شده را بنویسید: Perfekt با haben + اسم مفعول؛ در افعال جداشدنی ge میان پیشوند و ریشه می‌آید (aufgehalten).",
+   "ruleFa": "شکل داده‌شده را بنویسید: Perfekt با haben + اسم مفعول. در افعال جداشدنی ge میان پیشوند و ریشه می‌آید: aufgehalten.",
    "type": "gap",
    "lines": true,
    "text": "Der Kellner war unhöflich und hat uns einfach {ignoriert}. (ignorieren, Perfekt)\nDer Mann hat mir die Tür {aufgehalten}. (aufhalten, Perfekt)\nIm Büro {begrüßt} der Chef jeden neuen Kollegen persönlich. (begrüßen, Präsens)\nDarf ich Sie kurz {ansprechen}? (ansprechen, Infinitiv)\nNach einigen Monaten {wechselten} wir vom „Sie“ zum „Du“. (wechseln, Präteritum)\nWie soll man sich bei einem Vorstellungsgespräch {verhalten}? (sich verhalten, Infinitiv)"
@@ -1550,7 +1550,7 @@
    "en": "Fill in the verbs in the simple past.",
    "fa": "فعل‌ها را در گذشتهٔ ساده بنویسید.",
    "rule": "Regular verbs: stem + -te; irregular verbs change the vowel (fahren – fuhr, finden – fand).",
-   "ruleFa": "افعال باقاعده: ریشه + -te؛ افعال بی‌قاعده مصوت را عوض می‌کنند (fahren – fuhr، finden – fand).",
+   "ruleFa": "افعال باقاعده: ریشه + -te. افعال بی‌قاعده مصوت را تغییر می‌دهند: fahren – fuhr، finden – fand.",
    "type": "gap",
    "lines": true,
    "text": "Lukas {arbeitete} jahrelang als Verkäufer. (arbeiten)\nEines Tages {kündigte} er seine Stelle. (kündigen)\nEr {fuhr} mit dem Zug nach Hamburg. (fahren)\nDort {traf} er zufällig einen alten Freund. (treffen)\nSchon nach einer Woche {fand} er eine kleine Wohnung. (finden)\nEr {blieb} in der Stadt. (bleiben)\nNach einem Jahr {begann} er eine Ausbildung. (beginnen)\nEr {entschied} sich für einen ganz neuen Beruf. (sich entscheiden)"
@@ -1565,7 +1565,7 @@
    "en": "Choose the correct simple-past form.",
    "fa": "شکل درست گذشتهٔ ساده را انتخاب کنید.",
    "rule": "Sein, haben and modal verbs are normally used in the Präteritum, in speech too. Choose by meaning.",
-   "ruleFa": "sein، haben و افعال وجهی معمولاً حتی در گفتار به صورت Präteritum می‌آیند. با توجه به معنی انتخاب کنید.",
+   "ruleFa": "sein، haben و افعال وجهی معمولاً حتی در گفتار به شکل Präteritum می‌آیند. با توجه به معنی انتخاب کنید.",
    "type": "choice",
    "lines": true,
    "text": "Meine Oma [war*|hatte] früher Lehrerin.\nWir [waren|hatten*] damals kein Auto.\nAls Kind [musste*|wollte] ich jeden Tag Klavier üben, obwohl ich keine Lust hatte.\nSeine Beine waren gelähmt, deshalb [konnte*|durfte|sollte] er nicht laufen.\nIm Krankenhaus [durften*|konnten|wollten] Besucher nur bis 18 Uhr bleiben.\nDer Arzt sagte, ich [sollte*|wollte|durfte] mehr Sport treiben.\nWir [waren*|hatten] gestern bei Freunden eingeladen."
@@ -1578,7 +1578,7 @@
    "t": "Kurze Geschichten",
    "h": "Bilden Sie Sätze im Präteritum. Tippen Sie die Wörter in der richtigen Reihenfolge an.",
    "en": "Build sentences in the simple past by tapping the words in order.",
-   "fa": "جمله‌هایی در گذشتهٔ ساده بسازید. کلمات را به ترتیب درست انتخاب کنید.",
+   "fa": "جمله‌هایی در گذشتهٔ ساده بسازید. کلمات را به ترتیب درست بچینید.",
    "rule": "The finite verb stands in second position; a separable prefix goes to the end of the clause.",
    "ruleFa": "فعل صرف‌شده در جایگاه دوم می‌آید؛ پیشوند جداشدنی به آخر جمله می‌رود.",
    "type": "build",
@@ -1617,7 +1617,7 @@
    "t": "Wann? Seit wann? Wie lange?",
    "h": "Ergänzen Sie die Zeitangabe mit Präposition und Artikel.",
    "en": "Fill in the time expression with preposition and article (dative).",
-   "fa": "قید زمان را با حرف اضافه و حرف تعریف (Dativ) کامل کنید.",
+   "fa": "قید زمان را با حرف اضافه و حرف تعریف Dativ کامل کنید.",
    "rule": "ab, an, bis zu, in, nach, seit and vor take the dative: seit einem Jahr, nach dem Unterricht, am (an dem) Freitag.",
    "ruleFa": "ab، an، bis zu، in، nach، seit و vor با Dativ می‌آیند: seit einem Jahr، nach dem Unterricht، am Freitag.",
    "type": "gap",
@@ -1634,7 +1634,7 @@
    "en": "Which time expression fits? Choose.",
    "fa": "کدام قید زمان مناسب است؟ انتخاب کنید.",
    "rule": "während/innerhalb/außerhalb + genitive; seit = still continuing, vor = ago.",
-   "ruleFa": "während/innerhalb/außerhalb + Genitiv؛ seit = هنوز ادامه دارد، vor = پیش.",
+   "ruleFa": "während/innerhalb/außerhalb + Genitiv. seit = هنوز ادامه دارد، vor = پیش.",
    "type": "choice",
    "lines": true,
    "text": "[Während*|Innerhalb|Außerhalb] des Films hat sie die ganze Zeit gesprochen.\nDie Bestellung kommt [innerhalb*|während|außerhalb] einer Woche.\n[Außerhalb*|Während|Innerhalb] der Öffnungszeiten ist die Bibliothek geschlossen.\nWir haben uns [während*|seit|innerhalb] des Studiums kennengelernt.\nDas Krankenhaus liegt [außerhalb*|innerhalb|während] der Stadt, nicht im Zentrum.\nWir kennen uns [seit*|vor] drei Jahren.\nSie hat [vor*|seit] drei Jahren geheiratet."
@@ -1648,7 +1648,7 @@
    "t": "Veränderungen in der Welt",
    "h": "Welche Überschrift passt zu welchem Text? Zwei Überschriften bleiben übrig.",
    "en": "Match each text to a headline. Two headlines are left over.",
-   "fa": "برای هر متن تیتر مناسب را انتخاب کنید. دو تیتر اضافه است.",
+   "fa": "برای هر متن عنوان مناسب را انتخاب کنید. دو عنوان اضافی است.",
    "rule": "Look for key words: they point to the topic of each text, not just to a single word.",
    "ruleFa": "به کلمات کلیدی توجه کنید: آن‌ها موضوع هر متن را نشان می‌دهند، نه فقط یک کلمه.",
    "type": "match",
@@ -1700,9 +1700,9 @@
    "t": "Ein Fest planen",
    "h": "Bringen Sie das Gespräch in die richtige Reihenfolge.",
    "en": "Put the dialogue in the right order.",
-   "fa": "گفتگو را به ترتیب درست بچینید.",
+   "fa": "گفت‌وگو را به ترتیب درست مرتب کنید.",
    "rule": "A planning dialogue moves from the idea to date, guests, tasks and costs.",
-   "ruleFa": "در گفتگوی برنامه‌ریزی از ایده به زمان، مهمان‌ها، وظایف و هزینه می‌رسیم.",
+   "ruleFa": "در گفت‌وگوی برنامه‌ریزی از ایده به زمان، مهمان‌ها، وظایف و هزینه می‌رسیم.",
    "type": "order",
    "items": [
     "Wir sollten bald ein Fest für unsere neuen Freunde planen. Hast du Zeit?",
@@ -1723,7 +1723,7 @@
    "en": "What do you say in these situations? Choose.",
    "fa": "در این موقعیت‌ها چه می‌گویند؟ انتخاب کنید.",
    "rule": "Polite phrases depend on the situation: thanks for a favour, a friendly greeting, offering „du“.",
-   "ruleFa": "عبارت‌های مؤدبانه به موقعیت بستگی دارند: تشکر برای لطف، سلام دوستانه، پیشنهاد «du».",
+   "ruleFa": "عبارت‌های مؤدبانه به موقعیت بستگی دارند: تشکر برای لطف، سلام دوستانه، پیشنهاد du.",
    "type": "choice",
    "lines": true,
    "text": "Jemand sagt „Gesundheit!“, weil Sie niesen. Sie antworten: [Danke!*|Bitte!|Prost!]\nJemand sagt: „Sie können gern Du zu mir sagen.“ Sie antworten: [Gern, ich bin Anna.*|Nein, das stimmt nicht.|Danke, Sie auch.]\nEin Fremder hält Ihnen die Tür auf. Sie sagen: [Vielen Dank!*|Gesundheit!|Guten Appetit!]\nSie betreten einen Raum voller Leute. Sie sagen: [Hallo in die Runde!*|Tschüss in die Runde!|Gesundheit in die Runde!]\nSie brauchen Hilfe von einer älteren fremden Person: [Entschuldigen Sie bitte, können Sie mir helfen?*|Ey, hilf mir mal!|Gib mir mal Hilfe!]\nJemand sagt: „Das ist nett von Ihnen!“ Sie antworten: [Gern geschehen!*|Gute Reise!|Prost!]"
@@ -1738,7 +1738,7 @@
    "en": "Form the compound noun.",
    "fa": "اسم مرکب را بسازید.",
    "rule": "In a compound noun the last word decides the article, the first word carries the stress. Sometimes an -s- links the parts.",
-   "ruleFa": "در اسم مرکب آخرین واژه جنسیت را تعیین می‌کند و تکیه روی واژهٔ اول است. گاهی -s- بین دو بخش می‌آید.",
+   "ruleFa": "در اسم مرکب آخرین کلمه جنسیت را تعیین می‌کند و تکیه روی کلمهٔ اول است. گاهی -s- میان دو بخش می‌آید.",
    "type": "gap",
    "lines": true,
    "text": "die Tür des Hauses = die {Haustür}\nder Tag der Geburt = der {Geburtstag}\ndie Fahrerin des Busses = die {Busfahrerin}\ndie Reise in den Urlaub = die {Urlaubsreise}\ndie Torte zum Geburtstag = die {Geburtstagstorte}\nder Schlüssel für das Haus = der {Hausschlüssel}"
@@ -1952,7 +1952,7 @@
  "pron": {
   "title": "Aussprache: mehrere Konsonanten hintereinander",
   "en": "In German several consonants often stand together (Arztpraxis, Staatsgrenze). Do not put a vowel between them. Syllables are counted by vowels (and by the parts of the compound), not by consonants. Listen and decide how many syllables you hear.",
-  "fa": "در آلمانی اغلب چند صامت پشت سر هم می‌آیند (Arztpraxis، Staatsgrenze). بین آن‌ها مصوت اضافه نکنید. هجاها را با مصوت‌ها (و بخش‌های واژهٔ مرکب) می‌شماریم، نه با صامت‌ها. گوش کنید و تعداد هجاها را تعیین کنید.",
+  "fa": "در آلمانی اغلب چند صامت پشت سر هم می‌آیند، مثل Arztpraxis و Staatsgrenze. میان آن‌ها مصوت اضافه نکنید. هجاها را با مصوت‌ها می‌شماریم، نه با صامت‌ها. گوش کنید و تعداد هجاها را تعیین کنید.",
   "opts": [
    "1 Silbe",
    "2 Silben",
@@ -2021,7 +2021,7 @@
  "writing": {
   "task": "Schreiben Sie eine Biografie über eine Person, die Sie bewundern (zum Beispiel ein Familienmitglied, eine Sportlerin oder einen Musiker). Verwenden Sie das Präteritum und Wörter wie zuerst, dann, danach, später.",
   "en": "Write a short biography of a person you admire (a family member, an athlete, a musician …). Use the simple past and sequence words such as zuerst, dann, danach, später.",
-  "fa": "زندگی‌نامهٔ کوتاهی دربارهٔ شخصی که تحسینش می‌کنید بنویسید (عضو خانواده، ورزشکار، موسیقیدان …). از Präteritum و کلماتی مثل zuerst، dann، danach، später استفاده کنید.",
+  "fa": "یک زندگی‌نامهٔ کوتاه دربارهٔ شخصی که او را تحسین می‌کنید بنویسید: عضو خانواده، ورزشکار، موسیقی‌دان و غیره. از Präteritum و کلماتی مثل zuerst، dann، danach، später استفاده کنید.",
   "min": 60,
   "max": 100,
   "model": "Mein Großvater Hassan wurde 1948 in einem kleinen Dorf geboren. Er besuchte dort sechs Jahre lang die Schule und half danach seinem Vater auf dem Feld. Mit zwanzig Jahren zog er nach Teheran, weil er Arbeit suchte. Zuerst arbeitete er in einer Fabrik, später machte er eine Ausbildung als Elektriker. Im Jahr 1975 heiratete er meine Großmutter, und sie bekamen drei Kinder. Während seines Berufslebens blieb er immer fleißig. Seit seiner Rente lebt er ruhig und spielt gern mit seinen Enkeln.",
@@ -2052,7 +2052,7 @@
   {
    "task": "Berichten Sie über eine wichtige Veränderung in Ihrem Leben (zum Beispiel einen Umzug, einen neuen Job oder ein Hobby). Was war früher anders? Was ist heute besser oder schlechter?",
    "en": "Report on an important change in your life (a move, a new job, a hobby). What was different in the past? What is better or worse today?",
-   "fa": "دربارهٔ یک تغییر مهم در زندگی‌تان صحبت کنید (اسباب‌کشی، شغل جدید، سرگرمی). قبلاً چه فرقی داشت؟ امروز چه چیزی بهتر یا بدتر است؟",
+   "fa": "دربارهٔ یک تغییر مهم در زندگی‌تان صحبت کنید: نقل مکان، کار جدید، سرگرمی. پیشتر چه فرقی داشت؟ امروز چه چیزی بهتر یا بدتر است؟",
    "redemittel": [
     "Im Gegensatz zu früher …",
     "Vor … Jahren …",
@@ -2065,7 +2065,7 @@
   {
    "task": "Planen Sie mit einem Partner ein Fest für Freunde. Sprechen Sie über Termin, Ort, Gäste, Essen und Getränke und darüber, wer was übernimmt.",
    "en": "Plan a party for friends with a partner. Talk about date, place, guests, food and drinks and who does what.",
-   "fa": "با یک شریک یک مهمانی برای دوستان برنامه‌ریزی کنید. دربارهٔ زمان، مکان، مهمان‌ها، غذا و نوشیدنی و تقسیم کار صحبت کنید.",
+   "fa": "با یک همراه برای دوستان یک مهمانی برنامه‌ریزی کنید. دربارهٔ زمان، جا، مهمان‌ها، غذا و نوشیدنی و تقسیم کار صحبت کنید.",
    "redemittel": [
     "Wir könnten … / Wie wäre es mit …?",
     "Wann passt es dir?",
@@ -2080,16 +2080,16 @@
   {
    "de": "Gestern arbeitete er bis spät in die Nacht.",
    "en": "Yesterday he worked until late at night.",
-   "fa": "دیروز تا دیروقت شب کار کرد.",
+   "fa": "دیروز تا دیر وقت شب کار کرد.",
    "note": "The Präteritum is one word: the finite verb is in second position. Persian simple past also uses one verb form, but the verb stands at the end of the sentence.",
-   "noteFa": "Präteritum یک کلمه است و فعل در جایگاه دوم می‌آید. گذشتهٔ ساده در فارسی هم یک شکل است اما فعل آخر جمله قرار می‌گیرد."
+   "noteFa": "Präteritum یک کلمه است و فعل در جایگاه دوم می‌آید. گذشتهٔ ساده در دری هم یک شکل است، اما فعل در آخر جمله قرار می‌گیرد."
   },
   {
    "de": "Seit einem Jahr wohne ich in Wien.",
    "en": "I have been living in Vienna for a year.",
    "fa": "یک سال است که در وین زندگی می‌کنم.",
    "note": "German uses the present tense with seit + dative for something that is still going on. Persian says „است که“. After the time expression the verb stays in second position, so the subject follows it.",
-   "noteFa": "آلمانی برای چیزی که هنوز ادامه دارد از زمان حال با seit + Dativ استفاده می‌کند. فارسی «… است که» می‌گوید. بعد از قید زمان فعل در جایگاه دوم می‌ماند و فاعل پس از آن می‌آید."
+   "noteFa": "آلمانی برای چیزی که هنوز ادامه دارد از زمان حال با seit + Dativ استفاده می‌کند. دری می‌گوید «… است که». بعد از قید زمان فعل در جایگاه دوم می‌ماند و فاعل بعد از آن می‌آید."
   }
  ]
 }
