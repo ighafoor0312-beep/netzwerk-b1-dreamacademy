@@ -260,6 +260,8 @@ footer a{color:#fff}
 .tm.u{background:var(--sea2);align-self:flex-end;white-space:pre-wrap}.tm.m{background:var(--sand);align-self:flex-start}.tm.e{background:var(--badbg);color:var(--bad);align-self:flex-start}
 .tm .tools{display:flex;gap:6px;margin-top:6px}
 .mic.on{background:var(--red)!important;color:#fff}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--sea);flex:none;margin:0}
+label.row,label.chip{min-height:40px;cursor:pointer}
 .banner{background:var(--warnbg);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 #print{display:none}
 @media print{body>*:not(#print){display:none!important}#print{display:block;color:#000;font:13px/1.5 Inter,sans-serif}#print h1{font-size:24px}#print table{width:100%}#print td,#print th{border-bottom:1px solid #ccc;padding:4px}}
@@ -481,7 +483,7 @@ function vGram(el){const c=CH(S.ch);let gi=0;
    <p style="margin-top:12px"><b>Tip:</b> ${S.lang!=='fa'?esc(g.tip):''} ${S.lang!=='en'?`<span class="fa">${esc(g.tipFa)}</span>`:''}</p>
    ${n?`<button class="btn sea" data-gt="${g.tag}">Practise: ${n} exercise${n>1?'s':''}</button>`:''}</div>
    <div class="exs">${exs}</div></div></div>`}).join('')}
- <div class="card"><h3 style="font-size:24px">Redemittel</h3><p class="mute">Useful phrases for speaking and writing in this chapter.</p><div class="rm">${c.redemittel.map(r=>`<div><b>${esc(r.t)}</b><ul>${r.items.map(i=>`<li>${esc(i)} <button class="ic" style="width:28px;height:28px;display:inline-grid;vertical-align:middle" data-au="t|0|0" data-t="${esc(i.replace(/…/g,''))}" aria-label="Play">${SPK}</button></li>`).join('')}</ul></div>`).join('')}</div></div>
+ <div class="card"><h3 style="font-size:24px">Redemittel</h3><p class="mute">Useful phrases for speaking and writing in this chapter.</p><div class="rm">${c.redemittel.map(r=>`<div><b>${esc(r.t)}</b><ul>${r.items.map(i=>`<li>${esc(i)} <button class="ic" style="width:36px;height:36px;display:inline-grid;vertical-align:middle" data-au="t|0|0" data-t="${esc(i.replace(/…/g,''))}" aria-label="Play">${SPK}</button></li>`).join('')}</ul></div>`).join('')}</div></div>
  <div class="card"><h3 style="font-size:24px">Deutsch · English · دری</h3><p class="mute">The same sentence in three languages. Compare the word order.</p>${c.contrast.map(cmpHTML).join('')}</div>
  <div class="card"><h3>Themen dieses Kapitels</h3><ul>${c.topics.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></div></div></div>`;
  $$('[data-gt]').forEach(b=>b.onclick=()=>{const e=c.exercises.find(x=>x.tag===b.dataset.gt);S.lastEx[c.n]=e.id;save();go('uebungen')})}
