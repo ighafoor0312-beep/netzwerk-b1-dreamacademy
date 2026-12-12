@@ -1,0 +1,29 @@
+name: Validate content
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate chapters (incl. reading and dialog)
+        run: cd src && python3 validate.py --addon chapters/k*.json
+      - name: Global content is valid JSON
+        run: python3 -c "import json; json.load(open('src/global.json'))"
+      - name: Generated files are up to date
+        run: |
+          cd src && python3 build.py
+          cd .. && git diff --stat --exit-code -- data index.html || (echo "::error::data/ or index.html is out of date - run 'python3 build.py' in src/ and commit"; exit 1)
+      - name: Every audio sprite referenced exists
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          idx = json.load(open("src/build/audio-index.json"))
+          missing = [k for k in idx if not os.path.exists(f"audio/{k}.mp3")]
+          print("audio files checked:", len(idx)); sys.exit(1 if missing else 0)
+          PY

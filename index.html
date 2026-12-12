@@ -275,7 +275,7 @@ footer a{color:#fff}
 <footer><div class="wrap" style="padding-block:22px">Study companion for <i>Netzwerk neu B1</i> (Kursbuch and Übungsbuch, Klett). Use it with your books. The vocabulary lists follow the Lernwortschatz pages. All exercises, texts, dialogues and exam tasks were written for this app and are not official exam material. Audio is neural text-to-speech. The books' own recordings are at <a href="https://www.klett-sprachen.de/netzwerkneu/medienB1">klett-sprachen.de/netzwerkneu/medienB1</a>.</div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
-<script src="data/global.js?v=e1189b7bfa"></script>
+<script src="data/global.js?v=f8c65e8fd5"></script>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -288,8 +288,9 @@ const TAGN={wortschatz:'Vocabulary',artikel:'Articles der/die/das',lesen:'Readin
 
 /* ---------- state ---------- */
 const KEY='nwb1-v1';
-let S={st:{},rc:{},rd:{},dg:{},rub:{},lastExport:0,v:1,lang:'both',ch:1,mode:'flip',deck:'due',auto:false,box:{},due:{},lapse:{},rev:{n:0,ok:0},star:{},ex:{},tags:{},log:{},mist:[],can:{},draft:{},exam:[],lastEx:{},lis:{}};
+let S={dev:'',st:{},rc:{},rd:{},dg:{},rub:{},lastExport:0,v:1,lang:'both',ch:1,mode:'flip',deck:'due',auto:false,box:{},due:{},lapse:{},rev:{n:0,ok:0},star:{},ex:{},tags:{},log:{},mist:[],can:{},draft:{},exam:[],lastEx:{},lis:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+if(!S.dev)S.dev=Math.random().toString(36).slice(2,10);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const dstr=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const act=(k,n=1)=>{const d=dstr();S.log[d]=S.log[d]||{};S.log[d][k]=(S.log[d][k]||0)+n};
@@ -600,7 +601,7 @@ let DG=null;
 function vDialog(el){const c=CH(S.ch),d=c.dialog;if(!d){el.innerHTML='<div class="band"><div class="wrap"><div class="panel">No dialogue for this chapter yet.</div></div></div>';return}
  if(!DG||DG.n!==c.n)DG={n:c.n,i:0,log:[],pts:0,max:0};
  const t=d.turns[DG.i];
- el.innerHTML=`<div class="band"><div class="wrap" style="max-width:860px"><div class="sechead"><div><h2>Dialog-Training: ${esc(d.title)}</h2><p class="mute">A guided conversation. Listen to your partner, then write your answer in German. The app checks the key elements and shows a model answer. Small mistakes are fine; what matters is that your message gets across.</p></div></div>
+ el.innerHTML=`<div class="band"><div class="wrap" style="max-width:860px"><div class="sechead"><div><h2>Dialog-Training: ${esc(d.title)}</h2><p class="mute">A guided conversation. Listen to your partner, then write your answer in German. The app checks whether your answer contains the key content (a keyword checklist, not a grammar check) and shows a model answer to compare with. Compare your sentence with the model to spot grammar mistakes yourself.</p></div></div>
  <div class="panel"><b>${esc(d.scene)}</b><div class="mute small" style="display:flex;flex-direction:column">${tr(d.sceneEn,d.sceneFa)}</div></div>
  <div class="chat">${DG.log.map(x=>`<div class="bub p">${esc(x.p)}</div><div class="bub me">${esc(x.me)}</div>`).join('')}
  ${t?`<div class="bub p">${spk(`${c.n}|q|${DG.i*2}`,t.p)}<span>${esc(t.p)}</span></div>`:''}</div>
@@ -620,7 +621,7 @@ function vDialog(el){const c=CH(S.ch),d=c.dialog;if(!d){el.innerHTML='<div class
 const RCN=['weil','da','denn','obwohl','trotzdem','deshalb','deswegen','darum','dann','danach','zuerst','außerdem','aber','sondern','dass','wenn','als','damit','später','schließlich','am ende','zum schluss','zum beispiel','einerseits','andererseits'];
 function rubric(x,w,n){const words=(x.match(/[A-Za-zÄÖÜäöüß]+/g)||[]);const wc=words.length;const low=' '+x.toLowerCase().replace(/[.,!?;:„“"()]/g,' ')+' ';
  const task=w.checks.length?w.checks.filter(k=>{try{return new RegExp(k[1],'i').test(x)}catch(e){return false}}).length/w.checks.length:1;
- const len=wc<w.min?wc/w.min:wc>w.max*1.4?.8:1;const cn=RCN.filter(c=>low.includes(' '+c+' ')).length;const conn=Math.min(1,cn/4);
+ const len=wc<w.min?wc/w.min:wc>w.max?Math.max(.4,1-(wc-w.max)/w.max):1;const cn=RCN.filter(c=>low.includes(' '+c+' ')).length;const conn=Math.min(1,cn/4);
  const uniq=new Set(words.map(t=>t.toLowerCase())).size;const ttr=wc?uniq/wc:0;const V=voc(n);const used=V.filter(v=>{const b=v.base.toLowerCase().split(/[ |,(]/)[0];return b.length>3&&low.includes(b.slice(0,Math.max(4,b.length-2)))}).length;
  const vocab=Math.min(1,.5*Math.min(1,ttr/.6)+.5*Math.min(1,used/5));return{task,len,conn,vocab,wc,cn,used}}
 const RG=['Every main clause has the verb in position 2','After weil, dass, wenn, obwohl the verb is at the end','All nouns start with a capital letter','Verb endings match the subject (ich gehe, er geht)'],RC=['The text has a beginning, middle and end','Every point of the task is answered in order','Sentences are linked, not just listed'];
@@ -828,7 +829,7 @@ function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.i
  <div class="grid2" style="margin-top:22px"><div class="card"><h3>Words you keep forgetting</h3>${weak.length?`<div class="chips">${weak.map(v=>`<span class="chip" style="display:inline-flex;gap:6px;align-items:center">${spk(`${v.n}|v|${v.i}`,v.w)}${esc(v.w)} <span class="mute small">×${S.lapse[v.id]}</span></span>`).join('')}</div><button class="btn sea" id="pw">Practise these</button>`:'<p class="mute small">None yet. Words you miss twice or more show up here.</p>'}</div>
  <div class="card"><h3>Backup: export and import</h3><p class="mute small">Copy your progress as text and keep it safe, for example in a note. To restore, paste it in and import.</p><textarea id="bx" style="min-height:120px;font-size:13px" aria-label="Progress data"></textarea><div class="foot"><button class="btn" id="bexp">Show and copy</button><button class="btn" id="bdl">Download file</button><button class="btn pri" id="bimp">Import</button><button class="btn" id="bprint">Print report</button></div><p class="mute small" id="bmsg"></p><div id="bcmp"></div>
   <h3 style="margin-top:16px">Automatic snapshots</h3><p class="mute small">The app keeps a copy of your progress from each of the last 5 days you studied.</p><div id="snaps"></div>
-  <h3 style="margin-top:16px">Reset everything</h3><p class="mute small">This deletes all progress in this browser. Make a backup first. Type RESET to confirm.</p><div class="row"><input type="text" id="rsin" placeholder="RESET" aria-label="Type RESET to confirm" style="width:140px"><button class="btn ghost" id="brst" disabled>Reset all</button></div></div></div></div></div>`;
+  <h3 style="margin-top:16px">Reset everything</h3><p class="mute small">This deletes all progress and all automatic snapshots in this browser. Make a backup first. Type RESET to confirm.</p><div class="row"><input type="text" id="rsin" placeholder="RESET" aria-label="Type RESET to confirm" style="width:140px"><button class="btn ghost" id="brst" disabled>Reset all</button></div></div></div></div></div>`;
  $$('[data-gp]').forEach(b=>b.onclick=()=>practiseTag(b.dataset.gp));
  const sn=snaps();$('#snaps').innerHTML=sn.length?sn.map((x,i)=>`<div class="row small" style="margin:4px 0"><span>${esc(x.d)}</span><button class="btn ghost" data-sn="${i}">Restore</button></div>`).join(''):'<p class="mute small">No snapshots yet. They are made automatically from tomorrow.</p>';
  $$('[data-sn]').forEach(b=>b.onclick=()=>{if(b.dataset.ok){S=Object.assign({},JSON.parse(sn[+b.dataset.sn].s));save();toast('Snapshot restored');vProg(el)}else{b.dataset.ok=1;b.textContent='Click again to restore'}});
@@ -840,13 +841,17 @@ function vProg(el){const all=allV(),m=mastered(all),seen=all.filter(v=>S.box[v.i
  $('#bimp').onclick=()=>{let o;try{o=JSON.parse($('#bx').value);if(!o||typeof o!=='object'||!o.box)throw 0}catch(e){$('#bmsg').textContent='That text is not a valid backup.';return}
   const sum=x=>{const ex=Object.keys(x.ex||{}).length,w=Object.keys(x.box||{}).length,mi=(x.mist||[]).filter(m=>m.open).length,days=Object.keys(x.log||{}).sort();return[w,ex,mi,days.length,days[days.length-1]||'–']};const a=sum(S),b=sum(o);
   $('#bcmp').innerHTML=`<div class="panel" style="margin-top:10px"><b>Compare before importing</b><table class="small"><tr><th></th><th>This browser</th><th>Backup</th></tr>${['Words started','Exercises done','Open mistakes','Active days','Last active'].map((l,i)=>`<tr><td>${l}</td><td>${a[i]}</td><td>${b[i]}</td></tr>`).join('')}</table>
-  <div class="foot"><button class="btn pri" id="bmerge">Merge (keep the best of both)</button><button class="btn" id="brepl">Replace with backup</button><button class="btn ghost" id="bcan">Cancel</button></div><p class="mute small">${b[4]<a[4]?'Note: this backup is older than your current progress. Merging keeps your newer results.':''}</p></div>`;
+  <div class="foot"><button class="btn pri" id="bmerge">Merge (keep the best of both)</button><button class="btn" id="brepl">Replace with backup</button><button class="btn ghost" id="bcan">Cancel</button></div><p class="mute small">${o.dev&&o.dev===S.dev?'This backup comes from this browser. Merging keeps the newer result for each item.':o.dev&&(S.merged||[]).includes(o.dev)?'You already merged a backup from this device once. Merging again may count its answers twice — use Replace or skip.':'This backup comes from another device. Merging adds both learning histories together.'}${b[4]<a[4]?' It is older than your current progress.':''}</p></div>`;
   $('#bcan').onclick=()=>$('#bcmp').innerHTML='';$('#brepl').onclick=()=>{S=Object.assign({},S,o);save();toast('Progress replaced');vProg(el)};$('#bmerge').onclick=()=>{mergeState(o);save();toast('Progress merged');vProg(el)}};
- $('#brst').onclick=()=>{if($('#rsin').value.trim()!=='RESET')return;localStorage.removeItem(KEY);location.reload()}}
+ $('#brst').onclick=()=>{if($('#rsin').value.trim()!=='RESET')return;localStorage.removeItem(KEY);localStorage.removeItem(SNK);location.reload()}}
 function mergeState(o){const mx=(a,b)=>{for(const k in b){if(a[k]==null||b[k]>a[k])a[k]=b[k]}};mx(S.box,o.box||{});for(const k in (o.due||{}))if((o.box||{})[k]===S.box[k]&&(S.due[k]==null||o.due[k]>S.due[k]))S.due[k]=o.due[k];
  mx(S.lapse,o.lapse||{});mx(S.ex,o.ex||{});mx(S.lis,o.lis||{});mx(S.st,o.st||{});mx(S.can,o.can||{});mx(S.rd||(S.rd={}),o.rd||{});mx(S.dg||(S.dg={}),o.dg||{});
  for(const k in (o.rc||{}))S.rc[k]=[...new Set([...(S.rc[k]||[]),...o.rc[k]])].sort();for(const k in (o.star||{}))S.star[k]=S.star[k]||o.star[k];
- for(const t in (o.tags||{})){if(!S.tags[t]||o.tags[t].n>S.tags[t].n)S.tags[t]=o.tags[t]}
+ const same=!!o.dev&&o.dev===S.dev; /* same device = older copy of this progress: keep the larger record; other device = add both */
+ for(const t in (o.tags||{})){const a=S.tags[t],b=o.tags[t];if(!a){S.tags[t]=b;continue}if(same){if(b.n>a.n)S.tags[t]=b}else{S.tags[t]={n:a.n+b.n,ok:a.ok+b.ok,h:[...(b.h||[]),...(a.h||[])].slice(-20)}}}
+ if(o.rev){S.rev=same?(o.rev.n>S.rev.n?o.rev:S.rev):{n:S.rev.n+o.rev.n,ok:S.rev.ok+o.rev.ok}}
+ for(const k in (o.rub||{})){const a=S.rub[k]||(S.rub[k]={g:[],c:[]}),b=o.rub[k];['g','c'].forEach(x=>(b[x]||[]).forEach((v,i)=>{if(v)a[x][i]=true}))}
+ if(!same&&o.dev){S.merged=(S.merged||[]).concat(o.dev)}
  for(const d in (o.log||{})){S.log[d]=S.log[d]||{};for(const k in o.log[d])S.log[d][k]=Math.max(S.log[d][k]||0,o.log[d][k])}
  const keys=new Set(S.mist.map(m=>m.key+m.t));(o.mist||[]).forEach(m=>{if(!keys.has(m.key+m.t))S.mist.push(m)});S.mist.sort((a,b)=>b.t-a.t);S.mist.length=Math.min(S.mist.length,500);
  const ek=new Set(S.exam.map(e=>e.d+e.p));(o.exam||[]).forEach(e=>{if(!ek.has(e.d+e.p))S.exam.push(e)});for(const k in (o.draft||{}))if(!S.draft[k])S.draft[k]=o.draft[k]}

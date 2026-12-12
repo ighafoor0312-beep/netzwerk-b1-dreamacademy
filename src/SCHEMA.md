@@ -1,6 +1,6 @@
 # Chapter content schema (one file per chapter: `src/chapters/kN.json`)
 
-All text is UTF-8. German must be correct B1-level standard German (Germany). Persian (`fa`) must be natural modern Persian (Farsi) in Persian script.
+All text is UTF-8. German must be correct B1-level standard German (Germany). The `fa` fields hold **Dari** (Afghan Persian, Kabul standard) in Persian script — follow src/DARI.md.
 Write ORIGINAL texts (example sentences, exercises, dialogues, model texts). Do NOT copy the book's exercise texts, reading texts or dialogues; vocabulary lists, topic names, grammar topics and short standard phrases (Redemittel) are fine.
 
 ```jsonc
@@ -16,7 +16,7 @@ Write ORIGINAL texts (example sentences, exercises, dialogues, model texts). Do 
   "cats": [["form","Urlaubsformen","Types of holiday","انواع تعطیلات"]],   // = the blue subheadings of the ÜB Lernwortschatz pages (id = short ascii slug, unique)
   "vocab": [
     // EVERY entry of the two ÜB Lernwortschatz pages, in order, nothing skipped. ~90–140 entries.
-    // [catId, word, forms, english, persian, example_de, example_en, example_fa]
+    // [catId, word, forms, english, dari, example_de, example_en, example_fa]
     // word: nouns WITH article ("der Pilz"); plural-only nouns "die Eltern (Pl.)"; verbs as infinitive; phrases as in the book without the italic usage note.
     // forms: nouns -> plural exactly as book ("-e", "¨-er", "-", "-n", "-s", "Sg.");  irregular/separable/reflexive verbs -> "fährt, ist gefahren" style; else "".
     // example_de: ORIGINAL short natural sentence (6–14 words) using the word, related to the chapter topic.
@@ -28,10 +28,10 @@ Write ORIGINAL texts (example sentences, exercises, dialogues, model texts). Do 
     {"id":"g1","tag":"modal",                       // tag from TAGS below
      "title":"Modalverben im Präteritum",
      "en":"2–4 clear sentences explaining form + use.",
-     "fa":"Same explanation in Persian, with a comparison to Persian where useful.",
+     "fa":"Same explanation in Dari, with a comparison to Dari where useful.",
      "table":{"head":["","können","müssen"],"rows":[["ich","konnte","musste"]]},   // optional; omit if not useful
      "examples":[["Wir *wollten* ans Meer fahren.","We wanted to go to the sea.","می‌خواستیم به کنار دریا برویم."]],  // 3–5; wrap the conjugated (finite) verb in *asterisks*; also mark a 2nd verb part (infinitive/participle/prefix at the end) with *…* 
-     "tip":"one memory trick in English","tipFa":"same in Persian"}
+     "tip":"one memory trick in English","tipFa":"same in Dari"}
   ],
   "redemittel": [ {"t":"Gründe nennen","items":["Ich …, weil …","…"]} ],   // 3–5 groups of useful phrases from "Kurz und klar" (short phrases only)
 
@@ -41,8 +41,8 @@ Write ORIGINAL texts (example sentences, exercises, dialogues, model texts). Do 
      "sec":"Wortschatz",        // one of: Wortschatz, Grammatik, Lesen, Hören, Schreiben, Sprechen, Wortbildung
      "tag":"wortschatz",        // from TAGS
      "exam":"B1",               // ONLY on exam-style tasks (headline matching, ad matching, true/false etc.)
-     "t":"short German title","h":"German instruction (Sie-form)","en":"English instruction","fa":"Persian instruction",
-     "rule":"1–2 sentence English explanation of the rule/answer logic shown in the mistake notebook","ruleFa":"Persian version",
+     "t":"short German title","h":"German instruction (Sie-form)","en":"English instruction","fa":"Dari instruction",
+     "rule":"1–2 sentence English explanation of the rule/answer logic shown in the mistake notebook","ruleFa":"Dari version",
      "type":"gap|choice|match|order|build",
      // gap:    "text" with {answer} placeholders; alternatives {Antwort1/Antwort2}. Optional "bank":true shows the answers as a word box. Optional "lines":true -> "\n"-separated items. Put the cue in parentheses after the line, e.g. "(können)".
      // choice: "text" with [opt1*|opt2|opt3] inline groups; mark correct option(s) with a trailing *. Optional "lines":true.
@@ -65,7 +65,7 @@ Write ORIGINAL texts (example sentences, exercises, dialogues, model texts). Do 
               "min":60,"max":100,"model":"ORIGINAL model text, 70–100 words",
               "checks":[["label in English","regex (JavaScript, case-insensitive) that detects the feature"]]},   // 4–6 checks e.g. ["A reason with weil","\\bweil\\b"]
   "speaking": [ {"task":"German speaking task","en":"…","fa":"…","redemittel":["…"],"model":"ORIGINAL model answer 50–80 words"} ],  // 2 tasks
-  "contrast": [ {"de":"German sentence","en":"English","fa":"Persian","note":"English note on word order / structure difference","noteFa":"Persian note"} ]   // 2 items: compare German vs Persian structure for this chapter's grammar
+  "contrast": [ {"de":"German sentence","en":"English","fa":"Dari","note":"English note on word order / structure difference","noteFa":"Dari note"} ]   // 2 items: compare German vs Dari structure for this chapter's grammar
 }
 ```
 
