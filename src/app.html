@@ -285,6 +285,13 @@ main:focus{outline:none}
 .mic.on{background:var(--red)!important;color:#fff}
 input[type=checkbox]{width:22px;height:22px;accent-color:var(--sea);flex:none;margin:0}
 label.row,label.chip{min-height:40px;cursor:pointer}
+.bookbtn{border:0;border-radius:99px;background:#0b4c60;color:#fff;font-weight:700;padding:6px 14px;min-height:36px;flex:none}.bookbtn.on{background:var(--sun);color:#10232b}
+.book{position:fixed;top:0;right:0;bottom:0;width:min(46vw,760px);z-index:40;background:var(--bg);border-left:2px solid var(--line);display:flex;flex-direction:column;box-shadow:-8px 0 24px #0003}
+.bk-top{display:grid;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--sand)}
+.bk-body{flex:1;overflow:auto;padding:10px;display:flex;justify-content:center;align-items:flex-start}
+.bk-body canvas{max-width:none;box-shadow:0 2px 12px #0003;background:#fff}
+@media(min-width:1001px){body.bookopen main,body.bookopen #chead,body.bookopen footer,body.bookopen nav{margin-right:min(46vw,760px)}}
+@media(max-width:1000px){.book{width:100%;border-left:0}}
 .banner{background:var(--warnbg);border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 #print{display:none}
 @media print{body>*:not(#print){display:none!important}#print{display:block;color:#000;font:13px/1.5 Inter,sans-serif}#print h1{font-size:24px}#print table{width:100%}#print td,#print th{border-bottom:1px solid #ccc;padding:4px}}
@@ -295,6 +302,7 @@ label.row,label.chip{min-height:40px;cursor:pointer}
 <button class="skip" onclick="document.getElementById('app').focus()">Skip to content</button>
 <nav aria-label="Main"><div class="wrap">
  <div class="r1"><span class="brand">Netzwerk neu B1</span><select id="chsel" aria-label="Kapitel"></select>
+  <button class="bookbtn" id="bookbtn" aria-expanded="false" aria-controls="book">Buch</button>
   <div class="lang" role="group" aria-label="Translation language"><button data-l="en">EN</button><button data-l="fa">دری</button><button data-l="both">EN+دری</button></div></div>
  <div class="r2" id="groups"></div>
  <div class="r3" id="subnav"></div>
@@ -303,6 +311,11 @@ label.row,label.chip{min-height:40px;cursor:pointer}
 <div id="chead" class="chead hide"><div class="wrap"><b id="chT"></b><span id="chS"></span></div><div class="wrap"><div class="path" id="cpath" aria-label="Recommended steps for this chapter"></div></div></div>
 <main id="app" tabindex="-1"></main>
 <nav class="bnav" id="bnav" aria-label="Sections"></nav>
+<aside id="book" class="book hide" aria-label="Textbook viewer"><div class="bk-top">
+ <div class="row" style="gap:6px"><button class="chip" data-bk="kb">Kursbuch</button><button class="chip" data-bk="ub">Übungsbuch</button><span style="flex:1"></span><button class="ic" id="bkx" aria-label="Close book">✕</button></div>
+ <div class="row small" style="gap:6px" id="bkjump"></div>
+ <div class="row" style="gap:6px"><button class="btn" id="bkprev" aria-label="Previous page">‹</button><label class="small">S. <input type="number" id="bkpg" min="1" style="width:76px;min-height:40px" aria-label="Book page"></label><button class="btn" id="bknext" aria-label="Next page">›</button><span style="flex:1"></span><button class="btn ghost" id="bkzo" aria-label="Zoom out">−</button><button class="btn ghost" id="bkzi" aria-label="Zoom in">+</button></div></div>
+ <div class="bk-body" id="bkbody"></div></aside>
 <footer><div class="wrap" style="padding-block:22px">Study companion for <i>Netzwerk neu B1</i> (Kursbuch and Übungsbuch, Klett). Use it with your books. The vocabulary lists follow the Lernwortschatz pages. All exercises, texts, dialogues and exam tasks were written for this app and are not official exam material. Audio is neural text-to-speech. The books' own recordings are at <a href="https://www.klett-sprachen.de/netzwerkneu/medienB1">klett-sprachen.de/netzwerkneu/medienB1</a>.</div></footer>
 <div class="toast" id="toast"></div>
 <script>window.NW={ch:{},add(d){this.ch[d.n]=d}};</script>
@@ -342,6 +355,7 @@ function seg(name,off,text,rate=1){clearTimeout(segT);if(curA)curA.pause();if(!o
  if(a.readyState<1){a.addEventListener('loadedmetadata',go,{once:true});a.addEventListener('error',()=>tts(text,rate),{once:true});a.load()}else go()}
 const CH=n=>NW.ch[n];
 const A=(n,k,i,text)=>seg(`k${n}-${k}`,CH(n)?.audio?.[k]?.[i],text);
+document.addEventListener('click',e=>{const g=e.target.closest('[data-bkgo],[data-bkopen]');if(g){const c=CH(S.ch);if(g.dataset.bkgo){const[b,pg]=g.dataset.bkgo.split(':');bkGo(+pg,b)}else bkGo(c.ub[0],'ub');return}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-au]');if(!b)return;const[n,k,i]=b.dataset.au.split('|');if(n==='g')seg('g-'+k,NW.global.audio[k]?.[+i],b.dataset.t);else if(n==='t')tts(b.dataset.t);else A(+n,k,+i,b.dataset.t)});
 const spk=(au,t,big)=>`<button class="ic ${big?'big':''}" data-au="${au}" data-t="${esc(t)}" aria-label="Play audio">${SPK}</button>`;
 
@@ -373,7 +387,7 @@ function route(){let r=location.hash.slice(1);if(!ROUTES.includes(r))r='start';R
  $('#app').innerHTML='';V($('#app'));window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 function setCh(n){S.ch=+n;save();$('#chsel').value=S.ch;fq=[];fcur=null;exCur=null}
-$('#chsel').onchange=e=>{setCh(e.target.value);route()};
+$('#chsel').onchange=e=>{setCh(e.target.value);if(!$('#book').classList.contains('hide')){S.bkPage=S.bkPage||{};S.bkPage[BK.cur]=bkJumps()[0][1];save();bkRender()}route()};
 const drawLang=()=>$$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===S.lang));
 $$('.lang button').forEach(b=>b.onclick=()=>{S.lang=b.dataset.l;save();drawLang();route()});
 const GR=[['start','Start',['start'],'M12 3 2 12h3v8h5v-6h4v6h5v-8h3z'],['learn','Lernen',['woerter','karten','grammatik','lesen'],'M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zm16 0h-5a3 3 0 0 0-1 .2V20a2 2 0 0 1 2-2h4z'],['practice','Üben',['uebungen','hoeren','schreiben','dialog'],'M3 17.2V21h3.8l11-11-3.8-3.8zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.8 3.8z'],['tools','Werkzeuge',['tutor','satzlabor','aussprache','persisch'],'M12 2 9.5 8.5 3 9.3l5 4.4L6.6 20 12 16.8 17.4 20 16 13.7l5-4.4-6.5-.8z'],['review','Prüfen',['pruefung','fehlerbuch','fortschritt'],'M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z']];
@@ -453,7 +467,7 @@ const HERO=`<svg viewBox="0 0 640 400" role="img" aria-label="Baltic coast with 
 /* ---------- WÖRTER ---------- */
 let vCat='all',vGen='all',vScope='ch',vQ='';
 function vWords(el){const c=CH(S.ch);
- el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Lernwortschatz</h2><p class="mute">Every entry from the Übungsbuch Lernwortschatz (S. ${c.ub[1]-1}–${c.ub[1]}), with an example sentence. Tap a speaker to hear it.</p></div></div>
+ el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Lernwortschatz</h2><p class="mute">Every entry from the Übungsbuch Lernwortschatz (<button class="ub" style="border:0;cursor:pointer" data-bkgo="ub:${c.ub[1]-1}">S. ${c.ub[1]-1}–${c.ub[1]} ›</button>), with an example sentence. Tap a speaker to hear it.</p></div></div>
  <div class="chips"><input type="search" id="vq" placeholder="Search Deutsch, English, دری" aria-label="Search words" style="flex:1 1 220px" value="${esc(vQ)}"><button class="chip ${vScope==='ch'?'on':''}" data-sc="ch">This chapter</button><button class="chip ${vScope==='book'?'on':''}" data-sc="book">Whole book</button></div>
  <div class="chips" id="vcats"></div><div class="chips" id="vgen"></div><p class="mute small" id="vcount"></p><div class="vgrid" id="vgrid"></div>
  <div class="sechead" style="margin-top:34px"><div><h2>Wortfamilien</h2><p class="mute">Words that belong together. You remember them better as a group. Tap a word to hear it.</p></div></div><div class="grid2" id="fams" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div></div></div>`;
@@ -537,7 +551,7 @@ document.addEventListener('keydown',e=>{if(R!=='karten'||e.target.matches('input
 
 /* ---------- GRAMMATIK ---------- */
 function vGram(el){const c=CH(S.ch);let gi=0;S.gv=S.gv||{};if(!S.gv[c.n]){S.gv[c.n]=1;save()}
- el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Grammatik</h2><p class="mute">From the Kursbuch "Kurz und klar" page (S. ${c.kb[1]}). Red = verb. Each topic links to matching exercises.</p></div></div>
+ el.innerHTML=`<div class="band"><div class="wrap"><div class="sechead"><div><h2>Grammatik</h2><p class="mute">From the Kursbuch "Kurz und klar" page (<button class="ub" style="border:0;cursor:pointer" data-bkgo="kb:${c.kb[1]}">S. ${c.kb[1]} ›</button>). Red = verb. Each topic links to matching exercises.</p></div></div>
  <div style="display:grid;gap:20px">${c.grammar.map(g=>{const t=g.table;const exs=g.examples.map(x=>{const k=gi++;return `<div>${spk(`${c.n}|g|${k}`,x[0].replace(/\*/g,''))}<div>${mark(x[0])}${S.lang!=='fa'?`<small>${esc(x[1])}</small>`:''}${S.lang!=='en'?`<small class="fa">${esc(x[2])}</small>`:''}</div></div>`}).join('');
   const n=c.exercises.filter(e=>e.tag===g.tag).length;
   return `<div class="card"><div class="row" style="justify-content:space-between"><h3 style="font-size:24px">${esc(g.title)}</h3><span class="pill">${esc(TAGN[g.tag]||g.tag)}${acc(g.tag)!=null?` · ${Math.round(acc(g.tag)*100)}% correct`:''}</span></div>
@@ -562,7 +576,7 @@ function vEx(el){const c=CH(S.ch);if(!exCur||!c.exercises.includes(exCur))exCur=
  <div class="exl"><div class="exnav" id="exnav">${c.exercises.map(e=>{const s=S.ex[c.n+'-'+e.id];return `<button class="${e===exCur?'on':''}" data-e="${e.id}"><span class="ub">ÜB ${esc(e.ub)}</span><span>${esc(e.t)}</span><span class="sc" style="color:${s>=80?'var(--ok)':'inherit'}">${s==null?'':s+'%'}</span></button>`}).join('')}</div><div class="card" id="exbox"></div></div></div></div>`;
  $$('#exnav button').forEach(b=>b.onclick=()=>{exCur=c.exercises.find(e=>e.id===b.dataset.e);S.lastEx[c.n]=exCur.id;save();vEx(el);$('#exbox').scrollIntoView({block:'nearest'})});
  renderEx(exCur,c.n,$('#exbox'),()=>{})}
-function exHead(e){return `<div class="row" style="margin-bottom:6px"><span class="ub" style="background:var(--sea2)">Übungsbuch ${esc(e.ub)}</span><span class="mute small">${esc(e.sec)} · ${esc(TAGN[e.tag]||e.tag)}</span>${e.exam?`<span class="ub" style="background:var(--sun);color:#10232b">exam-style</span>`:''}</div><h3 style="font-size:24px">${esc(e.t)}</h3><p style="margin:.2em 0"><b>${esc(e.h)}</b></p><p class="mute" style="margin:.2em 0 14px;display:flex;flex-direction:column">${tr(e.en,e.fa)}</p>`}
+function exHead(e){return `<div class="row" style="margin-bottom:6px"><button class="ub" style="background:var(--sea2);border:0;cursor:pointer" data-bkopen="ub" title="Open your Übungsbuch at this chapter">Übungsbuch ${esc(e.ub)} ›</button><span class="mute small">${esc(e.sec)} · ${esc(TAGN[e.tag]||e.tag)}</span>${e.exam?`<span class="ub" style="background:var(--sun);color:#10232b">exam-style</span>`:''}</div><h3 style="font-size:24px">${esc(e.t)}</h3><p style="margin:.2em 0"><b>${esc(e.h)}</b></p><p class="mute" style="margin:.2em 0 14px;display:flex;flex-direction:column">${tr(e.en,e.fa)}</p>`}
 function renderEx(e,n,box,onDone,opt={}){
  let body='';const st={};
  if(e.type==='gap'){let k=0;const ans=[],ctx=[];
@@ -693,6 +707,36 @@ function vDialog(el){const c=CH(S.ch),d=c.dialog;if(!d){el.innerHTML='<div class
   $('#dgres').innerHTML=`${checked?`<ul class="checks">${res.map(r=>`<li class="${r[1]?'done':''}">${esc(r[0])}</li>`).join('')}</ul>`:''}<div class="bub md" style="max-width:100%">${spk(`${c.n}|q|${DG.i*2+1}`,t.model)}<span><b>Model:</b> ${esc(t.model)}</span></div><div class="foot"><button class="btn sea" id="dgnx">Next</button></div>`;
   A(c.n,'q',DG.i*2+1,t.model);$('#dgnx').onclick=()=>{DG.log.push({p:t.p,me:txt||'…'});DG.i++;vDialog(el)}};
  $('#dgck').onclick=()=>{const v=$('#dgin').value.trim();if(!v)return toast('Write your answer first');finish(v,true)};$('#dgsk').onclick=()=>finish($('#dgin').value.trim(),false)}
+
+/* ---------- BOOK VIEWER (learner's own PDF, kept only in this browser) ---------- */
+const BK={pdf:{},cur:S.bkCur||'ub',zoom:S.bkZoom||1.2,lib:null,rendering:false};const BKN={kb:'Kursbuch',ub:'Übungsbuch'};
+const bkOff=b=>(S.bkOff||{})[b]??1;   // PDF page = book page + offset (1 for the usual scans)
+function idb(){return new Promise((res,rej)=>{const r=indexedDB.open('nwb1-books',1);r.onupgradeneeded=()=>r.result.createObjectStore('files');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+async function idbGet(k){const db=await idb();return new Promise(r=>{const q=db.transaction('files').objectStore('files').get(k);q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null)})}
+async function idbPut(k,v){const db=await idb();return new Promise(r=>{const t=db.transaction('files','readwrite');t.objectStore('files').put(v,k);t.oncomplete=()=>r(true);t.onerror=()=>r(false)})}
+async function idbDel(k){const db=await idb();return new Promise(r=>{const t=db.transaction('files','readwrite');t.objectStore('files').delete(k);t.oncomplete=()=>r(true);t.onerror=()=>r(false)})}
+function pdfLib(){if(BK.lib)return BK.lib;BK.lib=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';sc.onload=()=>{window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';res(window.pdfjsLib)};sc.onerror=()=>{BK.lib=null;rej(new Error('lib'))};document.head.append(sc)});return BK.lib}
+async function bkLoad(b){if(BK.pdf[b])return BK.pdf[b];const blob=await idbGet(b);if(!blob)return null;const lib=await pdfLib();BK.pdf[b]=await lib.getDocument({data:new Uint8Array(await blob.arrayBuffer())}).promise;return BK.pdf[b]}
+function bkJumps(){const c=CH(S.ch);if(!c)return[];return BK.cur==='kb'?[['Kapitel '+c.n,c.kb[0]],['Kurz und klar',c.kb[1]]]:[['Kapitel '+c.n,c.ub[0]],['Das kann ich',c.ub[1]-2],['Lernwortschatz',c.ub[1]-1]]}
+async function bkRender(){const body=$('#bkbody');if(!body||$('#book').classList.contains('hide'))return;
+ $$('[data-bk]').forEach(x=>x.classList.toggle('on',x.dataset.bk===BK.cur));
+ $('#bkjump').innerHTML=bkJumps().map(j=>`<button class="chip" data-bj="${j[1]}">${esc(j[0])} · S. ${j[1]}</button>`).join('');$$('[data-bj]').forEach(x=>x.onclick=()=>bkGo(+x.dataset.bj));
+ let pdf=null;try{pdf=await bkLoad(BK.cur)}catch(e){body.innerHTML='<p class="panel small">The PDF viewer could not be loaded. Check your internet connection (it is needed once to load the viewer).</p>';return}
+ if(!pdf){body.innerHTML=`<div class="panel" style="max-width:460px"><h3>Open your ${BKN[BK.cur]} PDF</h3><p class="small">Choose the PDF of your own book. It is <b>stored only in this browser on this device</b>. It is never uploaded or shared. You only need to do this once per device.</p><p class="fa small">فایل PDF کتاب خود را انتخاب کنید. فقط در همین مرورگر نگه داشته می‌شود و جایی فرستاده نمی‌شود.</p><input type="file" accept="application/pdf" id="bkfile" aria-label="Choose PDF"><p class="mute small">The app links to your book's pages. The book itself is © Ernst Klett Sprachen and is not part of this website.</p></div>`;
+  $('#bkfile').onchange=async e=>{const f=e.target.files[0];if(!f)return;body.innerHTML='<p class="mute">Saving the book in this browser…</p>';const ok=await idbPut(BK.cur,f);if(!ok){toast('Could not save the PDF in this browser (storage full?)')}delete BK.pdf[BK.cur];bkRender()};return}
+ S.bkPage=S.bkPage||{};const bp=S.bkPage[BK.cur]||bkJumps()[0][1];const pn=Math.min(pdf.numPages,Math.max(1,bp+bkOff(BK.cur)));$('#bkpg').value=pn-bkOff(BK.cur);
+ if(BK.rendering)return;BK.rendering=true;try{const pg=await pdf.getPage(pn);const vp=pg.getViewport({scale:BK.zoom*(window.devicePixelRatio||1)});const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;cv.style.width=(vp.width/(window.devicePixelRatio||1))+'px';cv.setAttribute('aria-label',`${BKN[BK.cur]} page ${pn-bkOff(BK.cur)}`);
+  await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;body.innerHTML='';body.append(cv);
+  body.insertAdjacentHTML('beforeend',`<div class="mute small" style="position:sticky;bottom:0;margin-left:8px"><button class="btn ghost" id="bkrm" style="min-height:32px;padding:2px 8px">Remove PDF</button></div>`);$('#bkrm').onclick=async()=>{await idbDel(BK.cur);delete BK.pdf[BK.cur];bkRender()}}
+ finally{BK.rendering=false}}
+function bkGo(page,b){if(b)BK.cur=b;S.bkCur=BK.cur;S.bkPage=S.bkPage||{};S.bkPage[BK.cur]=page;save();bookOpen(true)}
+function bookOpen(on){const bk=$('#book');bk.classList.toggle('hide',!on);document.body.classList.toggle('bookopen',on);$('#bookbtn').classList.toggle('on',on);$('#bookbtn').setAttribute('aria-expanded',on);S.bkOpen=on;save();if(on)bkRender()}
+function bookWire(){$('#bookbtn').onclick=()=>bookOpen($('#book').classList.contains('hide'));$('#bkx').onclick=()=>bookOpen(false);
+ $$('[data-bk]').forEach(x=>x.onclick=()=>{BK.cur=x.dataset.bk;S.bkCur=BK.cur;save();bkRender()});
+ const step=d=>{S.bkPage=S.bkPage||{};S.bkPage[BK.cur]=(+$('#bkpg').value||1)+d;save();bkRender()};$('#bkprev').onclick=()=>step(-1);$('#bknext').onclick=()=>step(1);
+ $('#bkpg').onchange=()=>step(0);$('#bkzi').onclick=()=>{BK.zoom=Math.min(3,BK.zoom+.2);S.bkZoom=BK.zoom;bkRender()};$('#bkzo').onclick=()=>{BK.zoom=Math.max(.6,BK.zoom-.2);S.bkZoom=BK.zoom;bkRender()};
+ $('#book').addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);if(e.key==='Escape')bookOpen(false)});
+ if(S.bkOpen&&innerWidth>1000)bookOpen(true)}
 
 /* ---------- KI-TUTOR ---------- */
 const TK='nwb1-tutor';let TUT;try{TUT=JSON.parse(localStorage.getItem(TK)||'{}')}catch(e){TUT={}}
@@ -999,7 +1043,7 @@ function vFa(el){const G=NW.global;let ri=0;
 /* ---------- boot ---------- */
 function fitBnav(){const b=$('#bnav');if(!b)return;const h=getComputedStyle(b).display==='none'?0:b.offsetHeight;document.body.style.paddingBottom=h?(h+8)+'px':''}
 function boot(){$('#loading').remove();const wp=document.createElement('div');wp.id='wpop';wp.className='wpop hide';wp.setAttribute('role','dialog');document.body.append(wp);snapshot();$('#chsel').innerHTML=NW.list.map(m=>`<option value="${m.n}">Kapitel ${m.n} · ${esc(m.title)}</option>`).join('');if(!CH(S.ch))S.ch=NW.list[0].n;$('#chsel').value=S.ch;drawLang();route();
- window.claude?.hot?.snapshot?.(()=>S);onboard();fitBnav();const bro=new ResizeObserver(fitBnav);bro.observe($('#bnav'));addEventListener('resize',fitBnav)}
+ window.claude?.hot?.snapshot?.(()=>S);bookWire();onboard();fitBnav();const bro=new ResizeObserver(fitBnav);bro.observe($('#bnav'));addEventListener('resize',fitBnav)}
 let ld=0;const L0=NW.list;if(!L0.length){$('#ldmsg').textContent='No chapters found.'}
 L0.forEach(m=>{const s=document.createElement('script');s.src=`data/k${m.n}.js?v=${NW.ver||''}`;s.async=false;s.onload=s.onerror=()=>{ld++;$('#ldbar').style.width=(ld/L0.length*100)+'%';$('#ldmsg').textContent=`Loading chapter ${ld} of ${L0.length}…`;if(ld===L0.length){NW.list=NW.list.filter(x=>NW.ch[x.n]);boot()}};document.body.append(s)});
 try{speechSynthesis.getVoices()}catch(e){}

@@ -20,6 +20,8 @@ Use it together with your own copy of the books.
 - **Fehlerbuch** – automatic mistake notebook with rules and retry training
 - **Fortschritt** – 4-stage vocabulary mastery, grammar path (prerequisites), skills, activity, backup with merge/replace import, daily snapshots, printable report
 
+**Buch (book viewer):** open your own Kursbuch/Übungsbuch PDF inside the app. It is stored only in your browser (IndexedDB) and never uploaded; the app jumps to each chapter's pages. The textbooks are © Ernst Klett Sprachen and are not part of this repository.
+
 Progress is stored in your browser (localStorage). Use *Fortschritt → Export* to back it up.
 
 ## Notes

@@ -131,3 +131,21 @@ test.describe("KI-Tutor with a simulated Worker", () => {
     await expect(page.locator("#tlog .tm.e")).toContainText("No connection");
   });
 });
+
+test("book viewer opens the learner's own PDF locally and jumps to chapter pages", async ({ page, browser }) => {
+  // build a small 30-page test PDF (never a real textbook)
+  const gen = await browser.newPage();
+  await gen.setContent(Array.from({ length: 30 }, (_, i) => `<div style="page-break-after:always;font:40px sans-serif">PDF-Seite ${i + 1}</div>`).join(""));
+  const pdf = await gen.pdf({ format: "A4" });
+  await gen.close();
+  await open(page, { hash: "grammatik" });
+  await page.click("#bookbtn");
+  await expect(page.locator("#book")).toBeVisible();
+  await page.locator("#bkfile").setInputFiles({ name: "test.pdf", mimeType: "application/pdf", buffer: pdf });
+  await expect(page.locator("#bkbody canvas")).toBeVisible({ timeout: 30_000 });
+  const p0 = Number(await page.inputValue("#bkpg"));
+  await page.click("#bknext");
+  await expect(page.locator("#bkpg")).toHaveValue(String(p0 + 1));
+  await page.click("[data-bk='kb']");
+  await expect(page.locator("#bkfile")).toBeVisible(); // Kursbuch not chosen yet: asks for its own file
+});
