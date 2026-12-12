@@ -28,6 +28,9 @@ Without it the limit still works, just per Cloudflare server.
 Open `https://<your-worker>.workers.dev/` in a browser – it should show `"configured": true`.
 Put that address into `src/config.json` (`"tutorUrl": "https://<your-worker>.workers.dev"`), run `python3 build.py` in `src/`, commit and push.
 
+## Updating the Worker later
+From the `worker/` folder: `npx wrangler login` (once), then `npx wrangler deploy`. The `GEMINI_API_KEY` secret stays in Cloudflare. Check `https://netzwerk-tutor.ighafoor0312.workers.dev/` shows the new `version`.
+
 ## Privacy and limits
 - Google's free tier may use prompts to improve its products; learners should not type personal information (the app shows this notice).
 - If the free quota is used up, the tutor shows a "try again later" message.

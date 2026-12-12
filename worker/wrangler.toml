@@ -1,0 +1,5 @@
+# Deploy with:  npx wrangler deploy   (from this folder, after: npx wrangler login)
+# The GEMINI_API_KEY secret is stored in Cloudflare and is kept on every deploy.
+name = "netzwerk-tutor"
+main = "worker.js"
+compatibility_date = "2026-11-01"
