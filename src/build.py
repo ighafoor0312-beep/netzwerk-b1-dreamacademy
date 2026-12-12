@@ -1,0 +1,26 @@
+"""Bundle chapter JSON + global JSON + audio offsets into data/*.js for the app, and copy the engine."""
+import glob, json, os, re, shutil
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "src")
+DATA = os.path.join(ROOT, "data")
+os.makedirs(DATA, exist_ok=True)
+idx = json.load(open(f"{SRC}/build/audio-index.json")) if os.path.exists(f"{SRC}/build/audio-index.json") else {}
+
+def dump(o):
+    return json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+manifest = []
+for p in sorted(glob.glob(f"{SRC}/chapters/k*.json"), key=lambda p: int(re.findall(r"k(\d+)", p)[0])):
+    d = json.load(open(p, encoding="utf-8"))
+    n = d["n"]
+    d["audio"] = {k: idx.get(f"k{n}-{k}") for k in "vegpds"}
+    d["tracks"] = [L["id"] for L in d["listen"] if idx.get(f"k{n}-{L['id']}")]
+    open(f"{DATA}/k{n}.js", "w", encoding="utf-8").write(f"NW.add({dump(d)});\n")
+    manifest.append({"n": n, "title": d["title"], "titleEn": d["titleEn"], "titleFa": d["titleFa"],
+                     "words": len(d["vocab"]), "ex": len(d["exercises"]), "audio": all(d["audio"].values())})
+g = json.load(open(f"{SRC}/global.json", encoding="utf-8"))
+g["audio"] = {k: idx.get(f"g-{k}") for k in ("pairs", "lab", "fa")}
+open(f"{DATA}/global.js", "w", encoding="utf-8").write(f"NW.global={dump(g)};\nNW.list={dump(manifest)};\n")
+shutil.copy(f"{SRC}/app.html", f"{ROOT}/index.html")
+print("chapters:", [m["n"] for m in manifest], "audio ok:", [m["n"] for m in manifest if m["audio"]])
