@@ -3,7 +3,7 @@
 An interactive study companion for **Netzwerk neu B1** (Kursbuch + Übungsbuch, Klett), all 12 chapters.
 Use it together with your own copy of the books.
 
-**Open the app:** `index.html` (works offline from disk, or via GitHub Pages).
+**This app has moved** into the Lernbegleiter (Starten wir! A1, A2 and Netzwerk neu B1 in one app): https://ighafoor0312-beep.github.io/lernbegleiter/?b=nw-b1 — `index.html` redirects there; progress is kept. The old app is still at `classic.html`.
 
 ## What's inside
 - **Wörter** – every Lernwortschatz entry with English + Dari (دری) translation, example sentence and neural German audio
@@ -32,12 +32,12 @@ All exercises, texts, dialogues and exam tasks are original practice material wr
 cd src
 python3 validate.py chapters/*.json     # check content
 python build_audio.py                   # needs: pip install edge-tts, plus ffmpeg
-python3 build.py                        # writes data/*.js and index.html
+python3 build.py                        # writes data/*.js and classic.html
 ```
 
 ## Automatic checks
 Every push runs `.github/workflows/validate.yml`:
-- **validate** – all chapter files, generated `data/` + `index.html` match `src/` (run `python3 build.py` before committing), audio files exist
+- **validate** – all chapter files, generated `data/` + `classic.html` match `src/` (run `python3 build.py` before committing), audio files exist
 - **Browser tests** – Playwright (`tests/ui.spec.js`) on desktop and a phone profile: every section renders without errors, navigation, mobile bottom bar, dark mode, mastery-based progress, chapter 12 completion, answer hints, onboarding focus, KI-Tutor answers/quota/network errors (simulated Worker)
 
 Run locally: `npm install && npx playwright install chromium && npx playwright test`

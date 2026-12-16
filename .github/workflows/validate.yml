@@ -18,7 +18,7 @@ jobs:
       - name: Generated files are up to date
         run: |
           cd src && python3 build.py
-          cd .. && git diff --stat --exit-code -- data index.html || (echo "::error::data/ or index.html is out of date - run 'python3 build.py' in src/ and commit"; exit 1)
+          cd .. && git diff --stat --exit-code -- data classic.html || (echo "::error::data/ or classic.html is out of date - run 'python3 build.py' in src/ and commit"; exit 1)
       - name: Every audio sprite referenced exists
         run: |
           python3 - <<'PY'
